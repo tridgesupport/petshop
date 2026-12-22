@@ -7,3 +7,10 @@ data/new.txt
 data/retry.txt
 data/sv.txt
 data/audit.json
+
+# database password lives here; never commit
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
