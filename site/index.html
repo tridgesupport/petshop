@@ -68,11 +68,16 @@ progress{width:100%;height:14px;accent-color:var(--accent)}
 <p id="sum"></p>
 <nav><a href="#/" data-t="products">Products</a><a href="#/services" data-t="services">Services</a><a href="#/websites" data-t="sites">Websites</a></nav>
 </div></header>
-<main class="w" id="m"></main>
-<script src="data/index.js"></script>
+<main class="w" id="m"><p>Loading…</p></main>
 <script>
-{
-const D=PET_DATA,S=D.sites,C=D.cats,by=Object.fromEntries(S.map(s=>[s.d,s])),M=document.getElementById('m');
+(async()=>{
+const script=src=>new Promise((ok,no)=>{const t=document.createElement('script');t.src=src;t.onload=ok;t.onerror=no;document.head.append(t)});
+// Data comes from the database through /api. Opened as a file, or if the database cannot be reached, the copy in data/ is used.
+let D,live=false;
+if(location.protocol!=='file:')try{const r=await fetch('/api/meta');if(r.ok){D=await r.json();live=true}}catch{}
+if(!live)try{await script('data/index.js');D=PET_DATA}catch{document.getElementById('m').innerHTML='<p>The data could not be loaded. Reload the page to try again.</p>';return}
+document.documentElement.dataset.source=live?'database':'files';
+const S=D.sites,C=D.cats,by=Object.fromEntries(S.map(s=>[s.d,s])),M=document.getElementById('m');
 const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),n=x=>x.toLocaleString('en-IN');
 const $=q=>M.querySelector(q),store={},wait={};
 window.PET={load(d,o){store[d]=o;wait[d]?.()}};
@@ -101,30 +106,38 @@ function sites(){
 const href=(s,u)=>!u?s.url:/^https?:/.test(u)?u:s.url+u;
 const sl=(s,u,t,c)=>`<a${c?` class="${c}"`:''} href="${e(href(s,u))}" target="_blank" rel="noopener noreferrer">${e(t)}</a>`;
 const PETS=[['','All pets'],['D','Dog'],['C','Cat'],['F','Fish'],['B','Bird'],['S','Small pets']];
-// rows: [name, category, price, path, pets, in stock, image, maker, domain]
-const img=r=>{if(!r[6])return'';const k=r[6].indexOf('/');return store[r[8]].i[r[6].slice(0,k)]+r[6].slice(k+1)};
+// product row: [name, category, price, path, in stock, image, maker, domain]
+const rowsOf=d=>{const o=store[d];return o.p.map(r=>{const k=r[6].indexOf('/');return[r[0],C[r[1]],r[2],r[3],r[5],r[6]?o.i[r[6].slice(0,k)]+r[6].slice(k+1):'',r[7]<0?'':o.m[r[7]],d,r[4]]})};
+const fromDb=async(f,offset,limit)=>{const g=new URLSearchParams({offset,limit});for(const k in f)if(f[k])g.set(k,f[k]);const r=await fetch('/api/products?'+g);if(!r.ok)throw Error(r.status);return r.json()};
+const fromRows=rows=>{let key,L;return async(f,offset,limit)=>{const k=JSON.stringify(f);if(k!==key){key=k;const w=words(f.q);
+  L=rows.filter(r=>(!f.k||r[1]===f.k)&&(!f.b||r[7]===f.b)&&(!f.c||by[r[7]].city===f.c)&&(!f.p||r[8].includes(f.p))&&w.every(x=>text(r).includes(x)));
+  if(f.o==='az')L.sort((a,b)=>a[0].localeCompare(b[0]));else if(f.o)L.sort((a,b)=>!a[2]-!b[2]||(f.o==='lo'?a[2]-b[2]:b[2]-a[2]))}return{total:L.length,rows:L.slice(offset,offset+limit)}}};
 const small=u=>u.includes('cdn.shopify.com')||u.includes('/cdn/shop/')?u+'?width=160':u;
-const maker=r=>r[7]<0?'':store[r[8]].m[r[7]];
 const opts=(all,L)=>`<option value="">${all}</option>`+L.map(([v,l])=>`<option value="${e(v)}">${e(l)}</option>`).join('');
-const low=new WeakMap(),text=r=>{let t=low.get(r);if(!t)low.set(r,t=(r[0]+' '+maker(r)+' '+by[r[8]].name).toLowerCase());return t};
+const low=new WeakMap(),text=r=>{let t=low.get(r);if(!t)low.set(r,t=(r[0]+' '+r[6]+' '+by[r[7]].name).toLowerCase());return t};
 const csv=(name,head,rows)=>{const c=x=>{x=String(x);if(/^[=+\-@]/.test(x))x="'"+x;return'"'+x.replace(/"/g,'""')+'"'};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+[head,...rows].map(r=>r.map(c).join(',')).join('\r\n')],{type:'text/csv'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 addEventListener('error',v=>{const t=v.target;if(t.tagName==='IMG')t.parentNode.textContent='No image'},true);
-function list(box,rows,all){
-  const f={q:'',b:'',c:'',k:'',p:'',o:''};let lim=60,L=[];
-  const cc={},cs={},bs={};for(const r of rows){cc[r[1]]=(cc[r[1]]||0)+1;if(all){const s=by[r[8]];bs[r[8]]=1;cs[s.city]=(cs[s.city]||0)+1}}
+// get(filters, offset, limit) gives {total, rows}; only = one website's domain, or empty for all
+function list(box,get,only){
+  const all=!only,f={q:'',b:only||'',c:'',k:'',p:'',o:''};let shown=[],total=0,run=0;
+  const cc={},cs={},bs={};for(const s of all?S:[by[only]]){if(!s.n)continue;bs[s.d]=1;cs[s.city]=(cs[s.city]||0)+s.n;for(const k in s.c)cc[C[k]]=(cc[C[k]]||0)+s.c[k]}
   box.innerHTML=`<div class="bar"><input type="search" data-f="q" aria-label="Search products" placeholder="Search a product or brand">
   ${all?`<select data-f="b" aria-label="Brand">${opts('All brands',Object.keys(bs).map(d=>[d,by[d].name]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})))}</select><select data-f="c" aria-label="City">${opts('All cities',Object.keys(cs).filter(Boolean).sort().map(c=>[c,`${c} (${n(cs[c])})`]))}</select>`:''}
-  <select data-f="k" aria-label="Category">${opts('All categories',Object.entries(cc).sort((a,b)=>(C[a[0]]==='Other')-(C[b[0]]==='Other')||b[1]-a[1]).map(([k,v])=>[k,`${C[k]} (${n(v)})`]))}</select>
+  <select data-f="k" aria-label="Category">${opts('All categories',Object.entries(cc).sort((a,b)=>(a[0]==='Other')-(b[0]==='Other')||b[1]-a[1]).map(([k,v])=>[k,`${k} (${n(v)})`]))}</select>
   <select data-f="p" aria-label="Pet">${opts('All pets',PETS.slice(1))}</select>
   <select data-f="o" aria-label="Sort">${opts('Mixed order',[['lo','Price: low to high'],['hi','Price: high to low'],['az','Name: A to Z']])}</select><button id="csv">Download list</button></div>
   <p class="note" id="pc" aria-live="polite"></p><table class="t"><thead><tr>${all?'<th class="br">Brand</th>':''}<th class="im">Image</th>${all?'<th class="ct">City</th>':''}<th>Product</th><th class="cg">Category</th><th class="p">Price</th></tr></thead><tbody id="pt"></tbody></table><button class="more" id="pm">Show more</button>`;
-  const row=r=>{const s=by[r[8]],u=img(r),m=maker(r);return`<tr>${all?`<td class="br"><a href="#/site/${e(s.d)}"><b>${e(s.name)}</b></a><span class="sub">${s.shop?'Shopify':'Not Shopify'}</span></td>`:''}<td class="im"><span>${u?`<img src="${e(small(u))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'No image'}</span></td>${all?`<td class="ct">${e(s.city||'Not listed')}</td>`:''}<td><a href="${e(s.url+r[3])}" target="_blank" rel="noopener noreferrer">${e(r[0])}</a>${m||!r[5]?`<span class="sub">${e([m&&'Made by '+m,!r[5]&&'Out of stock'].filter(Boolean).join(' · '))}</span>`:''}</td><td class="cg">${e(C[r[1]])}</td><td class="p">${r[2]?'₹'+n(r[2]):'See site'}</td></tr>`};
-  const paint=()=>{$('#pt').innerHTML=L.slice(0,lim).map(row).join('');$('#pm').hidden=L.length<=lim;$('#pc').textContent=L.length?`${n(L.length)} products`:'No product matches. Try another word or clear a filter.'};
-  const draw=()=>{const w=words(f.q);lim=60;L=rows.filter(r=>(!f.k||r[1]===+f.k)&&(!f.b||r[8]===f.b)&&(!f.c||by[r[8]].city===f.c)&&(!f.p||r[4].includes(f.p))&&w.every(x=>text(r).includes(x)));
-    if(f.o==='az')L.sort((a,b)=>a[0].localeCompare(b[0]));else if(f.o)L.sort((a,b)=>!a[2]-!b[2]||(f.o==='lo'?a[2]-b[2]:b[2]-a[2]));paint()};
-  let t;box.querySelector('.bar').oninput=v=>{const k=v.target.dataset.f;if(!k)return;f[k]=v.target.value;clearTimeout(t);t=setTimeout(draw,k==='q'?180:0)};
-  $('#pm').onclick=()=>{lim+=100;paint()};
-  $('#csv').onclick=()=>csv('pet-products.csv',['Brand','Image','City','Product','Category','Price (INR)','Made by','Shopify','In stock','Link'],L.map(r=>{const s=by[r[8]];return[s.name,img(r),s.city,r[0],C[r[1]],r[2]||'',maker(r),s.shop?'Yes':'No',r[5]?'Yes':'No',s.url+r[3]]}));
+  const row=r=>{const s=by[r[7]],u=r[5],m=r[6];return`<tr>${all?`<td class="br"><a href="#/site/${e(s.d)}"><b>${e(s.name)}</b></a><span class="sub">${s.shop?'Shopify':'Not Shopify'}</span></td>`:''}<td class="im"><span>${u?`<img src="${e(small(u))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'No image'}</span></td>${all?`<td class="ct">${e(s.city||'Not listed')}</td>`:''}<td><a href="${e(s.url+r[3])}" target="_blank" rel="noopener noreferrer">${e(r[0])}</a>${m||!r[4]?`<span class="sub">${e([m&&'Made by '+m,!r[4]&&'Out of stock'].filter(Boolean).join(' · '))}</span>`:''}</td><td class="cg">${e(r[1])}</td><td class="p">${r[2]?'₹'+n(r[2]):'See site'}</td></tr>`};
+  const draw=async more=>{const id=++run,at=more?shown.length:0;$('#pm').disabled=true;
+    try{const r=await get(f,at,more?100:60);if(id!==run||!box.isConnected)return;total=r.total;shown=more?shown.concat(r.rows):r.rows;const h=r.rows.map(row).join('');more?$('#pt').insertAdjacentHTML('beforeend',h):$('#pt').innerHTML=h;
+      $('#pc').textContent=total?`${n(total)} products`:'No product matches. Try another word or clear a filter.'}
+    catch{if(id!==run||!box.isConnected)return;$('#pc').textContent='The products could not be loaded. Check your connection and try again.'}
+    $('#pm').disabled=false;$('#pm').hidden=shown.length>=total};
+  let t;box.querySelector('.bar').oninput=v=>{const k=v.target.dataset.f;if(!k)return;f[k]=v.target.value;clearTimeout(t);t=setTimeout(draw,k==='q'?250:0)};
+  $('#pm').onclick=()=>draw(true);
+  $('#csv').onclick=async v=>{const b=v.target,g={...f};b.disabled=true;try{const L=[];let r;do{r=await get(g,L.length,5000);L.push(...r.rows);b.textContent=`Preparing ${Math.round(L.length/Math.max(r.total,1)*100)}%`}while(r.rows.length&&L.length<r.total);
+      csv('pet-products.csv',['Brand','Image','City','Product','Category','Price (INR)','Made by','Shopify','In stock','Link'],L.map(r=>{const s=by[r[7]];return[s.name,r[5],s.city,r[0],r[1],r[2]||'',r[6],s.shop?'Yes':'No',r[4]?'Yes':'No',s.url+r[3]]}));b.textContent='Download list'}
+    catch{b.textContent='Failed, try again'}b.disabled=false};
   draw();
 }
 
@@ -135,17 +148,19 @@ async function site(d){
   <h2 class="s">Services</h2>${s.s.length?`<ul class="sv">${s.s.map(x=>`<li>${sl(s,x[1],x[0])}</li>`).join('')}</ul>`:'<p class="note">No services found on this website.</p>'}${s.sp.length?`<details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding:10px 0">Service price list (${n(s.sp.length)})</summary><table><tbody>${s.sp.map(x=>`<tr><td>${sl(s,x[2],x[0])}</td><td class="p">${x[1]?'₹'+n(x[1]):'See site'}</td></tr>`).join('')}</tbody></table></details>`:''}
   <h2 class="s">Products</h2>${s.n?(s.pt?'<p class="note">This store has no full product list, so some of its products may be missing here.</p>':'')+(s.np?'<p class="note">Most prices could not be read for this store. Open a product to see its price.</p>':'')+'<div id="pl"><p>Loading products…</p></div>':'<p class="note">No non-food products found on this website.</p>'}`;
   if(!s.n)return;
-  try{const o=await load(d);if(location.hash!=='#/site/'+d)return;
-    list($('#pl'),o.p.map(r=>[...r,d]),false)}
+  if(live)return list($('#pl'),fromDb,d);
+  try{await load(d);if(location.hash!=='#/site/'+d)return;
+    list($('#pl'),fromRows(rowsOf(d)),d)}
   catch{$('#pl').innerHTML='<p>The product file did not load. Keep the data folder next to index.html and reload.</p>'}
 }
 
 async function products(){
+  if(live){M.innerHTML='<div id="pl"></div>';return list($('#pl'),fromDb,'')}
   const L=S.filter(s=>s.n);M.innerHTML=`<p id="lp">Loading products from ${L.length} websites…</p><progress max="${L.length}" value="0" aria-label="Loading"></progress>`;
   let k=0,bad=0;const q=[...L];await Promise.all(Array(12).fill().map(async()=>{while(q.length){const s=q.shift();try{await load(s.d)}catch{bad++}k++;const p=M.querySelector('progress');if(p)p.value=k}}));
   if(tab()!=='products')return;
-  const rows=[];const A=L.map(s=>(store[s.d]?.p||[]).map(r=>[...r,s.d]));for(let i=0,go=1;go;i++){go=0;for(const a of A)if(a[i]){rows.push(a[i]);go=1}}
-  M.innerHTML=`${bad?`<p class="note">${bad} websites did not load. Reload the page to try again.</p>`:''}<div id="pl"></div>`;list($('#pl'),rows,true);
+  const rows=[];const A=L.map(s=>store[s.d]?rowsOf(s.d):[]);for(let i=0,go=1;go;i++){go=0;for(const a of A)if(a[i]){rows.push(a[i]);go=1}}
+  M.innerHTML=`${bad?`<p class="note">${bad} websites did not load. Reload the page to try again.</p>`:''}<div id="pl"></div>`;list($('#pl'),fromRows(rows),'');
 }
 
 const G=[['Grooming & spa',/groom|\bspa\b|bath|haircut|trim|nail|shedding|tick & flea/i],['Boarding & day care',/board|day ?care|hostel|hotel|stay|sitter|sitting/i],['Training',/train|academy|course|workshop|behaviour/i],['Dog walking',/walk/i],['Vet & clinic',/vet|clinic|consult|hospital|surg|diagnos|lab|vaccin|dental|emergency|physio|ology|blood|health|telehealth|microchip|dna|pharmacy|end-of-life|diet|nutrition|titer|dermacare|hydrotherapy|kitten care|skin check/i],['Relocation & travel',/relocat|travel|taxi|import|export|corporate moves|transport|kennels|certificate/i],['Funeral & cremation',/cremat|burial|funeral|memorial|ash|freezer|ice box|ambulance/i],['Adoption',/adopt/i],['Insurance',/insur/i],['Aquarium care',/aquarium/i]];
@@ -169,7 +184,7 @@ function route(){const h=location.hash.slice(2),p=tab();
   document.querySelectorAll('nav a').forEach(a=>{const on=a.dataset.t===p;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   scrollTo(0,0);h.startsWith('site/')?site(h.slice(5)):p==='sites'?sites():p==='services'?services():products()}
 addEventListener('hashchange',route);route();
-}
+})();
 </script>
 </body>
 </html>

@@ -1,7 +1,14 @@
 # Indian pet products and services
 
-Open `site/index.html` (double-click). No server needed. To put it online, upload the whole `site` folder.
+Live: https://petshop-6uyq.vercel.app. Vercel serves the `site` folder and the `/api` functions, which read a Neon Postgres database.
 
+## Setup
+- `npm install`, then copy `.env.example` to `.env` and set `DATABASE_URL`. `.env` is never committed. Vercel needs the same `DATABASE_URL` under Settings > Environment Variables.
+- `npm run dev` runs the site with the database at http://localhost:3000.
+- `npm run load-db` replaces the database contents with `site/data`. Run it after every build.
+- If the database cannot be reached, or `site/index.html` is opened by double-click, the page uses the copy in `site/data`. `<html data-source>` says which is in use.
+
+## Data
 - `data/services.txt`: services per website, one line each. Edit by hand.
 - `data/raw/`: full catalogues as read from each store on 22 Dec 2026 (food still included).
 - `data/service_links.txt`: the page each service opens. Edit by hand. A service renamed in `services.txt` must be renamed here too.
