@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Indian pet products and services</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16181d);--ink:light-dark(#1d2129,#eceef2);--soft:light-dark(#5a6270,#a6adba);--line:light-dark(#dfe2e8,#343943);--card:light-dark(#fff,#1e2128);--top:light-dark(#ffd23f,#4a3a00);--accent:light-dark(#c2410c,#ff9a62);--on:light-dark(#fff,#1d1207);--yes:light-dark(#dcf5e3,#173b25);--yesink:light-dark(#11602c,#8fe3aa);--no:light-dark(#eceef2,#2c313b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1280px;margin:auto;padding-inline:16px}
+header{background:var(--top);padding:26px 0 0}
+h1{margin:0;font-size:clamp(28px,4.5vw,42px);line-height:1.08;font-weight:800}
+h1 a{color:inherit;text-decoration:none}
+header p{margin:8px 0 18px;max-width:62ch}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:11px 18px;border-radius:12px 12px 0 0;color:inherit;font-weight:700;text-decoration:none}
+nav a.on{background:var(--bg)}
+main{padding-block:22px 60px}
+input,select,button{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 14px}
+button{cursor:pointer;font-weight:700}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.bar input[type=search]{flex:1 1 260px}
+.note{color:var(--soft);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card);color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--accent)}
+.card h2{margin:0;font-size:19px;line-height:1.2;overflow-wrap:anywhere}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.dom{color:var(--soft);font-size:14px;overflow-wrap:anywhere}
+.tag{flex:none;font-size:13px;font-weight:700;border-radius:99px;padding:3px 11px;background:var(--no)}
+.tag.y{background:var(--yes);color:var(--yesink)}
+.card p{margin:0;font-size:15px}
+.k{font-weight:700}
+h2.s{font-size:22px;margin:28px 0 10px}
+ul.sv{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+ul.sv li{border:1px solid var(--line);border-radius:10px;padding:7px 13px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{white-space:nowrap;font-size:14px;color:var(--soft)}
+td a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+td.p,th.p{text-align:right;white-space:nowrap}
+.sub{display:block;font-size:13px;color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:10px;background:var(--accent);color:var(--on);font-weight:700;text-decoration:none}
+.more{display:block;margin:18px auto}
+.back{color:var(--accent);font-weight:700}
+td{vertical-align:middle}
+.im{width:84px}
+.im span{display:grid;place-items:center;width:72px;height:72px;border-radius:10px;background:#fff;border:1px solid var(--line);color:#5a6270;font-size:12px;line-height:1.2;text-align:center;overflow:hidden}
+.im img{width:100%;height:100%;object-fit:contain}
+.br{width:17%}.ct{width:12%}.cg{width:17%}
+.lk{width:130px;white-space:nowrap}
+a.vw{display:inline-block;padding:7px 12px;border:1px solid var(--accent);border-radius:10px;color:var(--accent);font-weight:700;font-size:14px;text-decoration:none}
+a.vw:hover{background:var(--accent);color:var(--on)}
+ul.sv a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+thead th{position:sticky;top:0;background:var(--bg);z-index:1}
+progress{width:100%;height:14px;accent-color:var(--accent)}
+@media(max-width:760px){.t thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.t tr{display:grid;grid-template-columns:84px 1fr;column-gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.t td{display:block;width:auto;padding:1px 0;border:0;text-align:left}.t td:not(.im){grid-column:2}.t td.im{grid-column:1;grid-row:1/span 6}.t.ns tr{grid-template-columns:1fr}.t.ns td{grid-column:1}.t td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-size:14px}}
+@media(max-width:600px){nav a{padding:11px 10px;font-size:15px}.bar select{flex:1 1 140px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1><a href="#/">Indian pet products and services</a></h1>
+<p id="sum"></p>
+<nav><a href="#/" data-t="products">Products</a><a href="#/services" data-t="services">Services</a><a href="#/websites" data-t="sites">Websites</a></nav>
+</div></header>
+<main class="w" id="m"></main>
+<script src="data/index.js"></script>
+<script>
+{
+const D=PET_DATA,S=D.sites,C=D.cats,by=Object.fromEntries(S.map(s=>[s.d,s])),M=document.getElementById('m');
+const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),n=x=>x.toLocaleString('en-IN');
+const $=q=>M.querySelector(q),store={},wait={};
+window.PET={load(d,o){store[d]=o;wait[d]?.()}};
+const load=d=>store[d]?Promise.resolve(store[d]):new Promise((ok,no)=>{wait[d]=()=>ok(store[d]);const t=document.createElement('script');t.src='data/'+d+'.js';t.onerror=no;document.head.append(t)});
+const tag=s=>`<span class="tag ${s.shop?'y':''}">${s.shop?'Shopify':'Not Shopify'}</span>`;
+const total=S.reduce((a,s)=>a+s.n,0);
+document.getElementById('sum').textContent=`${n(total)} products and the services of ${S.length} Indian pet websites. Pet food is left out. Checked ${D.date}.`;
+const topCats=s=>Object.entries(s.c).sort((a,b)=>b[1]-a[1]).filter(c=>C[c[0]]!=='Other').slice(0,4).map(c=>C[c[0]]).join(', ');
+const words=q=>q.toLowerCase().split(/\s+/).filter(Boolean);
+const F={q:'',kind:'all',shop:'all'};
+
+function sites(){
+  M.innerHTML=`<div class="bar"><input type="search" id="q" aria-label="Search websites" placeholder="Search a website, city or service" value="${e(F.q)}">
+  <select id="kind" aria-label="What they offer"><option value="all">Products and services</option><option value="p">Sells products</option><option value="s">Offers services</option></select>
+  <select id="shop" aria-label="Shopify or not"><option value="all">Shopify and others</option><option value="y">Shopify only</option><option value="n">Not Shopify</option></select></div>
+  <p class="note" id="c" aria-live="polite"></p><div class="grid" id="g"></div><div id="x"></div>`;
+  $('#kind').value=F.kind;$('#shop').value=F.shop;
+  const draw=()=>{const w=words(F.q);const L=S.filter(s=>(F.kind==='all'||(F.kind==='p'?s.n:s.s.length))&&(F.shop==='all'||s.shop===(F.shop==='y'))&&w.every(x=>(s.name+' '+s.d+' '+s.city+' '+s.s.map(x=>x[0]).join(' ')+' '+topCats(s)).toLowerCase().includes(x)));
+    $('#c').textContent=`${L.length} websites, ${L.filter(s=>s.shop).length} on Shopify`;
+    $('#g').innerHTML=L.map(s=>`<a class="card" href="#/site/${e(s.d)}"><div class="row"><div><h2>${e(s.name)}</h2><span class="dom">${e(s.d)}${s.city?' · '+e(s.city):''}</span></div>${tag(s)}</div>
+    ${s.n?`<p><span class="k">${n(s.n)} products:</span> ${e(topCats(s)||'mixed')}</p>`:''}${s.s.length?`<p><span class="k">Services:</span> ${e(s.s.slice(0,5).map(x=>x[0]).join(', '))}${s.s.length>5?` and ${s.s.length-5} more`:''}</p>`:''}</a>`).join('')||'<p>No website matches. Try a shorter word or clear the filters.</p>'};
+  $('#q').oninput=v=>{F.q=v.target.value;draw()};$('#kind').onchange=v=>{F.kind=v.target.value;draw()};$('#shop').onchange=v=>{F.shop=v.target.value;draw()};draw();
+  $('#x').innerHTML=`<h2 class="s">Websites that could not be read</h2><p class="note">These are pet websites too, but they blocked automatic reading or were not responding, so nothing is listed for them.</p><ul class="sv">${D.blocked.map(b=>`<li>${e(b[0])} <span class="sub">${e(b[1])}</span></li>`).join('')}</ul><h2 class="s">Left out because they only sell food</h2><p>${D.foodOnly.map(e).join(', ')}</p>`;
+}
+
+const href=(s,u)=>!u?s.url:/^https?:/.test(u)?u:s.url+u;
+const sl=(s,u,t,c)=>`<a${c?` class="${c}"`:''} href="${e(href(s,u))}" target="_blank" rel="noopener noreferrer">${e(t)}</a>`;
+const PETS=[['','All pets'],['D','Dog'],['C','Cat'],['F','Fish'],['B','Bird'],['S','Small pets']];
+// rows: [name, category, price, path, pets, in stock, image, maker, domain]
+const img=r=>{if(!r[6])return'';const k=r[6].indexOf('/');return store[r[8]].i[r[6].slice(0,k)]+r[6].slice(k+1)};
+const small=u=>u.includes('cdn.shopify.com')||u.includes('/cdn/shop/')?u+'?width=160':u;
+const maker=r=>r[7]<0?'':store[r[8]].m[r[7]];
+const opts=(all,L)=>`<option value="">${all}</option>`+L.map(([v,l])=>`<option value="${e(v)}">${e(l)}</option>`).join('');
+const low=new WeakMap(),text=r=>{let t=low.get(r);if(!t)low.set(r,t=(r[0]+' '+maker(r)+' '+by[r[8]].name).toLowerCase());return t};
+const csv=(name,head,rows)=>{const c=x=>{x=String(x);if(/^[=+\-@]/.test(x))x="'"+x;return'"'+x.replace(/"/g,'""')+'"'};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+[head,...rows].map(r=>r.map(c).join(',')).join('\r\n')],{type:'text/csv'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+addEventListener('error',v=>{const t=v.target;if(t.tagName==='IMG')t.parentNode.textContent='No image'},true);
+function list(box,rows,all){
+  const f={q:'',b:'',c:'',k:'',p:'',o:''};let lim=60,L=[];
+  const cc={},cs={},bs={};for(const r of rows){cc[r[1]]=(cc[r[1]]||0)+1;if(all){const s=by[r[8]];bs[r[8]]=1;cs[s.city]=(cs[s.city]||0)+1}}
+  box.innerHTML=`<div class="bar"><input type="search" data-f="q" aria-label="Search products" placeholder="Search a product or brand">
+  ${all?`<select data-f="b" aria-label="Brand">${opts('All brands',Object.keys(bs).map(d=>[d,by[d].name]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})))}</select><select data-f="c" aria-label="City">${opts('All cities',Object.keys(cs).filter(Boolean).sort().map(c=>[c,`${c} (${n(cs[c])})`]))}</select>`:''}
+  <select data-f="k" aria-label="Category">${opts('All categories',Object.entries(cc).sort((a,b)=>(C[a[0]]==='Other')-(C[b[0]]==='Other')||b[1]-a[1]).map(([k,v])=>[k,`${C[k]} (${n(v)})`]))}</select>
+  <select data-f="p" aria-label="Pet">${opts('All pets',PETS.slice(1))}</select>
+  <select data-f="o" aria-label="Sort">${opts('Mixed order',[['lo','Price: low to high'],['hi','Price: high to low'],['az','Name: A to Z']])}</select><button id="csv">Download list</button></div>
+  <p class="note" id="pc" aria-live="polite"></p><table class="t"><thead><tr>${all?'<th class="br">Brand</th>':''}<th class="im">Image</th>${all?'<th class="ct">City</th>':''}<th>Product</th><th class="cg">Category</th><th class="p">Price</th></tr></thead><tbody id="pt"></tbody></table><button class="more" id="pm">Show more</button>`;
+  const row=r=>{const s=by[r[8]],u=img(r),m=maker(r);return`<tr>${all?`<td class="br"><a href="#/site/${e(s.d)}"><b>${e(s.name)}</b></a><span class="sub">${s.shop?'Shopify':'Not Shopify'}</span></td>`:''}<td class="im"><span>${u?`<img src="${e(small(u))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:'No image'}</span></td>${all?`<td class="ct">${e(s.city||'Not listed')}</td>`:''}<td><a href="${e(s.url+r[3])}" target="_blank" rel="noopener noreferrer">${e(r[0])}</a>${m||!r[5]?`<span class="sub">${e([m&&'Made by '+m,!r[5]&&'Out of stock'].filter(Boolean).join(' · '))}</span>`:''}</td><td class="cg">${e(C[r[1]])}</td><td class="p">${r[2]?'₹'+n(r[2]):'See site'}</td></tr>`};
+  const paint=()=>{$('#pt').innerHTML=L.slice(0,lim).map(row).join('');$('#pm').hidden=L.length<=lim;$('#pc').textContent=L.length?`${n(L.length)} products`:'No product matches. Try another word or clear a filter.'};
+  const draw=()=>{const w=words(f.q);lim=60;L=rows.filter(r=>(!f.k||r[1]===+f.k)&&(!f.b||r[8]===f.b)&&(!f.c||by[r[8]].city===f.c)&&(!f.p||r[4].includes(f.p))&&w.every(x=>text(r).includes(x)));
+    if(f.o==='az')L.sort((a,b)=>a[0].localeCompare(b[0]));else if(f.o)L.sort((a,b)=>!a[2]-!b[2]||(f.o==='lo'?a[2]-b[2]:b[2]-a[2]));paint()};
+  let t;box.querySelector('.bar').oninput=v=>{const k=v.target.dataset.f;if(!k)return;f[k]=v.target.value;clearTimeout(t);t=setTimeout(draw,k==='q'?180:0)};
+  $('#pm').onclick=()=>{lim+=100;paint()};
+  $('#csv').onclick=()=>csv('pet-products.csv',['Brand','Image','City','Product','Category','Price (INR)','Made by','Shopify','In stock','Link'],L.map(r=>{const s=by[r[8]];return[s.name,img(r),s.city,r[0],C[r[1]],r[2]||'',maker(r),s.shop?'Yes':'No',r[5]?'Yes':'No',s.url+r[3]]}));
+  draw();
+}
+
+async function site(d){
+  const s=by[d];if(!s){M.innerHTML='<p>That website is not in the list. <a class="back" href="#/websites">See all websites</a></p>';return}
+  M.innerHTML=`<a class="back" href="#/websites">← All websites</a><div class="row" style="flex-wrap:wrap;margin-top:12px"><div><h2 style="margin:0;font-size:30px;line-height:1.1">${e(s.name)}</h2><span class="dom">${e(s.d)}${s.city?' · '+e(s.city):''}</span></div><a class="go" href="${e(s.url)}" target="_blank" rel="noopener noreferrer">Open website</a></div>
+  <p>${tag(s)} ${!s.shop?e(s.plat?'Built with '+s.plat:'Custom built, or platform not detected'):''}</p>
+  <h2 class="s">Services</h2>${s.s.length?`<ul class="sv">${s.s.map(x=>`<li>${sl(s,x[1],x[0])}</li>`).join('')}</ul>`:'<p class="note">No services found on this website.</p>'}${s.sp.length?`<details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding:10px 0">Service price list (${n(s.sp.length)})</summary><table><tbody>${s.sp.map(x=>`<tr><td>${sl(s,x[2],x[0])}</td><td class="p">${x[1]?'₹'+n(x[1]):'See site'}</td></tr>`).join('')}</tbody></table></details>`:''}
+  <h2 class="s">Products</h2>${s.n?(s.pt?'<p class="note">This store has no full product list, so some of its products may be missing here.</p>':'')+(s.np?'<p class="note">Most prices could not be read for this store. Open a product to see its price.</p>':'')+'<div id="pl"><p>Loading products…</p></div>':'<p class="note">No non-food products found on this website.</p>'}`;
+  if(!s.n)return;
+  try{const o=await load(d);if(location.hash!=='#/site/'+d)return;
+    list($('#pl'),o.p.map(r=>[...r,d]),false)}
+  catch{$('#pl').innerHTML='<p>The product file did not load. Keep the data folder next to index.html and reload.</p>'}
+}
+
+async function products(){
+  const L=S.filter(s=>s.n);M.innerHTML=`<p id="lp">Loading products from ${L.length} websites…</p><progress max="${L.length}" value="0" aria-label="Loading"></progress>`;
+  let k=0,bad=0;const q=[...L];await Promise.all(Array(12).fill().map(async()=>{while(q.length){const s=q.shift();try{await load(s.d)}catch{bad++}k++;const p=M.querySelector('progress');if(p)p.value=k}}));
+  if(tab()!=='products')return;
+  const rows=[];const A=L.map(s=>(store[s.d]?.p||[]).map(r=>[...r,s.d]));for(let i=0,go=1;go;i++){go=0;for(const a of A)if(a[i]){rows.push(a[i]);go=1}}
+  M.innerHTML=`${bad?`<p class="note">${bad} websites did not load. Reload the page to try again.</p>`:''}<div id="pl"></div>`;list($('#pl'),rows,true);
+}
+
+const G=[['Grooming & spa',/groom|\bspa\b|bath|haircut|trim|nail|shedding|tick & flea/i],['Boarding & day care',/board|day ?care|hostel|hotel|stay|sitter|sitting/i],['Training',/train|academy|course|workshop|behaviour/i],['Dog walking',/walk/i],['Vet & clinic',/vet|clinic|consult|hospital|surg|diagnos|lab|vaccin|dental|emergency|physio|ology|blood|health|telehealth|microchip|dna|pharmacy|end-of-life|diet|nutrition|titer|dermacare|hydrotherapy|kitten care|skin check/i],['Relocation & travel',/relocat|travel|taxi|import|export|corporate moves|transport|kennels|certificate/i],['Funeral & cremation',/cremat|burial|funeral|memorial|ash|freezer|ice box|ambulance/i],['Adoption',/adopt/i],['Insurance',/insur/i],['Aquarium care',/aquarium/i]];
+const type=(x,d)=>(G.find(g=>g[1].test(x))||(/colouring|de-?matting|massage|styling|deep clean|paw pads|eyes and ears|coat repair|destaining|furr|mouth|essentials|glow up/i.test(x)&&G[0])||(d==='supertails.com'?G[4]:0)||['Other'])[0];
+// rows: [domain, service, type, price, link]
+let SR;
+function services(){
+  SR??=[...S.flatMap(s=>s.s.map(x=>[s.d,x[0],type(x[0],s.d),0,x[1]])),...S.flatMap(s=>s.sp.map(x=>[s.d,x[0],type(x[0],s.d),x[1],x[2]]))];
+  const f={q:'',k:'',c:'',b:''};let lim=80,L=[];const cc={},bs={},cs={};for(const r of SR){cc[r[2]]=(cc[r[2]]||0)+1;bs[r[0]]=1;if(by[r[0]].city)cs[by[r[0]].city]=1}
+  M.innerHTML=`<div class="bar"><input type="search" data-f="q" aria-label="Search services" placeholder="Search a service or brand"><select data-f="b" aria-label="Brand">${opts('All brands',Object.keys(bs).map(d=>[d,by[d].name]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})))}</select><select data-f="c" aria-label="City">${opts('All cities',Object.keys(cs).sort().map(c=>[c,c]))}</select><select data-f="k" aria-label="Service type">${opts('All service types',Object.entries(cc).sort((a,b)=>(a[0]==='Other')-(b[0]==='Other')||b[1]-a[1]).map(([k,v])=>[k,`${k} (${n(v)})`]))}</select><button id="csv">Download list</button></div>
+  <p class="note" id="pc" aria-live="polite"></p><table class="t ns"><thead><tr><th style="width:24%">Brand</th><th style="width:16%">City</th><th>Service</th><th style="width:18%">Type</th><th class="p">Price</th><th class="lk">Link</th></tr></thead><tbody id="pt"></tbody></table><button class="more" id="pm">Show more</button>`;
+  const paint=()=>{$('#pt').innerHTML=L.slice(0,lim).map(r=>{const s=by[r[0]];return`<tr><td><a href="#/site/${e(s.d)}"><b>${e(s.name)}</b></a><span class="sub">${s.shop?'Shopify':'Not Shopify'}</span></td><td>${e(s.city||'Not listed')}</td><td>${sl(s,r[4],r[1])}</td><td>${e(r[2])}</td><td class="p">${r[3]?'₹'+n(r[3]):'See site'}</td><td class="lk">${sl(s,r[4],r[4]?'View service':'Open website','vw')}</td></tr>`}).join('');$('#pm').hidden=L.length<=lim;$('#pc').textContent=L.length?`${n(L.length)} services from ${new Set(L.map(r=>r[0])).size} brands`:'No service matches. Try another word or clear a filter.'};
+  const draw=()=>{const w=words(f.q);lim=80;L=SR.filter(r=>(!f.k||r[2]===f.k)&&(!f.b||r[0]===f.b)&&(!f.c||by[r[0]].city===f.c)&&w.every(x=>(r[1]+' '+r[2]+' '+by[r[0]].name).toLowerCase().includes(x)));paint()};
+  M.querySelector('.bar').oninput=v=>{const k=v.target.dataset.f;if(k){f[k]=v.target.value;draw()}};
+  $('#pm').onclick=()=>{lim+=100;paint()};
+  $('#csv').onclick=()=>csv('pet-services.csv',['Brand','City','Service','Type','Price (INR)','Shopify','Link'],L.map(r=>{const s=by[r[0]];return[s.name,s.city,r[1],r[2],r[3]||'',s.shop?'Yes':'No',href(s,r[4])]}));draw();
+}
+
+const tab=()=>{const h=location.hash.slice(2);return h.startsWith('site/')||h==='websites'?'sites':h==='services'?h:'products'};
+function route(){const h=location.hash.slice(2),p=tab();
+  document.querySelectorAll('nav a').forEach(a=>{const on=a.dataset.t===p;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  scrollTo(0,0);h.startsWith('site/')?site(h.slice(5)):p==='sites'?sites():p==='services'?services():products()}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,613 @@
+apetterlife.in: Constant Support Nutrition Consult 6000
+apetterlife.in: Quick Nutrition Consult - 30 Minute Video Call 500
+apetterlife.in: Kitten Nutrition Consult 5000
+apetterlife.in: Basic Nutrition Consult (Cat) 3500
+apetterlife.in: Puppy Nutrition Consult 5000
+apetterlife.in: Basic Nutrition Consult (Dog) 3500
+aquaclubonline.com: CO2 Cylinder Refill Service Reliable Aquarium Safe 0
+aquaclubonline.com: Aquarium Maintenance Service 0
+fureverkare.com: Vet Consultation 999
+goofytails.com: Pet Consultation Skin & Allergies 500
+goofytails.com: Pet Consultation Puppy & Kitten Care package 500
+goofytails.com: Pet Consultation Emergency 24 x 7 1500
+goofytails.com: Vet Consulting - Late Evening 700
+goofytails.com: Pet Consultation OPD 500
+goofytails.com: Online Consultation with Vet 500
+ithinkpets.com: Instant Consult 499
+justdogsstore.com: Book a vet appointment (163 vets) 0
+justdogsstore.com: Book a pet spa appointment (31 locations) 100
+petkonnect.in: Dog License - Renewal (Mumbai Only) 531
+petkonnect.in: Dog License - First Time (Mumbai Only) 649
+supertails.com: Feline Spay 7999
+supertails.com: Canine Spay 9999
+supertails.com: Cat Pregnant Spay 20000
+supertails.com: Dog Pregnant Spay 22000
+supertails.com: Cat Spay with Pyometra 12999
+supertails.com: Dog Spay with Pyometra 18999
+supertails.com: Supertails+ Surgery Package - Cat Spay with pyometra 12999
+supertails.com: Supertails+ Surgery Package - Canine Neutering  (One or both retained) 14999
+supertails.com: Supertails+ Surgery Package - Feline Neutering  (One or both retained) 10999
+supertails.com: Consultation - Surgery 599
+supertails.com: Complete Grooming (Long Coat Breeds)- Cats 2299
+supertails.com: Festive Care Consult 499
+supertails.com: Bath and Dry + Color - Long coat 1499
+supertails.com: Bath and Dry + Color - Short Coat 1499
+supertails.com: Rabies Vaccination @ Supertails Clinics 99
+supertails.com: Grooming Glow Up 0
+supertails.com: Short Consult + FIP treatment 300
+supertails.com: Pregnant spay 17000
+supertails.com: Monsoon Skin Check 0
+supertails.com: Soft tissue Surgery - Mammary Mass Removal 14999
+supertails.com: Care Carnival Bath & Dry (Dog) 499
+supertails.com: Care Carnival Bath & Dry (Cat) 499
+supertails.com: Emergency Stabilisation 3499
+supertails.com: Coombs Test 900
+supertails.com: Supertails+ Surgery Package - Feline Neutering 8999
+supertails.com: Supertails+ Surgery Package - Feline Spaying 10999
+supertails.com: Supertails+ Surgery Package - Canine Neutering 12999
+supertails.com: Supertails+ Surgery Package - Canine Spaying 14999
+supertails.com: Procedure - Mass Excision 2999
+supertails.com: Kennel Cough Vaccine - Canine 899
+supertails.com: Consultation - General Physical 99
+supertails.com: Complete Grooming (Dog) 1499
+supertails.com: Complete Grooming (Cat) 1499
+supertails.com: Soft Tissue Surgery - Uterine Prolapse- Feline 8999
+supertails.com: Soft Tissue Surgery - Splenectomy- Canine 15999
+supertails.com: Soft Tissue Surgery - Inguinal Hernia- Feline 5999
+supertails.com: Soft Tissue Surgery - Hygroma- Unilateral 10999
+supertails.com: Soft tissue package - Urinary Bladder Cystotomy - Feline 8999
+supertails.com: PCR Feline 9 Panel 7500
+supertails.com: PCR Feline 7 Panel 8000
+supertails.com: Expert Styling 699
+supertails.com: Fur Trim 1199
+supertails.com: Complete Grooming (Long Coat Breeds)- Small Dogs (<10kg) 2499
+supertails.com: Complete Grooming (Long Coat Breeds)- Medium Dogs (10-25kg) 2699
+supertails.com: Weekday Complete Grooming (Long Coat Breeds) Dog Medium 8499
+supertails.com: Weekday Complete Grooming (Long Coat Breeds) Dog Small 7899
+supertails.com: Weekday Complete Grooming (Long Coat Breeds) Cat 7199
+supertails.com: Weekday Complete Grooming (Short Coat Breeds) Dog Large 6899
+supertails.com: Weekday Complete Grooming (Short Coat Breeds) Dog Medium 5999
+supertails.com: Weekday Complete Grooming (Short Coat Breeds) Cat 5599
+supertails.com: Weekday Bath & Dry Dog Medium 3399
+supertails.com: Weekday Bath & Dry Dog Small 3099
+supertails.com: Weekday Bath & Dry Cat 3399
+supertails.com: Anyday Complete Grooming (Long Coat Breeds) Dog Large 10399
+supertails.com: Anyday Complete Grooming (Long Coat Breeds) Dog Medium 9699
+supertails.com: Anyday Complete Grooming (Long Coat Breeds) Cat 8199
+supertails.com: Anyday Complete Grooming (Short Coat Breeds) Dog Large 7899
+supertails.com: Anyday Complete Grooming (Short Coat Breeds) Dog Small 6099
+supertails.com: Anyday Bath & Dry Dog Medium 3899
+supertails.com: Anyday Bath & Dry Dog Small 3499
+supertails.com: Anyday Bath & Dry Cat 3899
+supertails.com: Face Trim 399
+supertails.com: Complete Grooming (Long Coat Breeds)- Large Dogs (>25kg) 2899
+supertails.com: Complete Grooming (Long Coat Breeds)- Cats 2299
+supertails.com: Dry Shampoo Bath - Kittens 799
+supertails.com: Weekday Complete Grooming (Long Coat Breeds) Dog Large 9099
+supertails.com: Weekday Complete Grooming (Short Coat Breeds) Dog Small 5299
+supertails.com: Weekday Bath & Dry Dog Large 3699
+supertails.com: Anyday Complete Grooming (Long Coat Breeds) Dog Small 8899
+supertails.com: Anyday Complete Grooming (Short Coat Breeds) Dog Medium 6799
+supertails.com: Anyday Complete Grooming (Short Coat Breeds) Cat 6399
+supertails.com: Anyday Bath & Dry Dog Large 4299
+supertails.com: Deworming 199
+supertails.com: Soft Tissue Surgery - Anal Prolapse - Kitten/Puppies 5999
+supertails.com: Soft Tissue Surgery - Uterine Prolapse- Canine 14999
+supertails.com: Consultation Charges - Senior Doctor 799
+supertails.com: Visit Consultation Charges 49
+supertails.com: Unilateral Proptosis Correction with Tarsorrhaphy Canine 12999
+supertails.com: Cytology - EVC 1150
+supertails.com: Evisceration Surgery 9999
+supertails.com: Fecal Examination 700
+supertails.com: LFA- Babesia Gibsoni (lab test) 1440
+supertails.com: LFA- CPV (lab test) 1800
+supertails.com: LFA- FIP (lab test) 1440
+supertails.com: LFA -FPV 1440
+supertails.com: Thoracocentesis - Small 1599
+supertails.com: Fracture Casting 3999
+supertails.com: Thomas Splint application - L 1399
+supertails.com: Thomas Splint application - M 1199
+supertails.com: Thomas Splint application - S 899
+supertails.com: FIP -Rivalta's Test 1200
+supertails.com: FIP -PCR 4000
+supertails.com: Medicated Ear Cleaning -Pyo Clean Oto 499
+supertails.com: Ear Cytology - Ectoparasites 300
+supertails.com: Anal Glands Expression 199
+supertails.com: Anal Gland Cleaning 399
+supertails.com: Sanitary Groom- Large Breed 399
+supertails.com: Sanitary Groom- Medium Breed 399
+supertails.com: Care Visit 0
+supertails.com: Large Dog Complete Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental + Sanitary + Deworming 1099
+supertails.com: Medium Dog Complete Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental + Sanitary + Deworming 999
+supertails.com: Small Dog Complete Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental + Sanitary + Deworming 899
+supertails.com: Cat Complete Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental + Sanitary + Deworming 859
+supertails.com: Large Dog Preventive Essentials Deworming 299
+supertails.com: Medium Dog Preventive Essentials Deworming 259
+supertails.com: Small Dog Preventive Essentials Deworming 159
+supertails.com: Cats Preventive Essentials Deworming 159
+supertails.com: Large Dog - Hygiene Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental 599
+supertails.com: Medium Dog - Hygiene Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental 549
+supertails.com: Small Dog - Hygiene Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental 499
+supertails.com: Cats - Hygiene Essentials Nail & Pawpads + Eyes & Ears + Mouth & Dental 599
+supertails.com: Nursing Charges 299
+supertails.com: Critical Care Charge 399
+supertails.com: Night Odd Hour Charges 400
+supertails.com: Barium Meal/Feeding (lab test) 399
+supertails.com: Echocardiogram 1599
+supertails.com: Albumin: Globulin Ratio (lab test) 300
+supertails.com: Soft tissue package - AHS (Test 0
+supertails.com: Visitation Charges 0
+supertails.com: Platelet Count - Manual 550
+supertails.com: Relaxin - Cat (lab test) 2500
+supertails.com: Vitamin B12 (lab test) 1800
+supertails.com: Zinc (lab test) 1800
+supertails.com: Phenobarbital / Phenobarbitone (lab test) 4450
+supertails.com: Pleural Fluid Analysis 1750
+supertails.com: Total T3 (lab test) 800
+supertails.com: Vitamin D (lab test) 2239
+supertails.com: Rabies-Antibody Titre (lab test) 10999
+supertails.com: Canine Inpatient (Large cage) 2499
+supertails.com: Canine Inpatient (Small Cage) 799
+supertails.com: Intensive Care Unit ICU - Small Cage Hospitalization 2999
+supertails.com: Feline Inpatient (Medium Cage) 2499
+supertails.com: Canine Inpatient (Medium Cage) 999
+supertails.com: External Skeletal Fixation 11999
+supertails.com: Lag Screw Placement 9999
+supertails.com: Ortho - Amputation (Leg) 9999
+supertails.com: Tarsorrhaphy 8999
+supertails.com: Ortho - Amputation (Tail) 8499
+supertails.com: Soft tissue surgery - Ocular entropion ectropion 9999
+supertails.com: Plating Surgery 19999
+supertails.com: Temporary Tarsorrhaphy 12000
+supertails.com: Soft tissue surgery - Ocular Cherry 7999
+supertails.com: Soft tissue surgery - Ocular third eye lid flap 9999
+supertails.com: Cryptorchid Surgery 11999
+supertails.com: Cesarean Section (C-Section) 14999
+supertails.com: Feline Re-suturing 1499
+supertails.com: Feline Inpatient (Small Cage) 1999
+supertails.com: Intensive Care Unit ICU - Large Cage Hospitalization 2999
+supertails.com: Soft tissue surgery - Ocular Enucleation 7999
+supertails.com: Soft tissue surgery - Wound repair (Basic) 4499
+supertails.com: Biopsy 2000
+supertails.com: Soft tissue surgery - Ocular Palpebral mass 7999
+supertails.com: Isolation Ward - Hospitalization 2499
+supertails.com: Ortho - Amputation (Toe) 8499
+supertails.com: Canine Re-suturing 1199
+supertails.com: Dynamic Cross Pinning 19999
+supertails.com: Exploratory Laparotomy Surgery 17999
+supertails.com: Perineal Urethrostomy 25000
+supertails.com: Hernioplasty 20000
+supertails.com: Suture Removal 499
+supertails.com: Ocular Ultrasound 1999
+supertails.com: Soft tissue surgery - Abdominal Mass Removal 20999
+supertails.com: Eye Extirpation 9999
+supertails.com: Stomach or Gastric Tube Intubation 2499
+supertails.com: Soft tissue surgery - Skin Mass Removal - Large 7999
+supertails.com: Soft tissue surgery - Penrose Drain Placement 3499
+supertails.com: Hernia Repair 11999
+supertails.com: Soft tissue surgery - Oral Mass Removal 4999
+supertails.com: Splenectomy 19999
+supertails.com: Spaying with Pathological Conditions 14999
+supertails.com: Soft tissue package - Gastric Dilatation-Volvulus GDV surgical correction 19999
+supertails.com: Urinary Bladder Cystotomy Feline 11999
+supertails.com: Urinary Catheter Placement - Indwelling (Canine) 349
+supertails.com: Anesthetic Intravenous IV Fluid Therapy 999
+supertails.com: Mastectomy Caudal Glands Canine 5999
+supertails.com: Emesis Induction 1199
+supertails.com: Blood Typing 8000
+supertails.com: Epidural injection 1499
+supertails.com: Pyometra Surgery 14999
+supertails.com: Constant rate infusion CRI (per 24hrs) (excl medicine) 1499
+supertails.com: In Hospitalization Sub-cutaneous fluid administration 549
+supertails.com: Urinary Bladder Cystotomy Canine 9999
+supertails.com: Nasolacrimal Flushing 999
+supertails.com: Soft tissue surgery - Umbilical Hernia repair 9999
+supertails.com: Blood Transfusion 4999
+supertails.com: Abscess Flush and Cleaning (Medium) 999
+supertails.com: Abscess Flush and Cleaning (Large) 1499
+supertails.com: Abscess Lancing 1499
+supertails.com: In Consult Sub-cutaneous fluid administration 449
+supertails.com: Abscess Flush and Cleaning (Small) 499
+supertails.com: Ultrasound guided Cystocentesis 3499
+supertails.com: Enema Glycerine Application 299
+supertails.com: Naso-gastric Tube Placement 2999
+supertails.com: Nebulisation per session 849
+supertails.com: Ultrasound Guided Fine Needle Aspirate 2999
+supertails.com: Gastric Decompression Orogastric Tube / Percutaneous Needle 4999
+supertails.com: Urinary Bladder Flushing 399
+supertails.com: Wound cleaning or flushing per 15 min 399
+supertails.com: Hyperthermia Management 999
+supertails.com: Echocardiography: Follow-up 1999
+supertails.com: Hypothermia Management 999
+supertails.com: Echocardiography: First Visit 2999
+supertails.com: Ultrasound - Abdominal 1999
+supertails.com: Vaginal Flushing 399
+supertails.com: Maggot Cleaning (Small) 799
+supertails.com: Wound Dressing (Large) 999
+supertails.com: Emergency Consultation 698
+supertails.com: maggot cleaning medium 1199
+supertails.com: Urine Collection 199
+supertails.com: maggot cleaning large 1499
+supertails.com: Blood Pressure Assessment 599
+supertails.com: Pregnancy Scan 1499
+supertails.com: Seizure Management 1999
+supertails.com: Intravenous IV Catheter Placement- Small 349
+supertails.com: Night Emergency Consultation 999
+supertails.com: Intraosseous Cannula Placement 899
+supertails.com: Aural Haematoma- correction with Haematoma Sponge 8999
+supertails.com: Oxygen Therapy - per hour 749
+supertails.com: Oxygen Therapy - per day (24 hours) 2699
+supertails.com: Abdominocentesis or Cystocentesis 2999
+supertails.com: Oral charcoal or emetic administration 1799
+supertails.com: Thoracocentesis- Medium 4999
+supertails.com: Warmed LRS enema 249
+supertails.com: Gastric lavage 1999
+supertails.com: Ehmer or Velpeau Sling 1999
+supertails.com: Soft tissue surgery - Skin Mass Removal 5999
+supertails.com: Urinary Bladder evacuation and Flushing 599
+supertails.com: Soft tissue surgery - Entropion 9999
+supertails.com: Soft tissue surgery - Cystorrhaphy 11999
+supertails.com: Woods Lamp Exam 399
+supertails.com: Euthanasia Canine 1499
+supertails.com: Skin Scraping (lab test) 500
+supertails.com: Feline Neutering 4999
+supertails.com: Cytology - Ear, body fluid or miscellaneous 400
+supertails.com: Cytology - Blood Smear Analysis 700
+supertails.com: Skin tape strip or tape impression test 400
+supertails.com: Fungal – Cytology 700
+supertails.com: Consultation - General Physical 599
+supertails.com: Babesia 4 panel (Type D) 5400
+supertails.com: Cytology of washes - Cytology of one wash sample 999
+supertails.com: Allergen Panel - Food Reaction Allergy Test - Canine 11000
+supertails.com: AVD - Fluid analysis - Each additional fluid sample from the same animal 999
+supertails.com: Fluid analysis - Cytology (Synovial, pleural, abdominal or pericardial fluid) 1800
+supertails.com: CSF Cytology 1000
+supertails.com: Culture & Sensitivity (lab test) 2350
+supertails.com: Histopathology / Biopsy 2450
+supertails.com: Canine Blood Typing 8000
+supertails.com: Progestrone Analysis 1400
+supertails.com: Feline Blood Typing 8000
+supertails.com: Anti Thyroid Antibody (lab test) 4700
+supertails.com: Blood Cross Matching (lab test) 1800
+supertails.com: Free T3 (lab test) 1100
+supertails.com: Free Testosterone 3600
+supertails.com: TSH (lab test) 800
+supertails.com: Free T4 (lab test) 1100
+supertails.com: Thyroid Profile (lab test) 2400
+supertails.com: Prothrombin Time (lab test) 1100
+supertails.com: Reticulocyte Count 850
+supertails.com: Allergy - Food - Veg (lab test) 9000
+supertails.com: Tick Fever Canine PCR 8 Panel 7000
+supertails.com: Allergy- Food - Non Veg (lab test) 9000
+supertails.com: Allergy - Complete Panel 15000
+supertails.com: Allergy - Respiratory Panel 9000
+supertails.com: Feline PCR Panel 5800
+supertails.com: Canine Pancratic Esterase 1 (lab test) 9000
+supertails.com: Canine Relaxin - Pregnancy Testing 2700
+supertails.com: D - Dimer (lab test) 2400
+supertails.com: SDMA (lab test) 4500
+supertails.com: Radiograph - Digital CR (Second View) 599
+supertails.com: Radiograph - Digital CR (First View) 899
+supertails.com: Mouth & Dental 99
+supertails.com: Oil Massage 719
+supertails.com: KFT - Kidney Function Test 900
+supertails.com: Euthanasia Feline 1499
+supertails.com: KFT - Kidney Function Test Advance 1200
+supertails.com: LFT - Liver Function Test 900
+supertails.com: Electrolytes Test 1000
+supertails.com: LFT - Liver Function Test Advance 1800
+supertails.com: Random Blood Sugar (lab test) 300
+supertails.com: Urine Analysis Advance 1800
+supertails.com: Urine Analysis Basic - Canine 900
+supertails.com: Corona Vaccine 849
+supertails.com: Canine Neutering 7999
+supertails.com: Soft tissue surgery - Feline cryptorchid castration 6999
+supertails.com: Soft tissue surgery supplement - Umbilical Hernia repair during spay Feline 2999
+supertails.com: Soft tissue surgery supplement - Umbilical Hernia repair during spay Canine 2999
+supertails.com: Soft tissue Surgery - Feline caesarian 9999
+supertails.com: Soft tissue - Canine caesarian surgery fee (spay fee is additional) 14999
+supertails.com: Dentistry - Advance Ultrasonic Scaling 7999
+supertails.com: Dentistry - Ultrasonic Scaling 5999
+supertails.com: Soft tissue surgery - Cherry eye Correction per eye by Modified Pocket technique 7999
+supertails.com: Ortho Surgery - Amputation Hind Leg Feline 7499
+supertails.com: Ortho surgery - Amputation Toe Surgery 4999
+supertails.com: Ortho Surgery - Amputation Forelimb Feline 7499
+supertails.com: Ortho Surgery - Amputation Tail - Feline 4999
+supertails.com: Soft tissue package - Urinary Bladder Cystotomy - Canine 12999
+supertails.com: Ortho Surgery - Amputation Tail - Canine 6999
+supertails.com: Soft tissue package - Enterotomy (Foreign Body Removal intestines) - Canine 12999
+supertails.com: Soft tissue package - Gastrotomy (Foreign Body Removal stomach) - Canine 10999
+supertails.com: Soft tissue surgery - Skin mass excision Grade 1 4999
+supertails.com: Soft tissue package - Foreign Body Removal complex or linear 9999
+supertails.com: Soft tissue surgery - Aural Hematoma 5999
+supertails.com: Soft tissue surgery - Skin mass excision Grade 2 5999
+supertails.com: Soft tissue surgery - Canine abdominal cryptorchid castration 10999
+supertails.com: Soft tissue surgery - Canine inguinal crytorchid castration 9999
+supertails.com: Soft tissue package - Perineal Hernia 13999
+supertails.com: Soft tissue Procedure - Skin biopsy per location 2999
+supertails.com: Soft tissue package - Exploratory Laparotomy 12999
+supertails.com: Soft tissue surgery - Unilateral Anal gland Sacculectomy 6999
+supertails.com: Soft tissue surgery - Bilateral Anal gland Sacculectomy 11999
+supertails.com: Soft tissue surgery - Pyometra - Spay Canine 13999
+supertails.com: Pyometra OHE Feline 9999
+supertails.com: Cleft Palate Correction- Feline 6999
+supertails.com: Soft tissue surgery - Oral mass removal Small 8499
+supertails.com: Soft Tissue Surgery - Splenectomy 10999
+supertails.com: Soft tissue surgery - Wound Repair 2999
+supertails.com: Soft tissue Surgery - Feline Urethrotomy 7999
+supertails.com: Soft tissue Surgery - Anal mass removal complex 9999
+supertails.com: Soft tissue surgery - Wart removal per wart 1999
+supertails.com: Soft tissue Surgery - Anal mass removal simple 3999
+supertails.com: Soft tissue Surgery - Umbilical Hernia repair Feline 6999
+supertails.com: Inguinal Hernia - Canine 7999
+supertails.com: Soft tissue package - Canine Urethrotomy 9999
+supertails.com: Soft Tissue Surgery - Umbilical Hernia repair Canine 8999
+supertails.com: Soft tissue Surgery - Subtotal Colectomy Feline 7999
+supertails.com: Bandage Application Medium 899
+supertails.com: Soft tissue Surgery - Subtotal colectomy Canine 15999
+supertails.com: Bandage Application Small 499
+supertails.com: Bandage Application Large 1099
+supertails.com: Splint Application Medium 1499
+supertails.com: Splint Application Large 1799
+supertails.com: Intravenous IV Catheter Placement- large 699
+supertails.com: Splint Application Small 999
+supertails.com: Urinary catheter placement - Urethral flush - Feline 1499
+supertails.com: Cast Application Plaster of Paris - Small 599
+supertails.com: Procedure - Medicated Ear Flush 349
+supertails.com: Fibreglass Cast Application 1399
+supertails.com: Naso-lacrimal cannulation and flush per side 699
+supertails.com: Wound Debridement per 15 min 799
+supertails.com: Sub-cutaneous fluid administration 649
+supertails.com: Flush Tear Duct 549
+supertails.com: IV fluid administration Medium 849
+supertails.com: IV fluid administration small 649
+supertails.com: Procedure - Emesis Induction 349
+supertails.com: IV fluid administration Large 999
+supertails.com: Intra-osseous fluid therapy 649
+supertails.com: Oxygen Therapy - per 15 min 300
+supertails.com: Procedure - Blood Match test - per test 399
+supertails.com: Penrose drain removal 349
+supertails.com: Procedure - Urine Collection 449
+supertails.com: Nebulisation per 15 min 249
+supertails.com: Fine Needle Aspirate 1300
+supertails.com: Diagnostic peritoneal lavage 2999
+supertails.com: Athrocentesis 2499
+supertails.com: Pericardiocentesis 6999
+supertails.com: Gastrostomy tube placement surgical 5999
+supertails.com: Transtrachael wash 2999
+supertails.com: Oesophagostomy tube placement 1999
+supertails.com: Naso-oesophageal tube placement 699
+supertails.com: Tracheostomy 4999
+supertails.com: Thoracostomy tube placement 3999
+supertails.com: Wound cleaning or flushing 449
+supertails.com: Intra-articular injection per joint 599
+supertails.com: Drainage of cyst 699
+supertails.com: Intravenous IV Continuous Rate Infusion (CRI) set-up 599
+supertails.com: Resusutation CPR 1499
+supertails.com: Peritoneal dialysis 2999
+supertails.com: Cast Application Plaster of Paris - Medium 899
+supertails.com: Cast Application Plaster of Paris - Large 1299
+supertails.com: Urine Analysis Basic - Feline 900
+supertails.com: Furr Cut - Styling - Small Breed 1199
+supertails.com: Furr Cut - Styling - Large Breed 1199
+supertails.com: Furr Cut - Styling - Medium Breed 1039
+supertails.com: Furr Trim & Cut - Medium Breed 859
+supertails.com: Furr Trim & Cut - Small Breed 819
+supertails.com: Furr Trim & Cut - Large Breed 899
+supertails.com: Dirt Deep Clean - Medium Breed 319
+supertails.com: Dirt Deep Clean - Small Breed 269
+supertails.com: Mouth and Dental - Large Breed 129
+supertails.com: Dirt Deep Clean - Large Breed 369
+supertails.com: Eyes and Ears 199
+supertails.com: Nail Clip & Trim 199
+supertails.com: Sanitary Groom- Small Breed 399
+supertails.com: Nails and Paw Pads 199
+supertails.com: Paw Pads 199
+supertails.com: Bath and Dry - Small Dogs (<10kg) 999
+supertails.com: Bath and Dry - Medium Dogs (10-30kg) 1099
+supertails.com: Bath and Dry - Large Dogs (>30kg) 1199
+supertails.com: Medicated Bath and Dry - Tick & Flea - Small Breed 349
+supertails.com: Medicated Bath and Dry - Tick & Flea - Large Breed 349
+supertails.com: Medicated Bath and Dry - Tick & Flea - Medium Breed 349
+supertails.com: Medicated Bath and Dry - Fungal/Bacterial - Medium Breed 349
+supertails.com: Medicated Bath and Dry - Fungal/Bacterial - Small Breed 349
+supertails.com: Dematting - Small Breed 599
+supertails.com: Medicated Bath and Dry - Fungal/Bacterial - Large Breed 349
+supertails.com: Dematting - Medium Breed 599
+supertails.com: Dematting - Large Breed 599
+supertails.com: Hairloss, Hairfall - Deshedding - Small Breed 599
+supertails.com: Hairloss, Hairfall - Deshedding - Medium Breed 599
+supertails.com: Coat Repair and Conditioning - Small Breed 499
+supertails.com: Hairloss, Hairfall - Deshedding - Large Breed 599
+supertails.com: Coat Repair and Conditioning - Medium Breed 569
+supertails.com: Coat Repair and Conditioning - Large Breed 699
+supertails.com: Dry Shampoo Bath - Puppies 699
+supertails.com: Small Breed - Essential Cleanse Routine Bath and Dry + Eyes and Ears + Nails and Paw Pads 1399
+supertails.com: Medium Breed - Essential Cleanse Routine Bath and Dry + Eyes and Ears + Nails and Paw Pads 1499
+supertails.com: Complete Grooming (Short Coat Breeds)- Small Dogs (<10kg) 1699
+supertails.com: Large Breed - Essential Cleanse Routine Bath and Dry + Eyes and Ears + Nails and Paw Pads 1599
+supertails.com: Complete Grooming (Short Coat Breeds)- Medium Dogs (10-25kg) 1899
+supertails.com: Luxury Grooming (Long Coat Breeds)- Small Dogs (<10kg) 2149
+supertails.com: Complete Grooming (Short Coat Breeds)- Large Dogs (>25kg) 2199
+supertails.com: Luxury Grooming (Long Coat Breeds)- Large Dogs (>25kg) 2529
+supertails.com: Luxury Grooming (Long Coat Breeds)- Medium Dogs (10-25kg) 2329
+supertails.com: Consultation - Grooming 499
+supertails.com: Mouth and Dental - Medium Breed 129
+supertails.com: Mouth and Dental - Small Breed 129
+supertails.com: Radiograph - Digital CR (Fourth View) 599
+supertails.com: Radiograph - Digital CR (Third View) 599
+supertails.com: Radiograph - Digital CR (Fifth View) 599
+supertails.com: Radiograph - Digital CR (Seventh View) 599
+supertails.com: Radiograph - Digital CR (Sixth View) 599
+supertails.com: Radiograph - Digital CR (Ninth View) 599
+supertails.com: Radiograph - Digital CR (Eighth View) 599
+supertails.com: Tablet/Medication Administration 79
+supertails.com: Follow Up Consultation 399
+supertails.com: Microchipping (including Microchip cost) 2499
+supertails.com: Scalp Vein Placement 299
+supertails.com: Travel Certificate 499
+supertails.com: IR Therapy 399
+supertails.com: Skin Suturing S 599
+supertails.com: Skin Suturing L 1299
+supertails.com: Skin Suturing M 899
+supertails.com: Pressure Bandage 599
+supertails.com: Maggot Wound Cleaning 899
+supertails.com: Sedation Canine 599
+supertails.com: Sedation Feline 399
+supertails.com: Serum Separation (lab test) 199
+supertails.com: Blood Sampling 149
+supertails.com: Destaining & Colour Correction - Small Breed 449
+supertails.com: Wound Dressing 499
+supertails.com: Destaining & Colour Correction - Large Breed 629
+supertails.com: Destaining & Colour Correction - Medium Breed 539
+supertails.com: Clotting Time Estimation (lab test) 399
+supertails.com: Schirmer Tear Test 399
+supertails.com: Fluorescein Eye Test 399
+supertails.com: Deworming administration- Small breed and cats 199
+supertails.com: Deworming administration- Medium breed 249
+supertails.com: Deworming administration- Large breed 299
+supertails.com: Vaccination - General Physical 0
+supertails.com: Blood Grouping (lab test) 1000
+supertails.com: Microchipping Feline 1799
+supertails.com: Microchip Implantation 499
+supertails.com: Microchipping Canine 1799
+supertails.com: Rabies FAT (On Saliva) (lab test) 1500
+supertails.com: Dog Catheterization (Male) 799
+supertails.com: Random Blood Sugar (Accu-Check) 1500
+supertails.com: Cat Catherterization (Male) 799
+supertails.com: Dog Catheterization (Female) 899
+supertails.com: Hematoma - Drainage 599
+supertails.com: Cat Catherterization (Female) 899
+supertails.com: Major Procedure 1199
+supertails.com: Minor Procedure 599
+supertails.com: Local Anesthesia Minor 799
+supertails.com: Lazer Therapy per session 799
+supertails.com: 2hrs Monitoring 599
+supertails.com: Local Anesthesia Major 1299
+supertails.com: 4hrs Monitoring 899
+supertails.com: 8hrs Monitoring 1099
+supertails.com: Cats - Essential Cleanse Routine Bath and Dry + Eyes and Ears + Nails and Paw Pads 1499
+supertails.com: Luxury Grooming (Long Coat Breeds)- Cats 2249
+supertails.com: Complete Grooming (Short Coat Breeds)- Cats 1799
+supertails.com: Furr Cut - Styling - Cats 999
+supertails.com: Bath and Dry - Cats 1099
+supertails.com: Furr Trim & Cut - Cats 849
+supertails.com: Sanitary Groom- Cats 399
+supertails.com: Medicated Bath and Dry - Fungal/Bacterial Treatment - Cats 349
+supertails.com: Medicated Bath and Dry - Tick & Flea Treatment - Cats 349
+supertails.com: Dirt Deep Clean - Cats 269
+supertails.com: Destaining & Colour Correction - Cats 539
+supertails.com: Hairloss, Hairfall - Deshedding - Cats 599
+supertails.com: Coat Repair & Conditioning - Cats 629
+supertails.com: Dematting - Cats 599
+supertails.com: Bath and Dry & Nail Clip - Small Breed 1099
+supertails.com: Bath and Dry & Nail Clip - Cat Breed 1199
+supertails.com: Bath and Dry & Nail Clip - Large Dog Breed 1299
+supertails.com: Bath and Dry & Nail Clip - Medium Dog Breed 1199
+supertails.com: FNAC/FNAB (lab test) 2600
+supertails.com: Copper (lab test) 750
+supertails.com: Cytology - General 800
+supertails.com: Ascitic Fluid Analysis 1750
+supertails.com: APTT (lab test) 1600
+supertails.com: Total T4 (lab test) 1050
+supertails.com: ESTROGEN /ESTRADIOL (E2) (lab test) 1900
+supertails.com: Blood culture - Automated (lab test) 2950
+supertails.com: HISTOPATHOLOGICAL EXAMINATION SMALL 2050
+supertails.com: Culture and sensitivity - BAL/Throat (lab test) 2050
+supertails.com: DEA 1.1 for Dogs (lab test) 8500
+supertails.com: PCR for Feline Pan Leukopenia 4399
+supertails.com: Culture and sensitivity - swab / pus (lab test) 2050
+supertails.com: Feline A.B. AB (lab test) 8500
+supertails.com: Hemoprotozoal(Blood Smear) (lab test) 700
+supertails.com: Fungal Culture (lab test) 3400
+supertails.com: Fibrinogen (lab test) 3000
+supertails.com: PCR for Canine distemper 5150
+supertails.com: Canine Fecal Elastase (lab test) 11900
+supertails.com: Exocrine pancreatic insufficiency test 999
+supertails.com: Surture Removal 299
+supertails.com: Creatine Phosphokinase (lab test) 1150
+supertails.com: Maggot wound Cleaning Small 599
+supertails.com: Bandage Removal 299
+supertails.com: Minor Mandibular Feline fracture Repair 3500
+supertails.com: Soft tissue surgery - Wound Repair (complex) 6499
+supertails.com: Antiseptic Cleaning and Dressing 399
+supertails.com: Soft tissue package - Enterotomy (Foreign Body Removal intestines) - Feline 9999
+supertails.com: Soft tissue package - Gastrotomy (Foreign Body Removal stomach) - Feline 8999
+supertails.com: Calcium Test 300
+supertails.com: PTH (lab test) 4200
+supertails.com: Hair Colouring 1999
+supertails.com: Cortisol AM/PM (lab test) 2150
+supertails.com: ACTH (lab test) 4200
+supertails.com: FSH (lab test) 1050
+supertails.com: Prolactin (lab test) 1100
+supertails.com: Procalcitonin (lab test) 3000
+supertails.com: Anti-Mullerian Hormone (AMH) (lab test) 3400
+supertails.com: Troponin I (lab test) 3000
+supertails.com: Testosterone 1900
+supertails.com: LH (Luteinizing Hormone) (lab test) 1400
+supertails.com: Erythropoietin (lab test) 3240
+supertails.com: Total Calcium (lab test) 360
+supertails.com: NT-PRO BNP (lab test) 6050
+supertails.com: C-Peptide (lab test) 3250
+supertails.com: Cystatin C (lab test) 3600
+supertails.com: Lipase (lab test) 1450
+supertails.com: Fasting serum insulin (lab test) 1440
+supertails.com: KFT: CRT, BUN, Uric Acid (lab test) 518
+supertails.com: Phosphorus (lab test) 350
+supertails.com: PCR for Canine Parvo virus 5450
+supertails.com: Insulin (lab test) 2600
+supertails.com: Glycated Hemoglobin / HbA1c (lab test) 1200
+supertails.com: Fructosamine (lab test) 3550
+supertails.com: LFA-Feline Panleukopenia (lab test) 1800
+supertails.com: Ionized Calcium (lab test) 1100
+supertails.com: Amylase (lab test) 1450
+supertails.com: CK-NAC (lab test) 1100
+supertails.com: Folic Acid (lab test) 2800
+supertails.com: PCR for Ehrlichia SP. 8650
+supertails.com: CRP quantitative (lab test) 1050
+supertails.com: Nasal Wash Cytology 1200
+supertails.com: Giardia Sp. Antigen - LFA (lab test) 1900
+supertails.com: Vaginal Cytology 900
+supertails.com: Acetyl Choline Esterase Antibody (lab test) 12000
+supertails.com: Von Willebrand Factor Antigen (lab test) 18000
+supertails.com: LFA- Rabies Antigen Assay (lab test) 2160
+supertails.com: Synovial Fluid Analysis 1600
+supertails.com: Magnesium (lab test) 1300
+supertails.com: CK-MB (lab test) 1200
+supertails.com: PCR for Anaplasma Sp. 8650
+supertails.com: Fecal Calprotectin (lab test) 12000
+supertails.com: CEA/Carcinoembryonic Antigen (lab test) 1800
+supertails.com: LFA-Enteric Triple Antigen-Canine (lab test) 6250
+supertails.com: AFP/Alpha Fetoprotein (lab test) 2400
+supertails.com: LFA-Canine Distemper (lab test) 1700
+supertails.com: LFA-Canine Parvo Virus (lab test) 3400
+supertails.com: HISTOPATHOLOGICAL EXAMINATION MEDIUM 2750
+supertails.com: PAS (lab test) 3600
+supertails.com: Triglycerides (lab test) 450
+supertails.com: PSA/Prostate specific Antigen (lab test) 1800
+supertails.com: TC/HDL (lab test) 360
+supertails.com: HDL Cholesterol (lab test) 400
+supertails.com: BAL Fluid (lab test) 1400
+supertails.com: Pan Cytokeratin-For epithelial cancers Desmin-For Smooth Muscle / Myoepithelial tumors (lab test) 3800
+supertails.com: Total Cholesterol (lab test) 450
+supertails.com: LDL/HD (lab test) 360
+supertails.com: Grams Stain (lab test) 3600
+supertails.com: Canine Direfilaria immitis (Heartworm)-PCR/ELISA/Knott's Test 3750
+supertails.com: HISTOPATHOLOGY EXAMINATION: SLIDE REVIEW 1900
+supertails.com: HISTOPATHOLOGICAL EXAMINATION LARGE 3500
+supertails.com: Bile Acids (lab test) 2000
+supertails.com: Van-giesons Stain (lab test) 3600
+supertails.com: Lymphoma - Immuno Phenotyping Markers CD3 & CD79a 7500
+supertails.com: VLDL Cholesterol (lab test) 360
+supertails.com: Alpha Smooth Muscle Antigen (lab test) 3800
+supertails.com: Acid Fast Staining (lab test) 3500
+supertails.com: CD-3-For Lymphoma (lab test) 7500
+supertails.com: Masson's Trichrome (lab test) 3600
+supertails.com: CD-20-For Histiocytic Sarcoma CD-31-Platelet/endothelial cells (lab test) 6200
+supertails.com: H.pylori (lab test) 3500
+supertails.com: Toluidine Blue staining (lab test) 4200
+supertails.com: LDL Cholesterol (lab test) 500
+supertails.com: Online Training Consultation 0
+supertails.com: Instant Consultation (10 AM to 7 PM) 599
+theayurpet.com: Online Vet Consultation with Dr. Amrita 640
+urbananimal.co.in: Parentage DNA Test 4500

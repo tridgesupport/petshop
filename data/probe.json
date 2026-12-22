@@ -1,0 +1,4925 @@
+{
+ "caninecraving.in": {
+  "status": 200,
+  "url": "https://caninecraving.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "aquariumfishindia.com": {
+  "status": 200,
+  "url": "https://aquariumfishindia.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "aquaverse.in": {
+  "status": 200,
+  "url": "https://aquaverse.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "barkyard.in": {
+  "status": 200,
+  "url": "https://barkyard.in/",
+  "title": "Barkyard B2B Store",
+  "pet": 118,
+  "india": 144,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 152583,
+  "pjson": 1
+ },
+ "animeal.in": {
+  "status": 200,
+  "url": "https://animeal.in/",
+  "title": "Animeal by Goodman Pet Chemist | Pet Care & Food India",
+  "pet": 1470,
+  "india": 1078,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 2469654,
+  "pjson": 1
+ },
+ "anandapets.com": {
+  "status": 200,
+  "url": "https://anandapets.com/",
+  "title": "Ananda Pets",
+  "pet": 110,
+  "india": 0,
+  "shopSig": [
+   "cdn"
+  ],
+  "plat": "",
+  "len": 38193
+ },
+ "beenaaquarium.com": {
+  "status": 200,
+  "url": "https://beenaaquarium.com/",
+  "title": "Beena Aquarium - Aquarium Super Market in India",
+  "pet": 1954,
+  "india": 275,
+  "shopSig": [],
+  "plat": "OpenCart",
+  "len": 1869819
+ },
+ "boltz.in": {
+  "status": 200,
+  "url": "https://boltz.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "aquariumsindia.com": {
+  "status": 200,
+  "url": "https://www.aquariumsindia.com/",
+  "title": "Aquariums India | Everything you need for your Aquarium",
+  "pet": 97,
+  "india": 48,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 386424
+ },
+ "catofy.com": {
+  "status": 200,
+  "url": "https://catofy.com/",
+  "title": "Catofy",
+  "pet": 364,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 601669,
+  "pjson": 1
+ },
+ "cattitude.in": {
+  "status": 402,
+  "url": "https://www.cattitude.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 57,
+  "pjson": null
+ },
+ "aquazones.in": {
+  "status": 200,
+  "url": "https://www.aquazones.in/",
+  "title": "Online Aquarium Store India | Buy Aquarium Products Online",
+  "pet": 266,
+  "india": 1834,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 619777
+ },
+ "carrymypet.com": {
+  "status": 200,
+  "url": "https://www.carrymypet.com/",
+  "title": "Live Animal Transportation &amp; Relocation Services India | A Pet Travel company",
+  "pet": 274,
+  "india": 36,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 160020
+ },
+ "aquaclubonline.com": {
+  "status": 200,
+  "url": "https://aquaclubonline.com/",
+  "title": "Aqua Club - Online Aquarium Store &amp; Aquascaping Shop Online",
+  "pet": 1309,
+  "india": 267,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 1003382
+ },
+ "cuddlepaws.in": {
+  "status": 200,
+  "url": "https://cuddlepaws.in/",
+  "title": "Your domain is expired",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 10881
+ },
+ "choostix.in": {
+  "status": 200,
+  "url": "https://choostix.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "cureveda.in": {
+  "status": 200,
+  "url": "https://cureveda.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "barkbutler.in": {
+  "status": 200,
+  "url": "https://barkbutler.in/",
+  "title": "Barkbutler Blog",
+  "pet": 48,
+  "india": 52,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 29185
+ },
+ "dearpet.in": {
+  "status": 200,
+  "url": "https://dearpet.in/",
+  "title": "DearPet - Professional Pet Groomers",
+  "pet": 6,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 2108
+ },
+ "collarfolk.com": {
+  "status": 200,
+  "url": "https://youglow-girl.com/",
+  "title": "NAVA4D : Mengenal Perawatan Kecantikan dan Gaya Hidup Sehat di Situs NAVA4D",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 18296
+ },
+ "aadpaws.com": {
+  "err": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+ },
+ "anvispetrelocation.com": {
+  "status": 200,
+  "url": "https://anvispetrelocation.com/",
+  "title": "Pet Relocation Services in India: Expertise You Can Trust",
+  "pet": 276,
+  "india": 44,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 235484
+ },
+ "aquascaping.in": {
+  "status": 200,
+  "url": "https://aquascaping.in/",
+  "title": "Aquascaping : India&#39;s Online Aquarium Store !",
+  "pet": 83,
+  "india": 324,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 370074,
+  "pjson": 1
+ },
+ "dogfather.in": {
+  "status": 200,
+  "url": "https://dogfather.in/password",
+  "title": "&ndash; The Dogfather",
+  "pet": 0,
+  "india": 110,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 108610
+ },
+ "all4pets.in": {
+  "status": 500,
+  "url": "https://www.all4pets.in/",
+  "title": "",
+  "pet": 0,
+  "india": 6,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1568,
+  "pjson": null
+ },
+ "doggo.in": {
+  "err": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+ },
+ "aquatikangels.com": {
+  "status": 200,
+  "url": "https://aquatikangels.com/",
+  "title": "Buy Aquarium, Terrarium &amp; Paludarium Products Online | Aquatik Angels",
+  "pet": 92,
+  "india": 64,
+  "shopSig": [],
+  "plat": "",
+  "len": 350236
+ },
+ "doghouse.in": {
+  "status": 200,
+  "url": "https://doghouse.in/",
+  "title": "Dog House - Dog Boarding, Dog Hostel, Pet Boarding, Dog Boarding",
+  "pet": 250,
+  "india": 4,
+  "shopSig": [],
+  "plat": "",
+  "len": 270603
+ },
+ "dogkart.in": {
+  "status": 200,
+  "url": "https://dogkart.in/",
+  "title": "DogKart",
+  "pet": 488,
+  "india": 303,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 618698,
+  "pjson": 1
+ },
+ "dogseechew.com": {
+  "status": 200,
+  "url": "https://dogseechew.com/",
+  "title": "Dogsee Christmas Special | Festive Deals Up to 50% OFF\n &ndash; dogseeusa",
+  "pet": 86,
+  "india": 12,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1492056,
+  "pjson": 1
+ },
+ "dogsee.in": {
+  "status": 200,
+  "url": "https://dogseechew.com/",
+  "title": "Dogsee Christmas Special | Festive Deals Up to 50% OFF\n &ndash; dogseeusa",
+  "pet": 86,
+  "india": 12,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1492056,
+  "pjson": 1
+ },
+ "dogtrainingindia.com": {
+  "status": 200,
+  "url": "https://dogtrainingindia.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "catbazaar.in": {
+  "status": 200,
+  "url": "https://www.catbazaar.in/",
+  "title": "Buy Best Cat Products &amp; Accessories Online India\n &ndash; catbazaar.in",
+  "pet": 724,
+  "india": 758,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 571615,
+  "pjson": 1
+ },
+ "dogseechew.in": {
+  "status": 200,
+  "url": "https://dogseechew.in/",
+  "title": "Dogsee Chew | Buy Dogsee Yakchews Online at Best Price 🛍️\n &ndash; DogseeIndia",
+  "pet": 108,
+  "india": 2575,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1338303,
+  "pjson": 1
+ },
+ "drpetsapp.com": {
+  "status": 500,
+  "url": "https://drpetsapp.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 125,
+  "pjson": null
+ },
+ "ecoaqua.in": {
+  "status": 200,
+  "url": "https://ecoaqua.in/",
+  "title": "ECOAQUA ENGINEERING SERVICES",
+  "pet": 0,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 6731
+ },
+ "emilypets.in": {
+  "status": 200,
+  "url": "https://emilypets.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "exoticpetsindia.com": {
+  "err": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
+ },
+ "dogtraining.in": {
+  "status": 200,
+  "url": "https://dogtraining.in/",
+  "title": "",
+  "pet": 0,
+  "india": 6,
+  "shopSig": [],
+  "plat": "",
+  "len": 27592
+ },
+ "drools.com": {
+  "status": 200,
+  "url": "https://drools.com/",
+  "title": "Best Pet Food in India for Healthy Dogs &amp; Cats | Drools",
+  "pet": 186,
+  "india": 9,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 309736
+ },
+ "fidojet.in": {
+  "status": 200,
+  "url": "https://fidojet.in/",
+  "title": "Pet relocation services in India — IATA-compliant | FidoJet",
+  "pet": 159,
+  "india": 143,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 298364
+ },
+ "fishkart.in": {
+  "status": 200,
+  "url": "https://fishkart.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "fishbazaarr.in": {
+  "status": 200,
+  "url": "https://fishbazaarr.in/",
+  "title": "Online Aquarium Store India | Filters, Lights, Food – Fish Bazaar",
+  "pet": 598,
+  "india": 1027,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 701149,
+  "pjson": 1
+ },
+ "emilypets.com": {
+  "status": 200,
+  "url": "https://emilypets.com/",
+  "title": "HOME - Emily Wholesale Cat Litter | OEM Private Label Manufacturer",
+  "pet": 233,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 399172
+ },
+ "fishyhub.com": {
+  "status": 200,
+  "url": "https://fishyhub.com/sg",
+  "title": "Aquarium Shop Singapore | Fish, Plants &amp; Care Guides | FishyHub",
+  "pet": 202,
+  "india": 0,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 525214
+ },
+ "dogexpress.in": {
+  "status": 200,
+  "url": "https://dogexpress.in/",
+  "title": "Home - DogExpress",
+  "pet": 698,
+  "india": 281,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 895962
+ },
+ "dogspot.in": {
+  "err": "ENOTFOUND"
+ },
+ "catscart.com": {
+  "status": 200,
+  "url": "https://catscart.com/",
+  "title": "Catscart | Cat Supplies for Indian Homes",
+  "pet": 323,
+  "india": 28,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 535193,
+  "pjson": 1
+ },
+ "dearpet.co": {
+  "status": 200,
+  "url": "https://www.dearpet.co/",
+  "title": "DearPet",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 2257
+ },
+ "dccpets.in": {
+  "status": 200,
+  "url": "https://www.dccpets.in/",
+  "title": "DCC Animal Hospital – Vet Clinics in Delhi, Gurgaon &amp; Jaipur",
+  "pet": 179,
+  "india": 47,
+  "shopSig": [],
+  "plat": "",
+  "len": 192464
+ },
+ "catit.in": {
+  "status": 404,
+  "url": "https://www.catit.in/",
+  "title": "Squarespace - No Such Website",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "Squarespace",
+  "len": 3296
+ },
+ "dattapetfuneral.in": {
+  "status": 200,
+  "url": "https://dattapetfuneral.in/",
+  "title": "Pet Funeral &amp; Cremation Services - Datta Pet Funeral Services",
+  "pet": 158,
+  "india": 103,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 2177548
+ },
+ "dododoggy.com": {
+  "status": 200,
+  "url": "https://dododoggy.com/",
+  "title": "Find Dog Vets, Groomers &amp; Boarding in India | DodoDoggy",
+  "pet": 290,
+  "india": 52,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 287296
+ },
+ "cessnalifeline.com": {
+  "status": 200,
+  "url": "https://cessnalifeline.com/",
+  "title": "Cessna Lifeline | Veterinary Hospital | Pet Retreat &amp; Stores",
+  "pet": 235,
+  "india": 37,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 482275
+ },
+ "expomx.in": {
+  "status": 200,
+  "url": "https://www.expomx.in/",
+  "title": "Buy Live Pet Online at EXPOMX.IN",
+  "pet": 242,
+  "india": 1287,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 861435,
+  "pjson": 1
+ },
+ "aquariumproductsindia.com": {
+  "status": 403,
+  "url": "https://expireddomains.com/domain/aquariumproductsindia.com?utm_source=redi",
+  "title": "Attention Required! | Cloudflare",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5667
+ },
+ "backwateraquatics.com": {
+  "status": 200,
+  "url": "https://backwateraquatics.com/",
+  "title": "Best Aquarium Accessories Store in India | Back Water Aquatics",
+  "pet": 266,
+  "india": 76,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 627428
+ },
+ "barkbutler.com": {
+  "status": 200,
+  "url": "https://www.petbutler.com/locations/ann-arbor-michigan-pooper-scooper/",
+  "title": "Pooper Scooper Service in Ann Arbor, MI - Dog Waste Removal",
+  "pet": 326,
+  "india": 0,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 328454
+ },
+ "barkery.in": {
+  "err": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+ },
+ "barksnlicks.com": {
+  "err": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
+ },
+ "bestfish4u.com": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "bookwithwecare.in": {
+  "status": 200,
+  "url": "https://bookwithwecare.in/",
+  "title": "We Care Multispeciality Pet Hospital | Veterinary Care",
+  "pet": 152,
+  "india": 55,
+  "shopSig": [],
+  "plat": "",
+  "len": 45802
+ },
+ "bowwow.in": {
+  "status": 200,
+  "url": "https://www.bowwowpetstore.com/",
+  "title": "Bow Wow Spa &amp; Pet Store | Premium Grooming, Boarding &amp; Care",
+  "pet": 417,
+  "india": 10,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1028424
+ },
+ "bunnycart.com": {
+  "status": 200,
+  "url": "https://www.bunnycart.com/",
+  "title": "bunnycart.com",
+  "pet": 50,
+  "india": 20,
+  "shopSig": [],
+  "plat": "Magento 2"
+ },
+ "canine.co.in": {
+  "err": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+ },
+ "canineelite.com": {
+  "status": 403,
+  "url": "https://www.hugedomains.com/domain_profile.cfm?d=canineelite.com",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5420
+ },
+ "cannapet.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "captainzack.in": {
+  "status": 200,
+  "url": "https://captainzack.in/",
+  "title": "Captain Zack Pet Care Products, Pet Supply Store,Pet Shop Online India",
+  "pet": 103,
+  "india": 446,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 758774,
+  "pjson": 1
+ },
+ "cathouse.in": {
+  "status": 200,
+  "url": "https://cathouse.in/",
+  "title": "Comfortable &amp; Stylish Cat Houses for Every Home | Cat House",
+  "pet": 218,
+  "india": 147,
+  "shopSig": [
+   "cdn"
+  ],
+  "plat": "WordPress",
+  "len": 62644
+ },
+ "delightmovers.com": {
+  "status": 200,
+  "url": "https://delightmovers.com/india/",
+  "title": "Top Moving Services in India | Packers and Movers Near Me",
+  "pet": 10,
+  "india": 95,
+  "shopSig": [],
+  "plat": "",
+  "len": 225146
+ },
+ "floofers.co.in": {
+  "status": 503,
+  "url": "https://floofers.co.in/",
+  "title": "503 Service Temporarily Unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 592
+ },
+ "coatsandpaws.com": {
+  "status": 200,
+  "url": "https://coatsandpaws.com/",
+  "title": "Buy Luxury Dog Accessories Online | Collars, Leashes &amp; Harnesses | Coats &amp; Paws",
+  "pet": 83,
+  "india": 9,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 521899
+ },
+ "dogtrainers.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "furrytail.in": {
+  "status": 200,
+  "url": "https://furrytail.in/",
+  "title": "furrytail.in",
+  "pet": 0,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 77006
+ },
+ "happypettings.com": {
+  "status": 200,
+  "url": "https://happypettings.com/",
+  "title": "Pet Boarding",
+  "pet": 166,
+  "india": 4,
+  "shopSig": [],
+  "plat": "",
+  "len": 104197
+ },
+ "furballstory.com": {
+  "status": 200,
+  "url": "https://furballstory.com/",
+  "title": "Fur Ball Story - Ayurvedic Healing for Pets",
+  "pet": 295,
+  "india": 175,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 786119,
+  "pjson": 1
+ },
+ "happypuppyorganics.com": {
+  "status": 200,
+  "url": "https://happypuppyorganics.com/",
+  "title": "Happy Puppy Organics - Natural and Organic Products for Pets",
+  "pet": 43,
+  "india": 1454,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 919946,
+  "pjson": 1
+ },
+ "furrmeals.com": {
+  "status": 200,
+  "url": "https://furrmeals.com/",
+  "title": "Buy food for pets, Bone Broth &amp; Treats - FurrMeals",
+  "pet": 108,
+  "india": 37,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 468564,
+  "pjson": 1
+ },
+ "greenaqua.in": {
+  "status": 200,
+  "url": "https://greenaqua.in/",
+  "title": "STP maintenance services  Hyderabad - Green Aqua",
+  "pet": 0,
+  "india": 7,
+  "shopSig": [],
+  "plat": "",
+  "len": 170735
+ },
+ "houseofpaws.in": {
+  "status": 200,
+  "url": "https://houseofpaws.in/",
+  "title": "houseofpaws.in",
+  "pet": 0,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 77093
+ },
+ "houseoffurry.com": {
+  "status": 200,
+  "url": "https://houseoffurry.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "justdogs.in": {
+  "status": 200,
+  "url": "https://justdogs.in/",
+  "title": "Online Pet Store &amp; Quick Delivery | JUSTDOGS",
+  "pet": 1261,
+  "india": 925,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 359356
+ },
+ "furryflyers.com": {
+  "status": 200,
+  "url": "https://www.furryflyers.com/",
+  "title": "furryflyers.com",
+  "pet": 50,
+  "india": 20,
+  "shopSig": [],
+  "plat": ""
+ },
+ "hamsterindia.com": {
+  "status": 500,
+  "url": "https://www.hamsterindia.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 0
+ },
+ "goodboy.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=goodboy.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5349
+ },
+ "liveaquaria.in": {
+  "status": 200,
+  "url": "https://liveaquaria.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "lanapaws.com": {
+  "status": 200,
+  "url": "https://lanapaws.com/",
+  "title": "Online Pet Shop for Personalised Dog Accessories | Lana Paws",
+  "pet": 269,
+  "india": 21,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 258834,
+  "pjson": 1
+ },
+ "marshallspetzone.com": {
+  "status": 200,
+  "url": "https://www.marshallspetzone.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 0
+ },
+ "maxpetz.com": {
+  "status": 200,
+  "url": "https://www.maxpetz.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1733
+ },
+ "maxpetz.in": {
+  "status": 200,
+  "url": "https://maxpetz.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "medium.com": {
+  "status": 403,
+  "url": "https://www.medium.com/",
+  "title": "Attention Required! | Cloudflare",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5570
+ },
+ "meowsi.in": {
+  "status": 200,
+  "url": "https://meowsi.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "mewandco.in": {
+  "status": 200,
+  "url": "https://mewandco.in/password",
+  "title": "Mew &amp; co.",
+  "pet": 0,
+  "india": 50,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 84966
+ },
+ "monkoodog.com": {
+  "status": 200,
+  "url": "https://monkoodog.com/",
+  "title": "Best Veterinary Services in India - Monkoodog",
+  "pet": 438,
+  "india": 20,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 268199
+ },
+ "justdogsstore.com": {
+  "status": 200,
+  "url": "https://www.justdogsstore.com/",
+  "title": "JUSTDOGS: Online Pet Store India | Dog &amp; Cat Food, Accessories",
+  "pet": 615,
+  "india": 14,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 305600
+ },
+ "muttofcourse.com": {
+  "status": 200,
+  "url": "https://muttofcourse.com/",
+  "title": "Get Pet Accessories – Mutt of Course",
+  "pet": 204,
+  "india": 67,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 588227,
+  "pjson": 1
+ },
+ "mylopaws.com": {
+  "status": 200,
+  "url": "https://mylopaws.com/",
+  "title": "Mylopaws: Pet Travel, Dermacare, Homes &amp; Shopping",
+  "pet": 228,
+  "india": 55,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 148419
+ },
+ "mrnmrspet.com": {
+  "status": 200,
+  "url": "https://www.mrnmrspet.com/",
+  "title": "mrnmrspet.com",
+  "pet": 50,
+  "india": 20,
+  "shopSig": [],
+  "plat": ""
+ },
+ "nutripaws.in": {
+  "status": 200,
+  "url": "https://nutripaws.in/",
+  "title": "nutripaws.in",
+  "pet": 0,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 77001
+ },
+ "nootie.in": {
+  "status": 200,
+  "url": "https://www.nootie.in/",
+  "title": "Pet Food, Treats and Wellness | Nootie",
+  "pet": 378,
+  "india": 643,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 473481,
+  "pjson": 1
+ },
+ "ofypets.com": {
+  "status": 200,
+  "url": "https://ofypets.com/",
+  "title": "Ofypets - Your Pet Partner",
+  "pet": 873,
+  "india": 674,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 971059,
+  "pjson": 1
+ },
+ "hempstrol.com": {
+  "status": 200,
+  "url": "https://www.hempstrol.com/",
+  "title": "India's #1 Online Store of CBD Oil, THC Oil, Cannabis &amp; Hemp Products | Hempstrol",
+  "pet": 60,
+  "india": 158,
+  "shopSig": [],
+  "plat": "OpenCart",
+  "len": 163119
+ },
+ "jerhigh.in": {
+  "status": 200,
+  "url": "https://jerhigh.in/",
+  "title": "Jerhigh-Home",
+  "pet": 247,
+  "india": 304,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 207560
+ },
+ "kikinpooch.com": {
+  "status": 402,
+  "url": "https://kikinpooch.com/",
+  "title": "Store unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "header"
+  ],
+  "plat": "",
+  "len": 10358,
+  "pjson": null
+ },
+ "offleash.in": {
+  "status": 200,
+  "url": "https://www.offleash.in/",
+  "title": "Offleash",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 106086
+ },
+ "pawfectfoods.in": {
+  "status": 200,
+  "url": "https://www.pawfectfoods.in/",
+  "title": "Pawfect | All Natural Dog &amp; Cat Food, Treats &amp; Supplements",
+  "pet": 608,
+  "india": 675,
+  "shopSig": [],
+  "plat": "Magento",
+  "len": 597858
+ },
+ "pawlife.in": {
+  "status": 200,
+  "url": "https://pawlife.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "pawgypets.com": {
+  "status": 200,
+  "url": "https://pawgypets.com/",
+  "title": "India&#39;s Best Pet Clothing Online Shopping Store-Pawgy Pets",
+  "pet": 2423,
+  "india": 2038,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1511050,
+  "pjson": 1
+ },
+ "fluffyn.co.in": {
+  "status": 200,
+  "url": "https://www.fluffyn.co.in/",
+  "title": "Fluffyn — India's Trusted Pet Care App | Pets, Grooming &amp; Pet Products",
+  "pet": 107,
+  "india": 65,
+  "shopSig": [],
+  "plat": "",
+  "len": 29589
+ },
+ "furryfriends.in": {
+  "status": 200,
+  "url": "https://www.furryfriends.in/",
+  "title": "Home | Furry Friends",
+  "pet": 41,
+  "india": 70,
+  "shopSig": [],
+  "plat": "Wix",
+  "len": 954555
+ },
+ "jawsnpaws.in": {
+  "status": 200,
+  "url": "https://www.jawsnpaws.in/",
+  "title": "Discounted Pet Products | Jaws n Paws",
+  "pet": 556,
+  "india": 208,
+  "shopSig": [],
+  "plat": "Wix",
+  "len": 1568884
+ },
+ "kennelclub.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=kennelclub.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5359
+ },
+ "pawsindia.com": {
+  "status": 200,
+  "url": "https://pawsindia.com/",
+  "title": "Pawsindia: Pet Store Online | Pet Products Online | Pet Shop Online",
+  "pet": 830,
+  "india": 71,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 960686,
+  "pjson": 1
+ },
+ "gmpg.org": {
+  "status": 200,
+  "url": "https://www.gmpg.org/",
+  "title": "Welcome to GMPG",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1698
+ },
+ "pawshonline.in": {
+  "status": 200,
+  "url": "https://nahdi.me/",
+  "title": "KINGFUN - Cổng Game Kingfun.com Chính Thức | Tải App +99K",
+  "pet": 0,
+  "india": 1,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 111516
+ },
+ "k9school.in": {
+  "status": 200,
+  "url": "https://www.k9school.in/",
+  "title": "K9 School | Best Dog Training &amp; Handler Courses in India Now",
+  "pet": 187,
+  "india": 210,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 295293
+ },
+ "pawfectlymade.in": {
+  "err": "ECONNREFUSED"
+ },
+ "jollypet.in": {
+  "status": 200,
+  "url": "https://www.jollypet.in/",
+  "title": "JollyPet - Pet Store India",
+  "pet": 14,
+  "india": 18,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 41111
+ },
+ "papapawsome.com": {
+  "status": 200,
+  "url": "https://www.papapawsome.com/",
+  "title": "Papa Pawsome",
+  "pet": 112,
+  "india": 66,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 437726,
+  "pjson": 1
+ },
+ "pawsncollars.com": {
+  "status": 200,
+  "url": "https://pawsncollars.com/",
+  "title": "Best Pet Food, Treats, Supplies and Accessories Online in India",
+  "pet": 2147,
+  "india": 65,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1476196,
+  "pjson": 1
+ },
+ "goofytails.in": {
+  "status": 200,
+  "url": "https://www.goofytails.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 28
+ },
+ "flyingfur.in": {
+  "status": 200,
+  "url": "https://flyingfur.in/",
+  "title": "Flying Fur &#8211; Pet Grooming At Your Doorstep",
+  "pet": 19,
+  "india": 247,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 183395
+ },
+ "forfurs.com": {
+  "status": 200,
+  "url": "https://forfurs.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "fourleggedbabies.com": {
+  "status": 200,
+  "url": "https://www.fourleggedbabies.com/",
+  "title": "Luxury dog products | Dog Collars | Beds | Bandanas | Harness\n&ndash; FourLeggedBabies",
+  "pet": 361,
+  "india": 108,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 566326,
+  "pjson": 1
+ },
+ "furmacie.com": {
+  "status": 200,
+  "url": "https://furmacie.com/",
+  "title": "Furmacie — Our Pets, Our Family. Their Health, Our Priority.",
+  "pet": 2,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 10596
+ },
+ "furrlovers.com": {
+  "status": 200,
+  "url": "https://www.furrlovers.com/",
+  "title": "Online Pet Store for Dogs & Cats in India - Furrlovers",
+  "pet": 806,
+  "india": 13,
+  "shopSig": [],
+  "plat": "",
+  "len": 363551
+ },
+ "globalpetrelocation.co": {
+  "status": 200,
+  "url": "https://globalpetrelocation.co/",
+  "title": "International Pet Relocation Services | India, USA &amp; Worldwide",
+  "pet": 175,
+  "india": 41,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 386716
+ },
+ "globalpetrelocation.co.in": {
+  "status": 200,
+  "url": "https://globalpetrelocation.co/",
+  "title": "International Pet Relocation Services | India, USA &amp; Worldwide",
+  "pet": 175,
+  "india": 41,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 386716
+ },
+ "goofytails.com": {
+  "status": 200,
+  "url": "https://goofytails.com/",
+  "title": "Honest and Holistic Pet Nutrition| Dog and Cat Products | Goofy Tails\n&ndash; GoofyTails",
+  "pet": 881,
+  "india": 108,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 672276,
+  "pjson": 1
+ },
+ "headsupfortails.com": {
+  "status": 200,
+  "url": "https://headsupfortails.com/",
+  "title": "Shop Everything for Your Pets Online at HUFT",
+  "pet": 1268,
+  "india": 162,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 3236776,
+  "pjson": 1
+ },
+ "houseofmeows.com": {
+  "status": 200,
+  "url": "https://houseofmeows.com/",
+  "title": "House of Meows",
+  "pet": 515,
+  "india": 47,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 565009,
+  "pjson": 1
+ },
+ "in.pinterest.com": {
+  "status": 200,
+  "url": "https://in.pinterest.com/",
+  "title": "Pinterest - India",
+  "pet": 0,
+  "india": 1,
+  "shopSig": [],
+  "plat": "",
+  "len": 1438320
+ },
+ "indiapetshop.com": {
+  "status": 200,
+  "url": "https://www.indiapetshop.com/",
+  "title": "Online Pet Store for Pet Accessories &amp; Supplies | India Pet Shop",
+  "pet": 749,
+  "india": 69,
+  "shopSig": [],
+  "plat": "",
+  "len": 232208
+ },
+ "indiefur.com": {
+  "status": 200,
+  "url": "https://www.indiefur.com/",
+  "title": "Indiefur - Aquarium Store Serving International Brands.",
+  "pet": 1125,
+  "india": 380,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1506335
+ },
+ "ithinkpets.com": {
+  "status": 200,
+  "url": "https://ithinkpets.com/",
+  "title": "Buy Pet Medicines, Dog Food &amp; Cat Food Online | Trusted Veterinary Pharmacy | IThinkPets",
+  "pet": 3336,
+  "india": 34,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 682203
+ },
+ "manjupetsstudio.in": {
+  "status": 200,
+  "url": "https://www.manjupetsstudio.in/",
+  "title": "Manju Pets Studio — Premium Pet Grooming at Your Doorstep",
+  "pet": 10,
+  "india": 1,
+  "shopSig": [],
+  "plat": "",
+  "len": 1065
+ },
+ "pawsitivepetcare.in": {
+  "status": 200,
+  "url": "https://www.pawsitivepetcare.in/",
+  "title": "Pawsitive Pet Care | Vet Clinic, Grooming & Pet Shop",
+  "pet": 179,
+  "india": 34,
+  "shopSig": [],
+  "plat": "",
+  "len": 195869
+ },
+ "pawsome.in": {
+  "status": 200,
+  "url": "https://pawsome.in/",
+  "title": "PAWsome.in &#8211; International pet relocations from/to India",
+  "pet": 52,
+  "india": 211,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 99869
+ },
+ "karmakarkennel.in": {
+  "status": 200,
+  "url": "https://karmakarkennel.in/",
+  "title": "Karmakar Kennel | Pet Shop Online Cash On Delivery - Karmakar Kennel",
+  "pet": 202,
+  "india": 241,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 186762
+ },
+ "pawricle.com": {
+  "status": 200,
+  "url": "https://www.pawricle.com/",
+  "title": "Pawricle | Pet Care and AI Wellness App India",
+  "pet": 161,
+  "india": 33,
+  "shopSig": [],
+  "plat": "Wix",
+  "len": 867026
+ },
+ "kashikaspamperedpaws.com": {
+  "status": 200,
+  "url": "https://kashikaspamperedpaws.com/",
+  "title": "Kashika's Pampered Paws | Luxury Pet Care &amp; Wellness in Mumbai",
+  "pet": 25,
+  "india": 7,
+  "shopSig": [],
+  "plat": "",
+  "len": 11839
+ },
+ "pawrulz.com": {
+  "status": 200,
+  "url": "https://pawrulz.com/",
+  "title": "A pet care guidance platform - Costs, Food, health &amp; hygiene",
+  "pet": 1693,
+  "india": 14,
+  "shopSig": [],
+  "plat": "OpenCart",
+  "len": 618443
+ },
+ "pawsomepet.in": {
+  "status": 200,
+  "url": "https://pawsomepet.in/",
+  "title": "",
+  "pet": 22,
+  "india": 2,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 110477
+ },
+ "pawtales.in": {
+  "status": 200,
+  "url": "https://pawtales.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petaholic.com": {
+  "status": 200,
+  "url": "https://petaholic.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petique.in": {
+  "status": 200,
+  "url": "https://petique.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petkart.in": {
+  "err": "ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "pethub.in": {
+  "status": 200,
+  "url": "https://pethub.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "pawstory.in": {
+  "err": "ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "petlover.in": {
+  "status": 200,
+  "url": "https://petlover.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petlogix.in": {
+  "status": 200,
+  "url": "https://petlogix.in/",
+  "title": "Natural Pet Grooming Products | Dog Shampoo, Conditioner - Petlogix",
+  "pet": 132,
+  "india": 169,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 331256,
+  "pjson": 1
+ },
+ "petkonnect.in": {
+  "status": 200,
+  "url": "https://www.petkonnect.in/",
+  "title": "India&#39;s Best Pets Online Shopping Store-Petkonnect",
+  "pet": 510,
+  "india": 475,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 420719,
+  "pjson": 1
+ },
+ "petmaza.com": {
+  "status": 200,
+  "url": "https://petmaza.com/",
+  "title": "Your domain is expired",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 10881
+ },
+ "petlovers.in": {
+  "status": 200,
+  "url": "https://petlovers.in/en-gb",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 38325
+ },
+ "petlife.in": {
+  "err": "ECONNRESET"
+ },
+ "petluxe.in": {
+  "status": 402,
+  "url": "https://petluxe.in/",
+  "title": "Store unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "header"
+  ],
+  "plat": "",
+  "len": 10358,
+  "pjson": null
+ },
+ "petlux.in": {
+  "status": 200,
+  "url": "https://petlux.in/",
+  "title": "Pet Lux",
+  "pet": 11,
+  "india": 110,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 118412,
+  "pjson": 1
+ },
+ "petnest.in": {
+  "status": 200,
+  "url": "https://thepetnest.com/",
+  "title": "ThePetNest - Book Pet Groomer, Boarder, Vet & Walker online",
+  "pet": 841,
+  "india": 6,
+  "shopSig": [],
+  "plat": "",
+  "len": 169888
+ },
+ "petindiaonline.com": {
+  "status": 200,
+  "url": "https://petindiaonline.com/",
+  "title": "Buy Pet Products, Food and Accessories from pgpet petindiaonline",
+  "pet": 295,
+  "india": 5,
+  "shopSig": [],
+  "plat": "",
+  "len": 85505
+ },
+ "petoria.in": {
+  "status": 503,
+  "url": "https://www.petoria.in/",
+  "title": "503 Service Unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 2399
+ },
+ "petpalace.in": {
+  "status": 200,
+  "url": "https://petpalace.in/",
+  "title": "PetPalace - Your Pet&#x27;s Best Friend",
+  "pet": 15,
+  "india": 3,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 49684
+ },
+ "petofy.com": {
+  "status": 200,
+  "url": "https://petofy.com/",
+  "title": "One-stop solution for all Pet Services in your City - Petofy",
+  "pet": 35,
+  "india": 1,
+  "shopSig": [],
+  "plat": "",
+  "len": 62715
+ },
+ "petpeople.in": {
+  "status": 200,
+  "url": "https://petpeople.in/",
+  "title": "Join the Pet People Community | Pet People",
+  "pet": 162,
+  "india": 17,
+  "shopSig": [],
+  "plat": "",
+  "len": 207080
+ },
+ "petmart.in": {
+  "status": 200,
+  "url": "https://petmart.in/",
+  "title": "",
+  "pet": 0,
+  "india": 5,
+  "shopSig": [],
+  "plat": "",
+  "len": 27502
+ },
+ "petplanet.in": {
+  "err": "ENOTFOUND"
+ },
+ "petrelocation.in": {
+  "status": 200,
+  "url": "https://petrelocation.in/",
+  "title": "Pet Relocation Services in India | Road, Train and Air",
+  "pet": 275,
+  "india": 147,
+  "shopSig": [],
+  "plat": "",
+  "len": 47319
+ },
+ "petrelocationindia.com": {
+  "status": 404,
+  "url": "https://www.petrelocationindia.com/",
+  "title": "ConnectYourDomain Error | Wix.com",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 2357
+ },
+ "petsandpeople.in": {
+  "status": 200,
+  "url": "https://petsandpeople.in/",
+  "title": "Shop premium handmade artisanal toys &amp; lifestyle products for pets\n &ndash; Pets and People Co.",
+  "pet": 95,
+  "india": 304,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 203974,
+  "pjson": 1
+ },
+ "petparent.in": {
+  "err": "ECONNREFUSED"
+ },
+ "petscare.in": {
+  "status": 200,
+  "url": "https://petscare.in/en-gb",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 38325
+ },
+ "petmedicine.co": {
+  "status": 200,
+  "url": "https://petmedicine.co/",
+  "title": "Online Pet Pharmacy | Limited Time Discount – PetMedicine.co",
+  "pet": 667,
+  "india": 11,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 245720
+ },
+ "petcare.co.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=petcare.co.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5359
+ },
+ "petmojo.in": {
+  "status": 500,
+  "url": "https://rajasthanpatwari.co.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 0
+ },
+ "petsathi.in": {
+  "status": 402,
+  "url": "https://www.petsathi.in/",
+  "title": "Store unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "header"
+  ],
+  "plat": "",
+  "len": 10358,
+  "pjson": null
+ },
+ "petsense.in": {
+  "status": 200,
+  "url": "https://www.petsense.in/",
+  "title": "PetSense by Droolzy — AI Smart Collar for Healthier Animals",
+  "pet": 1,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 4762
+ },
+ "petfelicity.com": {
+  "status": 400,
+  "url": "https://www.facebook.com/petfelicity",
+  "title": "Error",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1557
+ },
+ "petsfolio.in": {
+  "status": 403,
+  "url": "https://www.petsfolio.in/",
+  "title": "403 Forbidden",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 787
+ },
+ "petmultiverse.in": {
+  "status": 200,
+  "url": "https://petmultiverse.in/",
+  "title": "Pet Store Online India | Hamsters, Small &amp; Exotic Pets",
+  "pet": 399,
+  "india": 1348,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 541404
+ },
+ "petsgroomers.com": {
+  "status": 200,
+  "url": "https://www.petsgroomers.com/",
+  "title": "Petgroomers — Dog &amp; Cat Grooming at Home, Across India",
+  "pet": 91,
+  "india": 32,
+  "shopSig": [],
+  "plat": "",
+  "len": 51252
+ },
+ "petsheart.in": {
+  "status": 200,
+  "url": "https://petsheart.in/",
+  "title": "Shop Best Pet Online Store in India | PetsHeart",
+  "pet": 350,
+  "india": 911,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 261227
+ },
+ "petshop18.com": {
+  "status": 200,
+  "url": "https://petshop18.com/",
+  "title": "Petshop18.com — Coming Soon",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1645
+ },
+ "petsemporium.in": {
+  "status": 200,
+  "url": "https://www.petsemporium.in/",
+  "title": "Pets Emporium",
+  "pet": 84,
+  "india": 43,
+  "shopSig": [],
+  "plat": "",
+  "len": 36345
+ },
+ "pawspace.in": {
+  "status": 200,
+  "url": "https://pawspace.in/",
+  "title": "Pet Care at Home in Bangalore: Grooming &amp; More | PawSpace",
+  "pet": 469,
+  "india": 734,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1038762
+ },
+ "perfectpooch.co.in": {
+  "status": 404,
+  "url": "https://yingtsai-eye.com.tw/",
+  "title": "404 Not Found",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1616
+ },
+ "petanddogfuneralservices.in": {
+  "status": 200,
+  "url": "https://www.petanddogfuneralservices.in/",
+  "title": "Pet Dog and Cat Cremation & Burial Services",
+  "pet": 63,
+  "india": 75,
+  "shopSig": [],
+  "plat": "",
+  "len": 25803
+ },
+ "petbacker.com": {
+  "status": 200,
+  "url": "https://www.petbacker.com/",
+  "title": "Home Dog Boarding, Pet Sitting, Dog Walking App | PetBacker",
+  "pet": 705,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 283176
+ },
+ "petbacker.in": {
+  "status": 200,
+  "url": "https://www.petbacker.in/",
+  "title": "Home Dog Boarding, Pet Sitting, Dog Walking App | PetBacker",
+  "pet": 739,
+  "india": 155,
+  "shopSig": [],
+  "plat": "",
+  "len": 323988
+ },
+ "petboarding.in": {
+  "status": 403,
+  "url": "https://www.petboarding.in/",
+  "title": "403 Forbidden",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 787
+ },
+ "petbro.in": {
+  "err": "ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "petcab.in": {
+  "status": 503,
+  "url": "https://petcab.in/",
+  "title": "Service Suspended",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 243
+ },
+ "petcarians.in": {
+  "status": 200,
+  "url": "https://petcarians.in/",
+  "title": "PetCarians India – Trusted Pet Sitters Near You",
+  "pet": 32,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 2585
+ },
+ "petcart.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petcentral.in": {
+  "status": 200,
+  "url": "https://m.slotcity777.com/",
+  "title": "S666 ⭐️ Link Vào Trang Chủ s666.com | Đăng Ký S666 Tặng 666K",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 109695
+ },
+ "petclub.in": {
+  "err": "ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "petco.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petfly.in": {
+  "status": 200,
+  "url": "https://petfly.in/",
+  "title": "Pet Relocation Services India | Petfly",
+  "pet": 196,
+  "india": 408,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 216979
+ },
+ "petfrnd.com": {
+  "status": 200,
+  "url": "https://petfrnd.com/",
+  "title": "PetFrnd — Book Pet Grooming, Boarding, Day-care &amp; Training in India",
+  "pet": 35,
+  "india": 4,
+  "shopSig": [],
+  "plat": "",
+  "len": 103055
+ },
+ "petfuneralbangalore.in": {
+  "status": 200,
+  "url": "https://petfuneralbangalore.in/",
+  "title": "Pet Funeral Services Bangalore",
+  "pet": 85,
+  "india": 227,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 200007
+ },
+ "petfuneralservices.in": {
+  "status": 200,
+  "url": "https://www.petfuneralservices.in/",
+  "title": "Pet Funeral Services in Bangalore | Pet Cremation &amp; Burial",
+  "pet": 136,
+  "india": 202,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 236965
+ },
+ "petglam.in": {
+  "status": 200,
+  "url": "https://www.petglam.in/",
+  "title": "Premium Dog And Cat Accessories | Shop Stylish Pet Accessories Online\n &ndash; Pet Glam",
+  "pet": 323,
+  "india": 410,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 635510,
+  "pjson": 1
+ },
+ "pethairset.com": {
+  "status": 200,
+  "url": "https://pethairset.com/",
+  "title": "At-Home Dog &amp; Cat Grooming | Pet Hair Set",
+  "pet": 202,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 141002
+ },
+ "petshop.co.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=petshop.co.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5363
+ },
+ "petstoreindia.com": {
+  "status": 200,
+  "url": "https://petstoreindia.com/",
+  "title": "petstoreindia.com",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 84741
+ },
+ "petstation.in": {
+  "status": 200,
+  "url": "https://petstation.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petsup.in": {
+  "status": 200,
+  "url": "https://petsup.in/",
+  "title": "PetsUp Dog Accessories | Pet Supplies | Pet Products",
+  "pet": 113,
+  "india": 81,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 98643,
+  "pjson": 1
+ },
+ "petlifeindia.co": {
+  "status": 200,
+  "url": "https://petlifeindia.co/",
+  "title": "Petlife India — Pet Parent &amp; Pet Buddy App",
+  "pet": 200,
+  "india": 16,
+  "shopSig": [],
+  "plat": "",
+  "len": 62775
+ },
+ "petshopindia.com": {
+  "status": 200,
+  "url": "https://petshopindia.com/",
+  "title": "Online Dog Food India Largest Pet Store All Pets Products",
+  "pet": 315,
+  "india": 33,
+  "shopSig": [],
+  "plat": "OpenCart",
+  "len": 388447
+ },
+ "petmed.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petspot.in": {
+  "status": 200,
+  "url": "https://www.petspot.in/",
+  "title": "Pet Relocation India &amp; Worldwide | PetSpot",
+  "pet": 93,
+  "india": 68,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 64700
+ },
+ "petmeds.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petsfirst.care": {
+  "status": 200,
+  "url": "https://www.petsfirst.care/",
+  "title": "Pets First | Vet Hospital &amp; Home Pet Care in Bangalore",
+  "pet": 159,
+  "india": 55,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 248899
+ },
+ "petskart.com": {
+  "status": 200,
+  "url": "https://furniturechoice.com/shop/1/petskart/",
+  "title": "Pets Kart | Pet Supplies &amp; Buying Guides",
+  "pet": 586,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 73438
+ },
+ "petsetgo.co.in": {
+  "status": 200,
+  "url": "https://petsetgo.co.in/",
+  "title": "Pet Set Go - Pet Clothing, Pet Toys and Pet T-shirts",
+  "pet": 191,
+  "india": 861,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 995862,
+  "pjson": 1
+ },
+ "petsetgo.in": {
+  "status": 200,
+  "url": "https://petsetgo.in/",
+  "title": "ALO789 ⭐️ Tải ALO789.COM IOS/APK Chính Thức 2026",
+  "pet": 0,
+  "india": 143,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 84514
+ },
+ "petsfolio.com": {
+  "status": 200,
+  "url": "https://www.petsfolio.com/in/",
+  "title": "Petsfolio - Premium Dog Walking, Training, Grooming &amp; Boarding Services",
+  "pet": 238,
+  "india": 6,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 134901
+ },
+ "petshine.in": {
+  "status": 200,
+  "url": "https://petshine.in/",
+  "title": "Pet Grooming at Home | Dog &amp; Cat Grooming | PetShine",
+  "pet": 201,
+  "india": 185,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 163415
+ },
+ "petsitters.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petsonly.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petzz.com": {
+  "status": 200,
+  "url": "https://petzz.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petter.in": {
+  "status": 200,
+  "url": "https://www.petter.in/",
+  "title": "Petter: Home Vet Visits, Online Consultations &amp; Pet Care in India",
+  "pet": 5,
+  "india": 24,
+  "shopSig": [],
+  "plat": "",
+  "len": 18570
+ },
+ "petzone.in": {
+  "status": 200,
+  "url": "https://www.maxpetz.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1733
+ },
+ "petsy.online": {
+  "status": 200,
+  "url": "https://zigly.com/",
+  "title": "Trusted Online Pet Store | Premium Pet Food, Toys &amp; Supplies\n | Zigly",
+  "pet": 3851,
+  "india": 2105,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 6342936,
+  "pjson": 1
+ },
+ "petszoo.in": {
+  "status": 200,
+  "url": "https://petszoo.in/",
+  "title": "PetsZoo.In | Your Pet Family in Airapuram, Kerala",
+  "pet": 14,
+  "india": 9,
+  "shopSig": [],
+  "plat": "",
+  "len": 3301
+ },
+ "petterati.com": {
+  "status": 200,
+  "url": "https://www.petterati.com/",
+  "title": "Pet Grooming &amp; Pet Care Products - Shop Now &ndash; Petterati.com",
+  "pet": 132,
+  "india": 33,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 326238,
+  "pjson": 1
+ },
+ "snugglepaws.in": {
+  "status": 402,
+  "url": "https://snugglepaws.in/",
+  "title": "Store unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "header"
+  ],
+  "plat": "",
+  "len": 10358,
+  "pjson": null
+ },
+ "snoutscout.in": {
+  "err": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
+ },
+ "sploot.space": {
+  "status": 200,
+  "url": "https://sploot.space/",
+  "title": "Sploot: Dog Parenting | Walking &amp; Grooming | Dog Food Online",
+  "pet": 465,
+  "india": 20,
+  "shopSig": [],
+  "plat": "",
+  "len": 325828
+ },
+ "scoopyscrub.com": {
+  "status": 200,
+  "url": "https://scoopyscrub.com/",
+  "title": "Pets Grooming Parlour &#8211; Pets Grooming Parlour",
+  "pet": 37,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 47925
+ },
+ "supertails.com": {
+  "status": 200,
+  "url": "https://supertails.com/",
+  "title": "Online Pet Store, Shop Pet Supplies and Products: Supertails",
+  "pet": 1726,
+  "india": 63,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1721099,
+  "pjson": 1
+ },
+ "sparklingpet.com": {
+  "err": "ERR_TLS_CERT_ALTNAME_INVALID"
+ },
+ "poochmate.com": {
+  "status": 200,
+  "url": "https://www.poochmate.com/",
+  "title": "Online Pet Store | Dog Beds| Dog Travel Beds| Dog Clothes | PoochMate",
+  "pet": 245,
+  "india": 86,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 329254,
+  "pjson": 1
+ },
+ "tailslife.com": {
+  "status": 200,
+  "url": "https://tailslife.com/",
+  "title": "Tailslife: Complete Pet Care App",
+  "pet": 66,
+  "india": 36,
+  "shopSig": [],
+  "plat": "",
+  "len": 34263
+ },
+ "petzlifeworld.in": {
+  "status": 200,
+  "url": "https://www.petzlifeworld.in/",
+  "title": "All Types of Aquarium and Pet Supplies\n &ndash; PetzLifeWorld",
+  "pet": 490,
+  "india": 561,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 667023,
+  "pjson": 1
+ },
+ "thatdogintuxedo.com": {
+  "status": 200,
+  "url": "https://thatdogintuxedo.com/",
+  "title": "Dog Bow ties, Bandanas &amp; Dog Collars - Shop Online for Dog Accessories\n    \n    \n\n     &ndash; \n    That D",
+  "pet": 314,
+  "india": 48,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 428632,
+  "pjson": 1
+ },
+ "talesoftails.in": {
+  "status": 200,
+  "url": "https://talesoftails.in/",
+  "title": "Tales of Tails — The Pet Store &amp; Spa, Ahmedabad",
+  "pet": 72,
+  "india": 32,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 104098
+ },
+ "shop.petsfirst.care": {
+  "status": 200,
+  "url": "https://shop.petsfirst.care/",
+  "title": "Pet Warehouse: India&#39;s best Online Pet Shop for Pet Supplies.",
+  "pet": 623,
+  "india": 38,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 869527,
+  "pjson": 1
+ },
+ "skatrs.com": {
+  "status": 200,
+  "url": "https://skatrs.com/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petvogue.in": {
+  "err": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
+ },
+ "tailsncoffee.com": {
+  "status": 200,
+  "url": "https://tailsncoffee.com/",
+  "title": "Pet Experience Center in Gurgaon - Tails &amp; Coffee",
+  "pet": 384,
+  "india": 0,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 354724
+ },
+ "thepetnest.com": {
+  "status": 200,
+  "url": "https://thepetnest.com/",
+  "title": "ThePetNest - Book Pet Groomer, Boarder, Vet & Walker online",
+  "pet": 841,
+  "india": 6,
+  "shopSig": [],
+  "plat": "",
+  "len": 169888
+ },
+ "pettracker.in": {
+  "status": 200,
+  "url": "https://www.pettracker.in/",
+  "title": "pettracker.in — For Sale",
+  "pet": 11,
+  "india": 8,
+  "shopSig": [],
+  "plat": "",
+  "len": 9285
+ },
+ "petwale.com": {
+  "status": 200,
+  "url": "https://www.petwale.com/",
+  "title": "PetWale - superior quality products for dogs &amp; cats made in India",
+  "pet": 28,
+  "india": 86,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "WooCommerce",
+  "len": 356512,
+  "pjson": 1
+ },
+ "petswag.in": {
+  "status": 200,
+  "url": "https://petswag.in/",
+  "title": "Petswag Pet Grooming Salon Academy Kalyan | Mumbai&#039;s Top Dog Groomers",
+  "pet": 81,
+  "india": 144,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 377003
+ },
+ "themancha.com": {
+  "status": 403,
+  "url": "https://www.themancha.com/",
+  "title": "403 - FORBIDDEN",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 17106
+ },
+ "pupkart.com": {
+  "status": 200,
+  "url": "https://www.pupkart.com/",
+  "title": "Pupkart India's Best Online Pet Shop � Buy Pet Food, Products & Accessories in India",
+  "pet": 2609,
+  "india": 88,
+  "shopSig": [],
+  "plat": "",
+  "len": 265284
+ },
+ "respectfullypetcremation.com": {
+  "status": 200,
+  "url": "https://www.respectfullypetcremation.com/",
+  "title": "Pet Cremation in Delhi &amp; NCR | Respectfully Pet Cremation",
+  "pet": 219,
+  "india": 34,
+  "shopSig": [],
+  "plat": "",
+  "len": 197830
+ },
+ "sagaraquarium.com": {
+  "status": 403,
+  "url": "https://www.sagaraquarium.com/",
+  "title": "Checking your browser before accessing. Just a moment...",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5526
+ },
+ "petveda.in": {
+  "status": 200,
+  "url": "https://www.petveda.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "thepetpoint.in": {
+  "status": 200,
+  "url": "https://thepetpoint.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "thepetproject.in": {
+  "status": 200,
+  "url": "https://thepetproject.in/",
+  "title": "thepetproject.in",
+  "pet": 16,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 77130
+ },
+ "petsupplies.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=petsupplies.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5362
+ },
+ "vetkart.in": {
+  "status": 200,
+  "url": "https://vetkart.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "vetrina.in": {
+  "status": 200,
+  "url": "https://vetrina.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petworld.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=petworld.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5352
+ },
+ "venkys.com": {
+  "status": 200,
+  "url": "https://venkys.com/",
+  "title": "venkys.com | Poultry Products, Vacccines, AHP etc.etc.",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 26610
+ },
+ "sadanandapetsfuneral.in": {
+  "status": 200,
+  "url": "https://sadanandapetsfuneral.in/",
+  "title": "Home || Sadananda Pets Funeral | Compassionate Pet Funeral & Farewell Services",
+  "pet": 365,
+  "india": 11,
+  "shopSig": [],
+  "plat": "",
+  "len": 59751
+ },
+ "vetic.in": {
+  "status": 200,
+  "url": "https://vetic.in/",
+  "title": "Vetic Pet Clinic | Leading Pet Healthcare in India",
+  "pet": 483,
+  "india": 168,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 811512
+ },
+ "trixie.in": {
+  "err": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME"
+ },
+ "ruffwear.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "vosd.in": {
+  "status": 200,
+  "url": "https://www.vosd.in/",
+  "title": "India&#039;s Expert on Dogs | Treatments, Rescue, Advance PetCare™",
+  "pet": 415,
+  "india": 723,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 632500
+ },
+ "truelove.in": {
+  "status": 403,
+  "url": "https://daaz.com/lander/?name=truelove.in",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "",
+  "len": 5350
+ },
+ "wiggles.in": {
+  "status": 200,
+  "url": "https://www.wiggles.in/",
+  "title": "Pet Shop Online:Buy Pet Food, Medication &amp; Pet Care Services in India",
+  "pet": 204,
+  "india": 423,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 531239,
+  "pjson": 1
+ },
+ "vetco.store": {
+  "err": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+ },
+ "zigly.com": {
+  "status": 200,
+  "url": "https://zigly.com/",
+  "title": "Trusted Online Pet Store | Premium Pet Food, Toys &amp; Supplies\n | Zigly",
+  "pet": 3851,
+  "india": 2105,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 6342936,
+  "pjson": 1
+ },
+ "zoivanepets.com": {
+  "status": 402,
+  "url": "https://www.zoivanepets.com/",
+  "title": "Store unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "header"
+  ],
+  "plat": "",
+  "len": 10358,
+  "pjson": null
+ },
+ "whiskeepetzone.com": {
+  "status": 200,
+  "url": "https://whiskeepetzone.com/",
+  "title": "Whiskee Pet Zone : Best Online Pet Shop in Kolkata India",
+  "pet": 5931,
+  "india": 24,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 2293999
+ },
+ "woofsnwags.in": {
+  "status": 200,
+  "url": "https://woofsnwags.in/",
+  "title": "Pet Care Centre in Delhi | Boarding, Daycare &amp; Grooming",
+  "pet": 376,
+  "india": 604,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 662422
+ },
+ "wahl.in": {
+  "status": 200,
+  "url": "https://wahl.in/",
+  "title": "Herzlich Willkommen auf Wahl.in - Wahl.in",
+  "pet": 0,
+  "india": 166,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 118862
+ },
+ "themeansar.com": {
+  "status": 200,
+  "url": "https://themeansar.com/",
+  "title": "ThemeAnsar &#8211; Free &amp; Premium WordPress Themes",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 402904
+ },
+ "tamedpets.com": {
+  "status": 200,
+  "url": "https://www.tamedpets.com/",
+  "title": "TAMEDPETS.COM - THE ONLY EXOTIC PETSHOP IN CHENNAI & ONE AMONG BEST OF ITS KIND IN INDIA. - TamedPets.Com is h",
+  "pet": 245,
+  "india": 18,
+  "shopSig": [],
+  "plat": "",
+  "len": 304587
+ },
+ "skspethospital.com": {
+  "status": 200,
+  "url": "https://www.skspethospital.com/",
+  "title": "Multi-Speciality Pet Hospital Chain in India | SKS Veterinary Hospital",
+  "pet": 157,
+  "india": 41,
+  "shopSig": [],
+  "plat": "",
+  "len": 155814
+ },
+ "petsworld.in": {
+  "status": 200,
+  "url": "https://petsworld.in/",
+  "title": "Online Pet Shop &amp; Supplies Store - Buy Pet Food &amp; Accessories\n &ndash; Petsworld",
+  "pet": 1652,
+  "india": 1386,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1094118,
+  "pjson": 1
+ },
+ "petterati.in": {
+  "status": 200,
+  "url": "https://petterati.in/",
+  "title": "",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 114
+ },
+ "petuniverse.in": {
+  "status": 200,
+  "url": "https://petuniverse.in/",
+  "title": "Pet Universe Find a Pet Who Feels Like Family",
+  "pet": 7,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 2075
+ },
+ "petzmannia.com": {
+  "status": 200,
+  "url": "https://petzmannia.com/",
+  "title": "Petzmannia – Trendy Pet Accessories, Toys &amp; Essentials Online",
+  "pet": 383,
+  "india": 8,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 480897
+ },
+ "petzo.in": {
+  "err": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+ },
+ "purrfect.in": {
+  "status": 200,
+  "url": "https://purrfect.in/",
+  "title": "Purrfect",
+  "pet": 0,
+  "india": 1,
+  "shopSig": [],
+  "plat": "",
+  "len": 92815
+ },
+ "purrly.in": {
+  "status": 503,
+  "url": "https://www.purrly.in/",
+  "title": "Purrly",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 3558
+ },
+ "rajadoggo.com": {
+  "status": 200,
+  "url": "https://rajadoggo.com/",
+  "title": "Raja Doggo - Organic Luxury Handcrafted Dog Beds",
+  "pet": 57,
+  "india": 7,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 343725,
+  "pjson": 1
+ },
+ "scoopy.pet": {
+  "err": "TimeoutError"
+ },
+ "urbanaquaria.com": {
+  "err": "ECONNRESET"
+ },
+ "vetina.in": {
+  "err": "ECONNREFUSED"
+ },
+ "wagr.ai": {
+  "status": 200,
+  "url": "https://wagr.in/",
+  "title": "WAGR India | Your Pet Parenting Companion",
+  "pet": 415,
+  "india": 330,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1142411,
+  "pjson": 1
+ },
+ "wagr.in": {
+  "status": 200,
+  "url": "https://wagr.in/",
+  "title": "WAGR India | Your Pet Parenting Companion",
+  "pet": 415,
+  "india": 330,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1142411,
+  "pjson": 1
+ },
+ "shakehands.co.in": {
+  "status": 200,
+  "url": "https://shakehands.co.in/",
+  "title": "Pet Store Online | Dog &amp; Cat Food Supplies In India - Shakehands\n  \n   &ndash; ShakeHands",
+  "pet": 8245,
+  "india": 5241,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 7868995,
+  "pjson": 1
+ },
+ "woofyums.com": {
+  "status": 200,
+  "url": "https://woofyums.com/",
+  "title": "woof-yums",
+  "pet": 96,
+  "india": 15,
+  "shopSig": [],
+  "plat": "",
+  "len": 108714
+ },
+ "tiltingheads.com": {
+  "status": 200,
+  "url": "https://www.tiltingheads.com/",
+  "title": "Tilting Heads | Premium Pet Products for Dogs &amp; Cats India",
+  "pet": 885,
+  "india": 207,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 2604864,
+  "pjson": 1
+ },
+ "woofy.in": {
+  "status": 200,
+  "url": "https://woofy.in/",
+  "title": "WOOFY | Companion Care &amp; Training in Bengaluru",
+  "pet": 43,
+  "india": 2,
+  "shopSig": [],
+  "plat": "",
+  "len": 10664
+ },
+ "x.com": {
+  "status": 200,
+  "url": "https://x.com/",
+  "title": "X",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 13305
+ },
+ "wag-ville.com": {
+  "status": 200,
+  "url": "https://www.wag-ville.com/",
+  "title": "Bengaluru&#039;s Top Dog Boarding Facility",
+  "pet": 26,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 60059
+ },
+ "thepetstore.in": {
+  "status": 200,
+  "url": "https://mydukaan.io/thepetstore",
+  "title": "THE PET STORE",
+  "pet": 42,
+  "india": 18,
+  "shopSig": [],
+  "plat": "Dukaan",
+  "len": 175115
+ },
+ "thecatcompany.in": {
+  "status": 200,
+  "url": "https://thecatcompany.in/",
+  "title": "India's Premier Place to Buy Cats Online: The Cat Company",
+  "pet": 132,
+  "india": 280,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 170840
+ },
+ "vetplus.co.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "woofwoofnow.com": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "citypet.in": {
+  "status": 200,
+  "url": "https://citypet.in/",
+  "title": "CITY PET : Buy Dog Food, Dog Shampoo &amp; more | Shop for Pets online",
+  "pet": 676,
+  "india": 1138,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 940256,
+  "pjson": 1
+ },
+ "raytails.com": {
+  "status": 200,
+  "url": "https://raytails.com/",
+  "title": "RayTails | Vet-Guided Grooming & Wellness for Dogs & Cats",
+  "pet": 986,
+  "india": 126,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 342919,
+  "pjson": 1
+ },
+ "furryfits.co.in": {
+  "status": 200,
+  "url": "https://furryfits.co.in/",
+  "title": "FurryFits – Dog Clothes &amp; Winter Wear Online India",
+  "pet": 699,
+  "india": 1241,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 506883,
+  "pjson": 1
+ },
+ "nurviapetcare.com": {
+  "status": 200,
+  "url": "https://nurviapetcare.com/",
+  "title": "Nurvia Petcare | Premium Dog Grooming. Honest Prices.",
+  "pet": 205,
+  "india": 86,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 592818,
+  "pjson": 1
+ },
+ "furrytailjoy.com": {
+  "status": 200,
+  "url": "https://furrytailjoy.com/",
+  "title": "Furrytail — Natural Dog &amp; Cat Grooming Products, India",
+  "pet": 552,
+  "india": 116,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 391650
+ },
+ "petoly.in": {
+  "status": 423,
+  "url": "https://www.petoly.in/",
+  "title": "This store is unavailable",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [
+   "header"
+  ],
+  "plat": "",
+  "len": 4671,
+  "pjson": null
+ },
+ "pets-lifestyle.com": {
+  "status": 200,
+  "url": "https://www.pets-lifestyle.com/",
+  "title": "Online Pet Store India | Dog Food, Cat Food &amp; Vet Medicines.",
+  "pet": 1596,
+  "india": 108,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 642929,
+  "pjson": 1
+ },
+ "wagnbush.com": {
+  "status": 200,
+  "url": "https://wagnbush.com/",
+  "title": "wagNbush: Pet Boarding, Dog Walkers &amp; Grooming in India",
+  "pet": 482,
+  "india": 89,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 309871
+ },
+ "thesmartpet.in": {
+  "status": 200,
+  "url": "https://thesmartpet.in/",
+  "title": "Smart Pet",
+  "pet": 448,
+  "india": 1410,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 831729,
+  "pjson": 1
+ },
+ "captain-india.com": {
+  "status": 200,
+  "url": "https://captain-india.com/",
+  "title": "Captain India | Buy Smart Pet Safety Products Online India",
+  "pet": 214,
+  "india": 49,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 453660,
+  "pjson": 1
+ },
+ "palbeing.com": {
+  "status": 200,
+  "url": "https://palbeing.com/",
+  "title": "Probiotic Dog Grooming India | Shampoo, Paw Balm & Tick Spray | Palbeing™",
+  "pet": 163,
+  "india": 50,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 386934,
+  "pjson": 1
+ },
+ "petverse.in": {
+  "status": 200,
+  "url": "https://www.petverse.in/",
+  "title": "Best Smart Pet Products | Smart Pet Care Products for Cats &amp; Dogs &ndash; Petverse",
+  "pet": 820,
+  "india": 1680,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1148980,
+  "pjson": 1
+ },
+ "pupr.in": {
+  "status": 200,
+  "url": "https://pupr.in/",
+  "title": "PUPR - India&#39;s Favourite Pet Brand | Premium Dog Products\n &ndash; pupr.in",
+  "pet": 153,
+  "india": 459,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 926672,
+  "pjson": 1
+ },
+ "rigie.com": {
+  "err": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+ },
+ "abkgrooming.com": {
+  "status": 200,
+  "url": "https://www.abkgrooming.com/",
+  "title": "ABK Grooming - India’s Trusted Pet Grooming Supplier",
+  "pet": 1099,
+  "india": 159,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1189897,
+  "pjson": 1
+ },
+ "zeedog.in": {
+  "err": "ENOTFOUND"
+ },
+ "thefullcheeks.com": {
+  "status": 520,
+  "url": "https://www.thefullcheeks.com/",
+  "title": "thefullcheeks.com | 520: Web server is returning an unknown error",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 7378
+ },
+ "captainzack.com": {
+  "err": "ENOTFOUND"
+ },
+ "airpetsindia.com": {
+  "err": "ENOTFOUND"
+ },
+ "rigie.in": {
+  "status": 200,
+  "url": "https://rigie.in/",
+  "title": "Pet Accessories - RIGIE",
+  "pet": 669,
+  "india": 704,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 258551
+ },
+ "thepawstore.in": {
+  "err": "ENOTFOUND"
+ },
+ "dcc.vet": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "app.merchantdata.in": {
+  "status": 200,
+  "url": "https://app.merchantdata.in/login",
+  "title": "Sign up or sign in | Merchant Data",
+  "pet": 0,
+  "india": 10,
+  "shopSig": [],
+  "plat": "Next.js (custom)",
+  "len": 21625
+ },
+ "maupets.com": {
+  "status": 200,
+  "url": "https://www.maupets.com/",
+  "title": "Modern Cat Furniture, Luxury Cat Tree, Luxury Cat Beds",
+  "pet": 282,
+  "india": 4,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 778887,
+  "pjson": 1
+ },
+ "jumbogreen.com": {
+  "status": 200,
+  "url": "https://jumbogreen.com/",
+  "title": "Pet Supplements &amp; Care Products | Natural Solutions for Happy Pets\n &ndash; Jumbogreen",
+  "pet": 119,
+  "india": 18,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 265750,
+  "pjson": 1
+ },
+ "parrotdipankarstores.com": {
+  "status": 200,
+  "url": "https://parrotdipankarstores.com/",
+  "title": "Parrot Dipankar Store &#8211; Perfect Store for your bird",
+  "pet": 106,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 291424
+ },
+ "qpets.in": {
+  "status": 200,
+  "url": "https://qpets.in/",
+  "title": "Modern Pet Care Essentials Every Pet Owner Needs Right Now&ndash; Qpets",
+  "pet": 559,
+  "india": 298,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 326092,
+  "pjson": 1
+ },
+ "thepetbelly.com": {
+  "status": 200,
+  "url": "https://thepetbelly.com/",
+  "title": "The Pet Belly",
+  "pet": 201,
+  "india": 59,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 438260,
+  "pjson": 1
+ },
+ "petriot.in": {
+  "status": 200,
+  "url": "https://petriot.in/",
+  "title": "Petriot India | Apparels &amp; Accessories for Cats &amp; Dogs",
+  "pet": 153,
+  "india": 334,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 330437,
+  "pjson": 1
+ },
+ "petspalz.in": {
+  "status": 200,
+  "url": "https://petspalz.in/",
+  "title": "Petspalz | Vet-Approved Pet Food, Toys &amp; Accessories – Free Shipping",
+  "pet": 1414,
+  "india": 1130,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 900368,
+  "pjson": 1
+ },
+ "vamaleathers.com": {
+  "status": 200,
+  "url": "https://vamaleathers.com/",
+  "title": "Strong Leathers for Strong Dogs\n &ndash; Vama Leathers",
+  "pet": 23,
+  "india": 963,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 521110,
+  "pjson": 1
+ },
+ "thekindpet.com": {
+  "status": 200,
+  "url": "https://thekindpet.com/",
+  "title": "Sustainable Pet Products",
+  "pet": 318,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 517299,
+  "pjson": 1
+ },
+ "ruse.in": {
+  "status": 200,
+  "url": "https://www.ruse.in/",
+  "title": "Best Collection of Tees for Dogs and Cats Clothes Online | Ruse™",
+  "pet": 407,
+  "india": 402,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 483190,
+  "pjson": 1
+ },
+ "aimilvets.life": {
+  "status": 200,
+  "url": "https://aimilanimalhealth.com/",
+  "title": "Aimil Animal Health\n &ndash; AIMIL ANIMAL HEALTH",
+  "pet": 149,
+  "india": 43,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 597427,
+  "pjson": 1
+ },
+ "petnaturalremedy.com": {
+  "status": 200,
+  "url": "https://www.petnaturalremedy.com/",
+  "title": "Pet Natural Remedies | Natural Care for Dogs &amp; Cats in India",
+  "pet": 295,
+  "india": 27,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 519857,
+  "pjson": 1
+ },
+ "earthhero.com": {
+  "status": 403,
+  "url": "https://www.earthhero.com/",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5391
+ },
+ "giva.co": {
+  "status": 200,
+  "url": "https://web.giva.co/",
+  "title": "Buy Gold &amp; Lab Grown Diamond Jewellery | Silver Jewellery\n&ndash; GIVA",
+  "pet": 0,
+  "india": 145,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1921313,
+  "pjson": 1
+ },
+ "himalayawellness.in": {
+  "status": 200,
+  "url": "https://himalayawellness.in/",
+  "title": "Buy Himalaya Products on the Official Himalaya Online Store | Shop Now\n &ndash; Himalaya Wellness (India)",
+  "pet": 56,
+  "india": 741,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1412648,
+  "pjson": 1
+ },
+ "zerowastestore.com": {
+  "status": 403,
+  "url": "https://www.zerowastestore.com/",
+  "title": "Just a moment...",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 5403
+ },
+ "seothemesexpert.com": {
+  "status": 200,
+  "url": "https://www.seothemesexpert.com/",
+  "title": "Responsive WordPress Themes | Premium WordPress Themes &amp; Templates",
+  "pet": 0,
+  "india": 3,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "WooCommerce",
+  "len": 628736,
+  "pjson": 1
+ },
+ "theindianpetcompany.in": {
+  "status": 200,
+  "url": "https://theindianpetcompany.in/",
+  "title": "Home-Dog and Cat Shampoo`s|The Indian Pet Company|Order Now",
+  "pet": 101,
+  "india": 207,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1006728
+ },
+ "zaavio.com": {
+  "status": 200,
+  "url": "https://zaavio.co/",
+  "title": "Zaavio.co India | Unique Finds, Honest Prices",
+  "pet": 0,
+  "india": 41,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 275041,
+  "pjson": 1
+ },
+ "deodap.in": {
+  "status": 200,
+  "url": "https://deodap.in/",
+  "title": "DeoDap: Wholesale Shopping India | Home, Kitchen, Toys &amp; More | No MOQ",
+  "pet": 161,
+  "india": 1660,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1245154,
+  "pjson": 1
+ },
+ "spraygunner.com": {
+  "status": 200,
+  "url": "https://spraygunner.com/",
+  "title": "SprayGunner - Best Products. Shipped Fast.",
+  "pet": 2,
+  "india": 353,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1695121,
+  "pjson": 1
+ },
+ "tinyminymo.com": {
+  "status": 200,
+  "url": "https://www.tinyminymo.com/",
+  "title": "Cute, Quirky And Unique Gifts Online In India\n &ndash; TinyMinyMo",
+  "pet": 7,
+  "india": 111,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 440708,
+  "pjson": 1
+ },
+ "83oranges.com": {
+  "status": 200,
+  "url": "https://83oranges.com/",
+  "title": "Museum-Quality Fine Art Prints for Contemporary Spaces | 83 Oranges®",
+  "pet": 10,
+  "india": 12,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 363340
+ },
+ "atlanticbooks.com": {
+  "status": 200,
+  "url": "https://atlanticbooks.com/",
+  "title": "Buy Books Online | India&#39;s Largest Bookstore | atlanticbooks.com — Atlantic Books",
+  "pet": 15,
+  "india": 1215,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1970015,
+  "pjson": 1
+ },
+ "fabcurate.com": {
+  "status": 200,
+  "url": "https://fabcurate.com/",
+  "title": "Buy 100% Premium Quality Fabrics at World&#39;s #1 Online Fabric Store |",
+  "pet": 4,
+  "india": 114,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "WooCommerce",
+  "len": 1164100,
+  "pjson": 1
+ },
+ "oswaalbooks.com": {
+  "status": 200,
+  "url": "https://oswaalbooks.com/",
+  "title": "Buy CBSE, ICSE, NEET, JEE Books | Sample Papers &amp; Question Banks",
+  "pet": 6,
+  "india": 91,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 803988,
+  "pjson": 1
+ },
+ "zaavio.co": {
+  "status": 200,
+  "url": "https://zaavio.co/",
+  "title": "Zaavio.co India | Unique Finds, Honest Prices",
+  "pet": 0,
+  "india": 41,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 275041,
+  "pjson": 1
+ },
+ "natation.in": {
+  "status": 200,
+  "url": "https://natation.in/",
+  "title": "Online Shopping in India for Home, Kitchen &amp; Gadgets&ndash; Natation.in",
+  "pet": 49,
+  "india": 314,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1121947,
+  "pjson": 1
+ },
+ "thinkrobotics.com": {
+  "status": 200,
+  "url": "https://thinkrobotics.com/",
+  "title": "Largest Robotics, DIY Kits, AI, Manufacturing, Engineering Marketplace\n &ndash; ThinkRobotics by Atlantis Robo",
+  "pet": 0,
+  "india": 42,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 403409,
+  "pjson": 1
+ },
+ "gorillapets.com": {
+  "status": 200,
+  "url": "https://gorillapets.com/",
+  "title": "Home - Gorilla pets",
+  "pet": 424,
+  "india": 8,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 248847
+ },
+ "shop.interiorcompany.com": {
+  "status": 200,
+  "url": "https://shop.interiorcompany.com/",
+  "title": "Buy Premium Furniture &amp; Home Decor Items Online at Best Price in India &ndash; Interior Company",
+  "pet": 3,
+  "india": 64,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 519897,
+  "pjson": 1
+ },
+ "puppiezo.com": {
+  "status": 200,
+  "url": "https://puppiezo.com/",
+  "title": "Buy Dogs Online in India – Puppies &amp; Dogs for Sale",
+  "pet": 224,
+  "india": 49,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 532273
+ },
+ "docs.merchantdata.in": {
+  "status": 200,
+  "url": "https://docs.merchantdata.in/",
+  "title": "Merchant Data API docs",
+  "pet": 0,
+  "india": 8,
+  "shopSig": [],
+  "plat": "",
+  "len": 10782
+ },
+ "shop.thepetnest.com": {
+  "status": 200,
+  "url": "https://shop.thepetnest.com/",
+  "title": "Online Pet Store India: Dog & Cat Supplies | ThePetNest",
+  "pet": 387,
+  "india": 38,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 252004,
+  "pjson": 1
+ },
+ "store.sploot.space": {
+  "status": 200,
+  "url": "https://sploot.space/shop",
+  "title": "Buy Dog Food, Treats &amp; Accessories Online | Sploot",
+  "pet": 264,
+  "india": 20,
+  "shopSig": [],
+  "plat": "",
+  "len": 314570
+ },
+ "nikshanonline.com": {
+  "status": 200,
+  "url": "https://nikshanonline.com/",
+  "title": "LED TV At Best Price In 2026 | Nikshan Online Led Tv Sale",
+  "pet": 23,
+  "india": 46,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1495093
+ },
+ "lovencaretoys.com": {
+  "status": 200,
+  "url": "https://lovencaretoys.com/",
+  "title": "Love&#039;Ncare Toys &#8211; Buy dog toys online at best price.",
+  "pet": 224,
+  "india": 14,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 209203
+ },
+ "puppiezo.in": {
+  "status": 200,
+  "url": "https://puppiezo.in/",
+  "title": "Dog Food: Buy Dog Food Online at Best Price in India - Puppiezo",
+  "pet": 197,
+  "india": 780,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 556293,
+  "pjson": 1
+ },
+ "modibeaphar.com": {
+  "status": 200,
+  "url": "https://modibeaphar.com/",
+  "title": "Premium Dog Products &amp; Cat Products | Modi Beaphar",
+  "pet": 320,
+  "india": 39,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 446995,
+  "pjson": 1
+ },
+ "in.imbesharam.com": {
+  "err": "ENOTFOUND"
+ },
+ "k9vitality.in": {
+  "status": 200,
+  "url": "https://k9vitality.in/",
+  "title": "K9 Vitality | Vet Approved Dog Supplements India",
+  "pet": 159,
+  "india": 207,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 426393,
+  "pjson": 1
+ },
+ "pureindianfoods.com": {
+  "status": 200,
+  "url": "https://www.pureindianfoods.com/",
+  "title": "Pure Indian Foods",
+  "pet": 5,
+  "india": 2,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 815556,
+  "pjson": 1
+ },
+ "home.tag8.in": {
+  "status": 200,
+  "url": "https://home.tag8.in/",
+  "title": "tag8® | Protect the Things You Can’t Afford to Lose",
+  "pet": 47,
+  "india": 689,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 579344,
+  "pjson": 1
+ },
+ "pawstore.in": {
+  "status": 200,
+  "url": "https://pawstore.in/",
+  "title": "PawStore.in | Premium Dog &amp; Cat Food Online | Same Day Delivery NCR\n &ndash; Paw Store",
+  "pet": 1204,
+  "india": 4000,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1652982,
+  "pjson": 1
+ },
+ "brownliving.in": {
+  "status": 200,
+  "url": "https://brownliving.in/",
+  "title": "Brown Living™ | Sustainable &amp; Eco-Friendly Products Online",
+  "pet": 4,
+  "india": 2184,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1351115,
+  "pjson": 1
+ },
+ "thepetclosetco.com": {
+  "status": 200,
+  "url": "https://www.thepetclosetco.com/",
+  "title": "The Pet Closet Co. | Best Pet Clothes &amp; Toys in India",
+  "pet": 171,
+  "india": 53,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 581859,
+  "pjson": 1
+ },
+ "aquariumshopee.com": {
+  "status": 200,
+  "url": "https://aquariumshopee.com/",
+  "title": "Best Aquarium Shop in Rohini Delhi | Ph +91-9654466000",
+  "pet": 403,
+  "india": 11,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 545751
+ },
+ "cabaia.com": {
+  "status": 200,
+  "url": "https://www.cabaia.com/",
+  "title": "Cabaia | Ingenious backpacks &amp; sustainable accessories",
+  "pet": 9,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 1259923,
+  "pjson": 1
+ },
+ "originalduckhead.com": {
+  "status": 200,
+  "url": "https://originalduckhead.com/",
+  "title": "Original Duckhead | The Best Umbrellas",
+  "pet": 5,
+  "india": 50,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 692272,
+  "pjson": 1
+ },
+ "bennysbowl.com": {
+  "status": 200,
+  "url": "https://www.bennysbowl.com/",
+  "title": "Benny&#39;s Bowl Fresh &amp; Healthy Dog Food",
+  "pet": 35,
+  "india": 93,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 831149,
+  "pjson": 1
+ },
+ "basilpetcare.com": {
+  "status": 200,
+  "url": "https://basilpetcare.com/",
+  "title": "Shop Premium Pet Care Products for Dogs &amp; Cats Online\n &ndash; The Basil Pet Care",
+  "pet": 1415,
+  "india": 94,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 922908,
+  "pjson": 1
+ },
+ "caninecareindia.com": {
+  "status": 200,
+  "url": "https://caninecareindia.com/",
+  "title": "Home - Canine Care",
+  "pet": 178,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 202053
+ },
+ "lickandloom.com": {
+  "err": "ENOTFOUND"
+ },
+ "petarchi.com": {
+  "status": 200,
+  "url": "https://www.petarchi.com/",
+  "title": "PETARCHI\n &ndash; Petarchi",
+  "pet": 96,
+  "india": 17,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 201304,
+  "pjson": 1
+ },
+ "thek9store.in": {
+  "status": 200,
+  "url": "https://thek9store.in/",
+  "title": "The K9 Store – Leather Dog Collars, Leashes &amp; Supplements in India",
+  "pet": 762,
+  "india": 895,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 811323,
+  "pjson": 1
+ },
+ "theayurpet.com": {
+  "status": 200,
+  "url": "https://theayurpet.com/",
+  "title": "Ayurvedic Dog Supplements & Yak Chews in India | AyurPet",
+  "pet": 428,
+  "india": 446,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1197990,
+  "pjson": 1
+ },
+ "furrmate.com": {
+  "status": 200,
+  "url": "https://furrmate.com/",
+  "title": "Best Vegan and Vegetarian Dog Food | FurrMate",
+  "pet": 103,
+  "india": 83,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 330736,
+  "pjson": 1
+ },
+ "nappets.com": {
+  "status": 200,
+  "url": "http://www.nappets.com/",
+  "title": "Online Pet Supplies Store,Pet Accessories Online,Shop for Dog Cat Birds",
+  "pet": 2153,
+  "india": 74,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 392870
+ },
+ "kolan.co.in": {
+  "status": 200,
+  "url": "https://kolan.co.in/",
+  "title": "Kolan: Eco-Friendly Pet-Safe Cleaning Products for a Greener Home",
+  "pet": 417,
+  "india": 1695,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 801648,
+  "pjson": 1
+ },
+ "kennelkitchen.com": {
+  "status": 200,
+  "url": "https://kennelkitchen.com/",
+  "title": "Fresh Premium Pet Food Online Delivery – Best Puppy Dog Food\n &ndash; Kennel Kitchen",
+  "pet": 90,
+  "india": 28,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 277699,
+  "pjson": 1
+ },
+ "myanimal.in": {
+  "status": 200,
+  "url": "https://myanimal.in/",
+  "title": "Complete Animal Health Care &amp; Expert Vet Support",
+  "pet": 879,
+  "india": 1307,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 487039
+ },
+ "telltails.co.in": {
+  "status": 200,
+  "url": "https://www.telltails.co.in/",
+  "title": "Best Natural Pet Care Shampoo, Conditioner &amp; Paw Balms | Telltails",
+  "pet": 282,
+  "india": 681,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 408154,
+  "pjson": 1
+ },
+ "tailtrums.com": {
+  "status": 200,
+  "url": "https://tailtrums.com/",
+  "title": "Buy Dog Food Online at Best Price in India | TailTrums",
+  "pet": 271,
+  "india": 68,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 482228,
+  "pjson": 1
+ },
+ "fetchletic.com": {
+  "status": 200,
+  "url": "https://fetchletic.com/",
+  "title": "Fetchletic | Movement Gear For Dogs",
+  "pet": 83,
+  "india": 26,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 458251,
+  "pjson": 1
+ },
+ "frostreats.com": {
+  "status": 200,
+  "url": "https://frostreats.com/",
+  "title": "Frostreats\n &ndash; Frostreats by Zimero",
+  "pet": 47,
+  "india": 46,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 285196,
+  "pjson": 1
+ },
+ "barkonbarkery.com": {
+  "status": 200,
+  "url": "https://barkonbarkery.com/",
+  "title": "Bark On BaRKery",
+  "pet": 3,
+  "india": 8,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 200888
+ },
+ "snifftheory.com": {
+  "status": 200,
+  "url": "https://www.snifftheory.com/",
+  "title": "Snifftheory | Thoughtful Pet Care, Designed with Love &amp; Science\n &ndash; snifftheory",
+  "pet": 138,
+  "india": 0,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 872126,
+  "pjson": 1
+ },
+ "fureverkare.com": {
+  "status": 200,
+  "url": "https://fureverkare.com/",
+  "title": "Buy Pet Care Products Online | Furever Kare",
+  "pet": 406,
+  "india": 185,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 748583,
+  "pjson": 1
+ },
+ "petvelvet.in": {
+  "status": 200,
+  "url": "https://petvelvet.in/",
+  "title": "Home - PetVelvet",
+  "pet": 158,
+  "india": 547,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 258849
+ },
+ "boofbybella.com": {
+  "status": 200,
+  "url": "https://boofbybella.com/",
+  "title": "Best Dog clothes Brands in India,Luxury Dog Fashion clothe-BOOFBYBELLA",
+  "pet": 252,
+  "india": 504,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 505665,
+  "pjson": 1
+ },
+ "tedhipoonch.com": {
+  "status": 200,
+  "url": "https://tedhipoonch.com/",
+  "title": "Premium Dog Accessories in Delhi - Tedhi Poonch",
+  "pet": 174,
+  "india": 12,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 295321
+ },
+ "dialpets.com": {
+  "status": 200,
+  "url": "https://dialpets.com/",
+  "title": "Dialpets| Best Dog Food and Essentials in India for Your Pet",
+  "pet": 593,
+  "india": 17,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 543975
+ },
+ "catcurio.com": {
+  "status": 200,
+  "url": "https://catcurio.com/",
+  "title": "CatCurio | Cat Toys, Gifts &amp; Supplies for Cat Lovers (Free Shipping)\n &ndash; CatCurio Pet Store",
+  "pet": 422,
+  "india": 12,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1389337,
+  "pjson": 1
+ },
+ "mrjerry.in": {
+  "status": 200,
+  "url": "https://mrjerry.in/",
+  "title": "Buy Dog &amp; Cat Products Online in India | Mr. Jerry Pet Store",
+  "pet": 677,
+  "india": 479,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1933545,
+  "pjson": 1
+ },
+ "mongrelhealthcare.com": {
+  "status": 200,
+  "url": "https://mongrelhealthcare.com/",
+  "title": "Mongrel Healthcare - Best Dog Biscuits",
+  "pet": 84,
+  "india": 30,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 462310
+ },
+ "pawpetisserie.com": {
+  "status": 200,
+  "url": "https://www.pawpetisserie.com/",
+  "title": "Pet Bakery | Paw Petisserie | Pet Treats | Pet Products Online |Delhi",
+  "pet": 123,
+  "india": 56,
+  "shopSig": [],
+  "plat": "Wix",
+  "len": 1912582
+ },
+ "nuttysden.com": {
+  "status": 200,
+  "url": "https://nuttysden.com/",
+  "title": "Nutty&#39;s Den",
+  "pet": 361,
+  "india": 53,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 397286,
+  "pjson": 1
+ },
+ "woofbox.in": {
+  "status": 200,
+  "url": "https://woofbox.in/",
+  "title": "Dog Subscription Box | Dog Toys India | Online Shopping for Dogs | Woof Box",
+  "pet": 281,
+  "india": 326,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 167351
+ },
+ "kittyandthewoofgang.in": {
+  "status": 200,
+  "url": "https://mydukaan.io/kitty60",
+  "title": "Dog Clothes &amp; Cat Clothing India | Kitty &amp; The Woof Gang",
+  "pet": 644,
+  "india": 116,
+  "shopSig": [],
+  "plat": "Dukaan",
+  "len": 627811
+ },
+ "feedwale.com": {
+  "status": 200,
+  "url": "https://feedwale.com/",
+  "title": "Home - FeedWale",
+  "pet": 2,
+  "india": 3,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 107260
+ },
+ "thepawstory.in": {
+  "status": 200,
+  "url": "https://thepawstory.in/",
+  "title": "The Paw Story - Your Trusted Online Pet Store for Dogs and Cats in India",
+  "pet": 865,
+  "india": 845,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 480415
+ },
+ "furlicks.com": {
+  "status": 200,
+  "url": "https://furlicks.com/",
+  "title": "Furlicks – Shop Natural Wellness Products for Pets in India",
+  "pet": 124,
+  "india": 29,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 314366,
+  "pjson": 1
+ },
+ "myaistra.com": {
+  "status": 200,
+  "url": "https://myaistra.com/",
+  "title": "Vegan Pet Food | Plant-Based, Cruelty-Free Nutrition for Dogs &amp; Cats &ndash; Aistra",
+  "pet": 601,
+  "india": 68,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 833966,
+  "pjson": 1
+ },
+ "purrfeto.com": {
+  "status": 200,
+  "url": "https://purrfeto.com/",
+  "title": "Purrfeto: Best Cat Food, Kitten Food | Wet and Dry Cat Food",
+  "pet": 136,
+  "india": 16,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "WordPress",
+  "len": 287053,
+  "pjson": 1
+ },
+ "misupetstore.com": {
+  "status": 200,
+  "url": "https://misupetstore.com/",
+  "title": "Misu Pet Store – Toys, Beds &amp; Carriers for Cats and Dogs",
+  "pet": 197,
+  "india": 65,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 309343,
+  "pjson": 1
+ },
+ "apetterlife.in": {
+  "status": 200,
+  "url": "https://www.apetterlife.in/",
+  "title": "A Petter Life - Buy pet food and accessories online",
+  "pet": 95,
+  "india": 400,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 314056,
+  "pjson": 1
+ },
+ "fortheloveofdog.co.in": {
+  "status": 200,
+  "url": "https://fortheloveofdog.co.in/",
+  "title": "Enrichment Dog Toys &amp; Adventure Gear &ndash; For the love of Dog",
+  "pet": 43,
+  "india": 304,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 341974,
+  "pjson": 1
+ },
+ "thegoodpawsclub.com": {
+  "status": 200,
+  "url": "https://thegoodpawsclub.com/",
+  "title": "The Good Paws | Everyday Care, Made Easy for Pets",
+  "pet": 258,
+  "india": 45,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 724098,
+  "pjson": 1
+ },
+ "petcoindia.com": {
+  "err": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+ },
+ "petoska.com": {
+  "status": 200,
+  "url": "https://www.petoska.com/",
+  "title": "Online Pet Supplies Store in India | Petoska",
+  "pet": 1714,
+  "india": 273,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1912149,
+  "pjson": 1
+ },
+ "alfieandclaire.com": {
+  "status": 200,
+  "url": "https://alfieandclaire.com/",
+  "title": "Natural Pet Treats for Dogs &amp; Cats | Alfie &amp; Claire",
+  "pet": 178,
+  "india": 16,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 337067
+ },
+ "luvin.in": {
+  "status": 200,
+  "url": "https://www.luvin.in/",
+  "title": "Loving back starts with us",
+  "pet": 1165,
+  "india": 1108,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 984059,
+  "pjson": 1
+ },
+ "thehungrypaws.com": {
+  "status": 200,
+  "url": "https://www.thehungrypaws.com/",
+  "title": "HungryPaws - India&#39;s Most Healthy Vegetarian Dog Food",
+  "pet": 83,
+  "india": 22,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 141263,
+  "pjson": 1
+ },
+ "petessentials.co.in": {
+  "status": 200,
+  "url": "https://petessentials.co.in/",
+  "title": "Pet Essentials - Shop Ayurvedic Grooming Products for your Pets",
+  "pet": 70,
+  "india": 421,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 491610
+ },
+ "pupcakefactory.in": {
+  "status": 200,
+  "url": "https://www.pupcakefactory.in/",
+  "title": "Pupcakefactory Cake Near Me | Pet Bakery Near Me - Pupcake Factory",
+  "pet": 31,
+  "india": 195,
+  "shopSig": [],
+  "plat": "Wix",
+  "len": 1376852
+ },
+ "plushpuppyindia.in": {
+  "status": 200,
+  "url": "https://plushpuppyindia.in/",
+  "title": "Amazing Collection | Pet Grooming Products in India | Plush Puppy",
+  "pet": 168,
+  "india": 550,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 295291
+ },
+ "barkersdozen.dog": {
+  "status": 200,
+  "url": "https://barkersdozen.dog/",
+  "title": "Artisanal Bakery for Dogs - Healthy Cakes, Treats and Chews",
+  "pet": 392,
+  "india": 21,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 244123,
+  "pjson": 1
+ },
+ "lickicious.com": {
+  "status": 200,
+  "url": "https://www.lickicious.com/",
+  "title": "Dog &amp; Cat Food India | Honest, Real Nutrition\n &ndash; LICKICIOUS",
+  "pet": 837,
+  "india": 101,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 611942,
+  "pjson": 1
+ },
+ "mawandpaw.com": {
+  "status": 200,
+  "url": "https://mawandpaw.com/",
+  "title": "100% Natural &amp; Science Backed Pet Care &amp; Wellness\n &ndash; Maw &amp; Paw",
+  "pet": 91,
+  "india": 34,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 392415,
+  "pjson": 1
+ },
+ "perritopetproducts.com": {
+  "status": 200,
+  "url": "https://www.perritopetproducts.com/",
+  "title": "Perrito Pet products",
+  "pet": 91,
+  "india": 27,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 325297,
+  "pjson": 1
+ },
+ "petcouture.in": {
+  "status": 200,
+  "url": "https://petcouture.in/",
+  "title": "Home - Pet Couture",
+  "pet": 36,
+  "india": 215,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 249883
+ },
+ "mubblepets.com": {
+  "status": 200,
+  "url": "https://mubblepets.com/",
+  "title": "Buy Dog Supplements for Gut, Immunity &amp; Joint Support| MUBBLE Pets\n &ndash; Mubble",
+  "pet": 83,
+  "india": 26,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 765953,
+  "pjson": 1
+ },
+ "hasbets.in": {
+  "err": "CERT_HAS_EXPIRED"
+ },
+ "aramesh.in": {
+  "status": 200,
+  "url": "https://aramesh.in/",
+  "title": "Aramesh: Premium Pet Lifestyle Brand",
+  "pet": 467,
+  "india": 451,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 605112,
+  "pjson": 1
+ },
+ "doxters.com": {
+  "status": 200,
+  "url": "https://doxters.com/",
+  "title": "Doxters - Dog Raincoat, Dog Harness, Dog Jumpsuits &raquo; Doxters Lab",
+  "pet": 192,
+  "india": 20,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 272566
+ },
+ "petchef.co.in": {
+  "status": 200,
+  "url": "https://petchef.co.in/",
+  "title": "Dog Food | Fresh Food For Dogs Order Online | Petchef",
+  "pet": 46,
+  "india": 671,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 505212,
+  "pjson": 1
+ },
+ "gourmutt.in": {
+  "status": 200,
+  "url": "https://gourmutt.in/",
+  "title": "Home - Grain-free &amp; Gluten free Dog Treats and more…",
+  "pet": 179,
+  "india": 448,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 234835
+ },
+ "letswag.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "gooddogindia.com": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "aquariumproductsindia.in": {
+  "err": "UND_ERR_CONNECT_TIMEOUT"
+ },
+ "petscura.com": {
+  "status": 200,
+  "url": "https://www.petscura.com/",
+  "title": "PetsCura Online Pet Store",
+  "pet": 203,
+  "india": 22,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 302397,
+  "pjson": 1
+ },
+ "shop.scrunchbox.in": {
+  "status": 200,
+  "url": "https://shop.scrunchbox.in/",
+  "title": "Our pet shop has moved",
+  "pet": 10,
+  "india": 0,
+  "shopSig": [],
+  "plat": "WordPress",
+  "len": 3194
+ },
+ "cuddle-paws.in": {
+  "status": 200,
+  "url": "https://cuddle-paws.in/",
+  "title": "Online Pet Shop India: Dog and Cat Food | Cuddle Paws",
+  "pet": 1153,
+  "india": 1117,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 291227,
+  "pjson": 1
+ },
+ "waggety.in": {
+  "status": 200,
+  "url": "https://waggety.in/",
+  "title": "Shop Premium Organic Dog Care Products Online",
+  "pet": 168,
+  "india": 270,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 431982,
+  "pjson": 1
+ },
+ "ravspetkitchen.com": {
+  "status": 200,
+  "url": "https://www.ravspetkitchen.com/",
+  "title": "Rav&#39;s Pet Kitchen\n &ndash; ravspetkitchen",
+  "pet": 22,
+  "india": 18,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 342039,
+  "pjson": 1
+ },
+ "getsmylo.com": {
+  "status": 200,
+  "url": "https://getsmylo.com/",
+  "title": "Smylo | India’s #1 Natural Cat Food - As Seen On Shark Tank",
+  "pet": 90,
+  "india": 95,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "OpenCart",
+  "len": 691103,
+  "pjson": 1
+ },
+ "cozikat.in": {
+  "status": 200,
+  "url": "https://www.cozikat.in/",
+  "title": "CoziKat - Quality cat scratchers &amp; loungers",
+  "pet": 295,
+  "india": 386,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 511385,
+  "pjson": 1
+ },
+ "amanpetshop.com": {
+  "status": 200,
+  "url": "https://amanpetshop.com/",
+  "title": "Amanpetshop - Premium Pet Supplies, Dog Food &amp; Veterinary Products\n &ndash; Amanpetshop-",
+  "pet": 369,
+  "india": 79,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 514470,
+  "pjson": 1
+ },
+ "miacara.com": {
+  "status": 200,
+  "url": "https://miacara.com/en",
+  "title": "Design Products for Dogs and Cats | MiaCara",
+  "pet": 319,
+  "india": 3,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1124313,
+  "pjson": 1
+ },
+ "lmpetshop.com": {
+  "status": 200,
+  "url": "https://lmpetshop.com/",
+  "title": "Little Mermaid | LM Pet Shop : The Complete Online Pet Shop and Store",
+  "pet": 114,
+  "india": 88,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 785761,
+  "pjson": 1
+ },
+ "vritus.in": {
+  "status": 200,
+  "url": "https://vritus.in/",
+  "title": "Vritusau | Australia’s Best Online Pet Store for Pet Supplies",
+  "pet": 286,
+  "india": 3612,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 1756529,
+  "pjson": 1
+ },
+ "macwala.com": {
+  "status": 200,
+  "url": "https://www.macwala.com/",
+  "title": "MacWala.com | Buy Apple MacBook, iMac, Mac mini &amp; iPad",
+  "pet": 15,
+  "india": 63,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 1455830
+ },
+ "goelvetpharma.com": {
+  "status": 200,
+  "url": "https://goelvetpharma.com/",
+  "title": "Homeopathic Veterinary Medicines for Pets &amp; Cattle | Goel Vet Pharma",
+  "pet": 270,
+  "india": 12,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 428412,
+  "pjson": 1
+ },
+ "pupandpurstore.com": {
+  "status": 200,
+  "url": "https://pupandpurstore.com/",
+  "title": "Pup &amp; Pur - Made for Indian Pets with love and care",
+  "pet": 418,
+  "india": 47,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 162676,
+  "pjson": 1
+ },
+ "loyalpetzone.com": {
+  "status": 200,
+  "url": "https://www.loyalpetzone.com/",
+  "title": "Shop - LoyalPetZone",
+  "pet": 927,
+  "india": 27,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 234447
+ },
+ "somethingfishy.co.in": {
+  "status": 200,
+  "url": "https://somethingfishy.co.in/",
+  "title": "Something Fishy &#8211; One Stop Aquarium Megastore",
+  "pet": 194,
+  "india": 743,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 380403
+ },
+ "in.maxx.pet": {
+  "status": 200,
+  "url": "https://in.maxx.pet/",
+  "title": "Maxx India\n &ndash; Maxx.pet",
+  "pet": 435,
+  "india": 32,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 333373,
+  "pjson": 1
+ },
+ "urbananimal.co.in": {
+  "status": 200,
+  "url": "https://urbananimal.co.in/",
+  "title": "DNA Test for Dogs by Urban Animal | As seen on Shark Tank India",
+  "pet": 34,
+  "india": 352,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 383079
+ },
+ "linkedin.com": {
+  "status": 200,
+  "url": "https://www.linkedin.com/",
+  "title": "LinkedIn: Log In or Sign Up",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 144470
+ },
+ "fonts.gstatic.com": {
+  "status": 404,
+  "url": "https://fonts.gstatic.com/",
+  "title": "Error 404 (Not Found)!!1",
+  "pet": 0,
+  "india": 0,
+  "shopSig": [],
+  "plat": "",
+  "len": 1557
+ },
+ "maplepets.in": {
+  "status": 200,
+  "url": "https://www.maplepets.in/",
+  "title": "Maplepets – Online Pet Supplies &amp; Pet Store in India | Shop now",
+  "pet": 1543,
+  "india": 1410,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 578339
+ },
+ "orangepet.in": {
+  "status": 200,
+  "url": "https://www.orangepet.in/",
+  "title": "Orange Pet Nutrition: India&#39;s Leading Importer of Premium Pet Food",
+  "pet": 175,
+  "india": 155,
+  "shopSig": [
+   "cdn",
+   "js",
+   "header"
+  ],
+  "plat": "",
+  "len": 402321,
+  "pjson": 1
+ },
+ "savavet.com": {
+  "status": 200,
+  "url": "https://savaglobal.com/",
+  "title": "Home - SAVA Healthcare Ltd",
+  "pet": 1,
+  "india": 7,
+  "shopSig": [],
+  "plat": "WooCommerce",
+  "len": 223956
+ }
+}

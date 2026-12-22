@@ -1,0 +1,2 @@
+import fs from 'fs';const UA={'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'};
+await Promise.all(process.argv.slice(2).map(async u=>{try{const t=await(await fetch(u,{headers:UA,signal:AbortSignal.timeout(25000)})).text();const h=[...new Set([...t.matchAll(/href=["']([^"'#]+)["']/g)].map(m=>m[1]))];console.log('##',u,t.length,h.length,'\n',h.filter(x=>!/\.(css|png|ico|js|jpg|svg|webp)|google|facebook/.test(x)).slice(20,70).join(' ').slice(0,2200))}catch(e){console.log(u,e.message)}}));process.exit(0)

@@ -1,0 +1,93 @@
+# domain | name | city | services (comma separated, as shown on the site). Checked by reading each site, Dec 2026.
+supertails.com|Supertails|Bengaluru|Online vet consultation, Pet clinic, Vaccination, Surgery, Lab tests, Grooming, At-home services
+headsupfortails.com|Heads Up For Tails|Multi-city|Full grooming, Bath & spa combos, Tick & flea spa, Medicated shampoo bath, Face / sanitary trim, Dry grooming, Spa packages, Pet adoption
+zigly.com|Zigly|Multi-city|Grooming, Grooming at home, Breed-specific haircut, Preventive health checks, Vaccination, Diagnostics, Surgery & dental care, Emergency & critical care, Nutrition counselling
+justdogs.in|JUSTDOGS|Multi-city|Dog grooming, Pet spa, Dog training & behaviour, Pet insurance
+justdogsstore.com|JUSTDOGS Store|Multi-city|Vet consultation, Pet spa, Pet insurance
+wagr.in|WAGR|Multi-city|Find a groomer, Find a trainer, Find a dog walker, Find boarding
+petkonnect.in|PetKonnect|Mumbai|Vaccination at home, Dog licence (new & renewal), Pet travel
+pawsncollars.com|PawsnCollars|Bengaluru|Grooming & spa, Pet hotel & boarding, Day care, Dog swimming pool, Veterinary care, Pet cafe
+theayurpet.com|The Ayurpet||Online vet consultation
+goofytails.com|Goofy Tails|Delhi NCR|Online vet consultation, Emergency vet consultation 24x7, Skin & allergy consultation, Puppy & kitten care package
+fureverkare.com|Furever Kare||Vet consultation
+petlogix.in|Petlogix||Grooming van
+houseofmeows.com|House of Meows||Cat boarding, Custom cat-furniture design
+petspalz.in|Petspalz||Online vet consultation
+apetterlife.in|A Petter Life||Nutrition consultation
+petchef.co.in|PetChef||Expert nutrition consultation, Doorstep consultation
+lmpetshop.com|LM Pet Shop||Aquarium maintenance on demand, Monthly aquarium maintenance plan
+fishbazaarr.in|Fish Bazaar|Mumbai|Aquarium maintenance, Aquarium & terrarium setup
+shop.petsfirst.care|Pet Warehouse (PetsFirst)|Bengaluru|Pet grooming, Pet boarding
+shop.thepetnest.com|ThePetNest Shop|Multi-city|Vet consultation, Grooming at home, Vet on call, Dog training at home, Dog walking, Pet boarding
+abkgrooming.com|ABK Grooming||Professional grooming courses, Grooming tool repair
+petarchi.com|Petarchi||Crate training course
+ithinkpets.com|I Think Pets||Vet consultation
+whiskeepetzone.com|Whiskee Pet Zone|Kolkata|Online vet consultation, Online dog training
+cuddle-paws.in|Cuddle Paws||Grooming, Boarding, Day care
+bowwow.in|Bow Wow Spa & Pet Store|Hyderabad|Mobile grooming van, Pet spa, Pet boarding, Pet training, Vaccination, Health check-up
+caninecareindia.com|Canine Care|Delhi|Home grooming, Vet at home, Vet on call
+puppiezo.com|Puppiezo|Multi-city|Pet training, Pet relocation, Boarding, Breed consultation, Adoption
+petvelvet.in|PetVelvet|Delhi NCR|Dog grooming at home, Cat grooming at home, Vet video call, Vet home visit, Vaccination at home
+myanimal.in|MyAnimal||Animal telehealth consultation, Animal insurance & finance
+urbananimal.co.in|Urban Animal||Dog DNA test, Parentage DNA test, Geneticist & vet consultation
+woofsnwags.in|Woofs n Wags|Delhi|Pet boarding, Dog day care, Grooming & spa, Swimming pool, Vaccination, Pet dental care
+petfly.in|Petfly|Delhi|International pet relocation, Veterinary services
+pawsitivepetcare.in|Pawsitive Pet Care|Greater Noida|Pet grooming, Vet clinic, Vet consultation
+talesoftails.in|Tales of Tails|Ahmedabad|Grooming & spa
+petsemporium.in|Pets Emporium||Full grooming, Basic bath & nail care, Grooming at home, Dog hostel, Cat hostel, Vet consultation
+pethairset.com|Pet Hair Set|Multi-city|Dog & cat grooming at home, Dog training, Pet boarding, Pet relocation, Pet walking
+scoopyscrub.com|Scoopy Scrub|Delhi|Grooming salon, Pet grooming course
+tailsncoffee.com|Tails & Coffee|Gurugram|Pet boarding, Pet grooming, Dog walking, Dog training, Pet insurance, Pet adoption, Veterinary care, Dog cafe
+vosd.in|VOSD|Bengaluru|Remote vet diagnosis & treatment (CloudVet), Referral hospital, Vaccination
+thepetnest.com|ThePetNest|Multi-city|Pet grooming at home, Online vet consultation, Dog training, Dog walking, Pet relocation, Pet insurance, Pet boarding & sitting, Pet adoption, Pet mating
+pawspace.in|PawSpace|Bengaluru|Doorstep pet grooming, Cat grooming, Doorstep dog training, Dog walking, Home pet boarding, Pet sitting, Pet taxi, Pet relocation, Pet funeral, Pet care academy
+petsfolio.com|Petsfolio|Multi-city|Pet sitting, Dog training, Dog walking, Dog grooming, Dog boarding, Insurance, Vet services, Academy
+petshine.in|PetShine|Multi-city|Dog grooming at home, Cat grooming at home, Spa bath
+petsgroomers.com|Petgroomers|Multi-city|Dog grooming at home, Cat grooming at home, Pet spa bath, Dog haircut & styling, Tick & flea treatment, Nail trimming & paw care, De-shedding, Puppy's first grooming, Senior pet grooming
+manjupetsstudio.in|Manju Pets Studio|Multi-city|Grooming at home, Spa bath
+flyingfur.in|Flying Fur|Delhi NCR|Mobile grooming van, Regular bath, Basic grooming, Tick & flea bath
+petswag.in|Petswag|Mumbai (Kalyan)|Dog grooming, Cat grooming, Pet grooming academy
+kashikaspamperedpaws.com|Kashika's Pampered Paws|Mumbai|Luxury grooming spa, Veterinary clinic, Vaccination & diagnostics, Pet day care
+sploot.space|Sploot|Multi-city|Dog walking, Dog grooming at home, Vet clinic finder
+wagnbush.com|wagNbush|Multi-city|Dog walking, Pet boarding, Pet grooming, Pet sitting, Dog training, Vet consultation
+petfrnd.com|PetFrnd|Bengaluru|Grooming booking
+petlifeindia.co|Petlife India|Multi-city|Dog walking, Pet boarding, Pet taxi, Pet grooming, Pet training, Pet adoption
+pawricle.com|Pawricle|Mumbai|Pet boarding, Dog walking, Pet grooming, Dog training
+petcarians.in|PetCarians|Multi-city|Pet sitting, Dog walking, Pet boarding
+fluffyn.co.in|Fluffyn|Multi-city|Pet groomer booking, Dog & cat adoption
+petofy.com|Petofy|Multi-city|Grooming, Pet hostel, Training, Pet adoption, Pet sitter & walker, Pet insurance
+dododoggy.com|DodoDoggy|Multi-city|Find a vet, Find a groomer, Find boarding, Find a trainer, Pet insurance guide
+mylopaws.com|Mylopaws|Bengaluru|Pet travel & taxi, Dermacare centre, Cat boarding & home stays, Pet sitters directory
+monkoodog.com|Monkoodog|Delhi NCR|Dog grooming, Dog training, Dog walking, Vet home visit, Vet consultation
+dearpet.in|DearPet||Professional pet grooming
+pawrulz.com|Pawrulz||Pet grooming, Pet relocation
+petter.in|Petter||Vet home visit, Online vet consultation, Emergency services, Vaccination, Lab tests & diagnostics, Travel certificate, End-of-life care
+petsfirst.care|PetsFirst Hospital|Bengaluru|Online vet consultation, Home vaccination, Hospital visits, Blood tests at home
+vetic.in|Vetic|Multi-city|Vet consultation, Vet at home, Vaccination, In-house diagnostics, Surgery, Physiotherapy, Grooming, Pet pharmacy
+skspethospital.com|SKS Veterinary Hospital|Multi-city|Vet consultation, Online consultation, Diagnostics, Surgery, Vaccination, Microchipping, Grooming, Diet plans
+dccpets.in|DCC Animal Hospital|Delhi NCR & Jaipur|Vet consultation, Vaccination, Diagnostics, Surgery, Grooming, Pet boarding, Telehealth, Emergency care
+cessnalifeline.com|Cessna Lifeline|Bengaluru|General vet consultation, Dental care, Diagnostics & imaging, Cardiology, Nephrology, Neurology, Dermatology, Oncology, Ophthalmology, Surgery, Emergency & critical care, Rehab & physiotherapy, Medical boarding, Boarding, Day care, Grooming & spa
+bookwithwecare.in|We Care Pet Hospital|Puducherry|Clinic consultation, Online consultation, Vet home visit, Vaccination, Pet boarding, Pet grooming, Grooming at home, Dental care, Pet pharmacy
+doghouse.in|Dog House|Chennai|Dog boarding, Long-term boarding, Senior dog boarding, Post-surgery boarding, Bath & grooming, Dog adoption
+happypettings.com|Happy Pettings|Gurugram|Puppy boarding, Adult dog boarding, Senior dog boarding, Special-needs boarding, Solo boarding, Dog day care
+wag-ville.com|Wag-Ville|Bengaluru|Dog boarding & day care, Training & behaviour modification, Swimming & hydrotherapy, Training workshops, Pet cafe
+woofy.in|WOOFY|Bengaluru|Dog training, Day care, Overnight boarding, Boarding with training
+k9school.in|K9 School||Dog training, Dog boarding, Dog trainer's course, Dog behaviour consultation
+karmakarkennel.in|Karmakar Kennel|Kolkata|Pet grooming & spa, Pet boarding, Pet training, Vaccination at home, Pet adoption, Dog breeding
+thecatcompany.in|The Cat Company||Kitten sales, Paid adoption, Cat grooming, Pet transport, Training session
+carrymypet.com|Carry My Pet|Gurugram|International pet relocation, Domestic pet relocation, Pet travel by train, Pet import & export, Pet microchip
+fidojet.in|FidoJet|Multi-city|International pet relocation, Domestic pet relocation, Corporate relocation
+anvispetrelocation.com|Anvis Pet Relocation|Bengaluru|Export from India, Import to India, Corporate moves, Pet boarding, Crate training, Vaccination, microchip & rabies titer test
+globalpetrelocation.co|Global Pet Relocation|Bengaluru|International pet relocation, Travel kennels, Vet & boarding support, Ground transport, Rabies titre blood test, Relocation consultation
+petrelocation.in|PetRelocation.in|Multi-city|Domestic pet relocation, International pet relocation, Pet taxi & road travel, Pet travel by train
+pawsome.in|PAWsome||International pet relocation, Pet microchip
+petspot.in|PetSpot|Delhi NCR|International pet relocation, Pet travel, Pet boarding, Pet grooming
+delightmovers.com|Delight Movers|Multi-city|Pet relocation
+petfuneralservices.in|Pet Funeral Services|Bengaluru|Pet cremation, Pet burial, Pickup & transport, Memorial & ashes preservation, Freezer box
+petfuneralbangalore.in|Pet Funeral Bangalore|Bengaluru|Pet cremation, Pet burial, Ice box service, Funeral pooja, Ash delivery, Pet ambulance 24x7
+petanddogfuneralservices.in|Pet & Dog Funeral Services|Bengaluru|Pet cremation, Pet burial, Ambulance
+dattapetfuneral.in|Datta Pet Funeral Services|Bengaluru|Pet cremation, Pet funeral service
+sadanandapetsfuneral.in|Sadananda Pets Funeral|Bengaluru|Pet cremation, Pet burial, Memorial service, Freezer box
+respectfullypetcremation.com|Respectfully Pet Cremation|Delhi NCR|Pet cremation, Dog cremation, Pet burial, Home pick-up ambulance, Funeral planning
+mrnmrspet.com|Mr n Mrs Pet|Multi-city|Pet adoption, Pet hostel, Pet grooming, Pet walking, Pet transport, Pet insurance, Pet training, Pet mating, Vet consultation
+furryflyers.com|Furry Flyers|Mumbai|Pet export worldwide, Pet import to India, IATA travel crates, Rabies titer test

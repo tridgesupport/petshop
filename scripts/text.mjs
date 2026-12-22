@@ -1,0 +1,2 @@
+import fs from 'fs';const UA={'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'};const n=+process.argv[2];
+await Promise.all(process.argv.slice(3).map(async u=>{try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(20000)});const t=(await r.text()).replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi,'').replace(/<[^>]+>/g,' ').replace(/&[#\w]+;/g,' ').replace(/\s+/g,' ');console.log('##',u,r.status,t.slice(0,n))}catch(e){console.log('##',u,e.message)}}));process.exit(0)

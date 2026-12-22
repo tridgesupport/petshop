@@ -1,0 +1,393 @@
+# domain|service|page (path on the site, or full link). "-" = no separate page, opens the homepage. Edit by hand, then run node scripts/build.mjs
+supertails.com|Online vet consultation|/pages/consult-a-vet
+supertails.com|Pet clinic|/pages/supertails-clinic
+supertails.com|Vaccination|/pages/clinic-consultation?legacy=0&service=vaccination
+supertails.com|Surgery|/pages/supertails-clinic
+supertails.com|Lab tests|/pages/supertails-clinic
+supertails.com|Grooming|/pages/grooming
+supertails.com|At-home services|-
+justdogs.in|Dog grooming|/other-services/
+justdogs.in|Pet spa|/other-services/
+justdogs.in|Dog training & behaviour|/other-services/
+justdogs.in|Pet insurance|/pet-insurance/
+ithinkpets.com|Vet consultation|/consult-a-vet/
+cuddle-paws.in|Grooming|/pages/dog-grooming-hyderabad
+cuddle-paws.in|Boarding|/pages/pet-boarding-hyderabad
+cuddle-paws.in|Day care|/pages/pet-boarding-hyderabad
+wagr.in|Find a groomer|https://my.wagr.in/discovery
+wagr.in|Find a trainer|https://my.wagr.in/discovery
+wagr.in|Find a dog walker|https://my.wagr.in/discovery
+wagr.in|Find boarding|https://my.wagr.in/discovery
+zigly.com|Grooming|/pages/grooming-experience-page
+zigly.com|Grooming at home|/pages/grooming-experience-page
+zigly.com|Breed-specific haircut|/pages/grooming-experience-page
+zigly.com|Preventive health checks|/pages/vet-care-page
+zigly.com|Vaccination|/pages/vet-care-page
+zigly.com|Diagnostics|/pages/vet-care-page
+zigly.com|Surgery & dental care|/pages/vet-care-page
+zigly.com|Emergency & critical care|/pages/vet-care-page
+zigly.com|Nutrition counselling|/pages/vet-care-page
+headsupfortails.com|Full grooming|/pages/pet-spa
+headsupfortails.com|Bath & spa combos|/pages/pet-spa
+headsupfortails.com|Tick & flea spa|/pages/pet-spa
+headsupfortails.com|Medicated shampoo bath|/pages/pet-spa
+headsupfortails.com|Face / sanitary trim|/pages/pet-spa
+headsupfortails.com|Dry grooming|/pages/pet-spa
+headsupfortails.com|Spa packages|/pages/pet-spa
+headsupfortails.com|Pet adoption|https://petadoption.headsupfortails.com/
+justdogsstore.com|Vet consultation|/veterinary-doctors/
+justdogsstore.com|Pet spa|/pet-spa/
+justdogsstore.com|Pet insurance|/pet-insurance-1/
+puppiezo.com|Pet training|/pets-training/
+puppiezo.com|Pet relocation|/relocation/
+puppiezo.com|Boarding|/boarding/
+puppiezo.com|Breed consultation|/pet-consultation/
+puppiezo.com|Adoption|/adoption/
+petkonnect.in|Vaccination at home|/pages/dog-and-cat-vaccination-at-home
+petkonnect.in|Dog licence (new & renewal)|/collections/government-pet-licencing
+petkonnect.in|Pet travel|/pages/travel-with-your-pet
+whiskeepetzone.com|Online vet consultation|-
+whiskeepetzone.com|Online dog training|-
+fishbazaarr.in|Aquarium maintenance|/pages/aquarium-maintenance
+fishbazaarr.in|Aquarium & terrarium setup|/pages/terrarium-and-aquarium-setup-service
+caninecareindia.com|Home grooming|/pet-grooming
+caninecareindia.com|Vet at home|/vet-home-visit/
+caninecareindia.com|Vet on call|/vet-home-visit/
+abkgrooming.com|Professional grooming courses|/pages/grooming-education-courses
+abkgrooming.com|Grooming tool repair|/pages/service-repair-center
+shop.petsfirst.care|Pet grooming|/pages/pet-grooming
+shop.petsfirst.care|Pet boarding|-
+lmpetshop.com|Aquarium maintenance on demand|-
+lmpetshop.com|Monthly aquarium maintenance plan|-
+myanimal.in|Animal telehealth consultation|/telehealthcare/
+myanimal.in|Animal insurance & finance|/collections/cattle-insurance-services/
+pawsncollars.com|Grooming & spa|/pages/grooming-service
+pawsncollars.com|Pet hotel & boarding|/pages/pethotel
+pawsncollars.com|Day care|/pages/pet-day-care
+pawsncollars.com|Dog swimming pool|/pages/pool-swim-play-therapy
+pawsncollars.com|Veterinary care|/pages/veterinary-consultation
+pawsncollars.com|Pet cafe|https://thepetpeoplecafe.com/
+petspalz.in|Online vet consultation|/pages/online-veterinary-consultation
+apetterlife.in|Nutrition consultation|/pages/nutrition
+bowwow.in|Mobile grooming van|https://www.bowwowpetstore.com/mobile-pet-grooming-van/
+bowwow.in|Pet spa|https://www.bowwowpetstore.com/pet-spa/
+bowwow.in|Pet boarding|https://www.bowwowpetstore.com/pet-boarding/
+bowwow.in|Pet training|https://www.bowwowpetstore.com/pet-training/
+bowwow.in|Vaccination|https://www.bowwowpetstore.com/services/
+bowwow.in|Health check-up|https://www.bowwowpetstore.com/health-checkup/
+fureverkare.com|Vet consultation|/products/vet-consultation
+houseofmeows.com|Cat boarding|/pages/cat-boarding
+petlogix.in|Grooming van|/pages/grooming-vans
+shop.thepetnest.com|Vet consultation|https://thepetnest.com/online-veterinary-service
+shop.thepetnest.com|Grooming at home|https://thepetnest.com/pet-grooming
+shop.thepetnest.com|Vet on call|https://thepetnest.com/online-veterinary-service
+shop.thepetnest.com|Dog training at home|https://thepetnest.com/dog-training
+shop.thepetnest.com|Dog walking|https://thepetnest.com/dog-walking
+shop.thepetnest.com|Pet boarding|https://thepetnest.com/pet-boarding
+pawsitivepetcare.in|Pet grooming|/pet-grooming
+pawsitivepetcare.in|Vet clinic|/vet-clinic
+pawsitivepetcare.in|Vet consultation|/vet-clinic
+petarchi.com|Crate training course|/pages/crate-training-course
+goofytails.com|Online vet consultation|/pages/online-vet-and-nutrition-care
+goofytails.com|Emergency vet consultation 24x7|/products/emergency-24-x-7
+goofytails.com|Skin & allergy consultation|/products/pet-consultation-skin-allergies
+goofytails.com|Puppy & kitten care package|/products/pet-consultation-puppy-kitten-care-package
+petvelvet.in|Dog grooming at home|/services/
+petvelvet.in|Cat grooming at home|/services/
+petvelvet.in|Vet video call|/services/
+petvelvet.in|Vet home visit|/services/
+petvelvet.in|Vaccination at home|/services/
+woofsnwags.in|Pet boarding|/pet-boarding-delhi/
+woofsnwags.in|Dog day care|/dog-daycare-delhi/
+woofsnwags.in|Grooming & spa|/pet-grooming-spa-delhi/
+woofsnwags.in|Swimming pool|/dog-swimming-pool-delhi/
+woofsnwags.in|Vaccination|/pet-vaccination-in-delhi
+woofsnwags.in|Pet dental care|/pet-dental-care-delhi/
+theayurpet.com|Online vet consultation|/products/online-vet-consultation-with-dr-amrita-singh
+petfly.in|International pet relocation|-
+petfly.in|Veterinary services|-
+urbananimal.co.in|Dog DNA test|/dna-test-kit/
+urbananimal.co.in|Parentage DNA test|/dna-test-kit/
+urbananimal.co.in|Geneticist & vet consultation|/veterinary-clinics/
+anvispetrelocation.com|Export from India|/export-services/
+anvispetrelocation.com|Import to India|/importing-pets-to-india/
+anvispetrelocation.com|Corporate moves|/corporate-moves/
+anvispetrelocation.com|Pet boarding|/pet-boarding/
+anvispetrelocation.com|Crate training|/crate-training
+anvispetrelocation.com|Vaccination, microchip & rabies titer test|-
+carrymypet.com|International pet relocation|/international-pet-relocation
+carrymypet.com|Domestic pet relocation|/domestic-pet-relocation-india
+carrymypet.com|Pet travel by train|/pet-transportation-by-train
+carrymypet.com|Pet import & export|/international-pet-relocation
+carrymypet.com|Pet microchip|/pet-microchip
+cessnalifeline.com|General vet consultation|/services/general-consultation-preventive-veterinary-care/
+cessnalifeline.com|Dental care|/services/pet-dental-care/
+cessnalifeline.com|Diagnostics & imaging|/services/veterinary-diagnostics/
+cessnalifeline.com|Cardiology|/services/speciality-services/veterinary-cardiology/
+cessnalifeline.com|Nephrology|/services/speciality-services/veterinary-nephrology/
+cessnalifeline.com|Neurology|/services/speciality-services/veterinary-neurology/
+cessnalifeline.com|Dermatology|/services/speciality-services/veterinary-dermatology/
+cessnalifeline.com|Oncology|/services/speciality-services/veterinary-oncology/
+cessnalifeline.com|Ophthalmology|/services/speciality-services/veterinary-ophthalmology/
+cessnalifeline.com|Surgery|/services/pet-surgery/
+cessnalifeline.com|Emergency & critical care|/services/critical-care-inpatient/
+cessnalifeline.com|Rehab & physiotherapy|/services/pet-rehabilitation-and-physiotherapy/
+cessnalifeline.com|Medical boarding|/services/boarding-and-day-care/#medical
+cessnalifeline.com|Boarding|/services/boarding-and-day-care/#boarding
+cessnalifeline.com|Day care|/services/boarding-and-day-care/
+cessnalifeline.com|Grooming & spa|/services/pet-grooming/
+dattapetfuneral.in|Pet cremation|/dattas-pets-funeral-services-by-datta-pets-cremation/
+dattapetfuneral.in|Pet funeral service|/dattas-pets-funeral-services-by-datta-pets-cremation/
+fidojet.in|International pet relocation|-
+fidojet.in|Domestic pet relocation|/domestic-pet-relocation/
+fidojet.in|Corporate relocation|/corporate-pet-relocation/
+flyingfur.in|Mobile grooming van|/services/
+flyingfur.in|Regular bath|/services/
+flyingfur.in|Basic grooming|/services/
+flyingfur.in|Tick & flea bath|/services/
+globalpetrelocation.co|International pet relocation|/services/international-pet-relocation/
+globalpetrelocation.co|Vet & boarding support|/services/veterinary-boarding/
+globalpetrelocation.co|Ground transport|/services/pet-ground-transportation/
+globalpetrelocation.co|Rabies titre blood test|/services/rabies-titre-testing/
+globalpetrelocation.co|Relocation consultation|/services/pet-relocation-consultation/
+k9school.in|Dog training|/dog-training/
+k9school.in|Dog boarding|/dog-boarding/
+k9school.in|Dog trainer's course|/dog-trainers-course/
+k9school.in|Dog behaviour consultation|/dog-training/
+karmakarkennel.in|Pet grooming & spa|-
+karmakarkennel.in|Pet boarding|-
+karmakarkennel.in|Pet training|-
+karmakarkennel.in|Vaccination at home|-
+karmakarkennel.in|Pet adoption|-
+monkoodog.com|Dog grooming|/dog-grooming-in-delhi/
+monkoodog.com|Dog training|/dog-training-in-delhi/
+monkoodog.com|Dog walking|/dog-walking-in-delhi/
+monkoodog.com|Vet home visit|/veterinary/
+monkoodog.com|Vet consultation|/veterinary/
+pawsome.in|International pet relocation|-
+pawsome.in|Pet microchip|/microchip
+pawspace.in|Doorstep pet grooming|/pet-grooming-service-bangalore/
+pawspace.in|Cat grooming|/cat-grooming-service-bangalore/
+pawspace.in|Doorstep dog training|/dog-training-service-bangalore/
+pawspace.in|Dog walking|/dog-walking-services-bangalore/
+pawspace.in|Home pet boarding|/pet-boarding-service-in-bangalore/
+pawspace.in|Pet sitting|/pet-sitting-in-bangalore/
+pawspace.in|Pet taxi|/pet-taxi-in-bangalore/
+pawspace.in|Pet relocation|/pet-relocation-services-bangalore/
+pawspace.in|Pet funeral|/pet-funeral-services-in-bangalore/
+pawspace.in|Pet care academy|/pawspace-academy/
+petchef.co.in|Expert nutrition consultation|/pages/consultation
+petchef.co.in|Doorstep consultation|/pages/consultation
+petfuneralbangalore.in|Pet cremation|/services/pets-cremation/
+petfuneralbangalore.in|Pet burial|/our-services/
+petfuneralbangalore.in|Funeral pooja|/services/pet-funeral/
+petfuneralbangalore.in|Ash delivery|/services/pet-funeral/
+petfuneralbangalore.in|Pet ambulance 24x7|/services/pet-ambulance/
+petfuneralservices.in|Pet cremation|/dog-cremation-in-bangalore/
+petfuneralservices.in|Pet burial|/pet-burial-bangalore/
+petfuneralservices.in|Pickup & transport|/pet-pickup-transportation-bangalore/
+petfuneralservices.in|Memorial & ashes preservation|/pet-memorial-ashes-preservation/
+pethairset.com|Dog & cat grooming at home|/pet-grooming/
+pethairset.com|Dog training|/dog-training-at-home/
+pethairset.com|Pet boarding|/pet-boarding-service/
+pethairset.com|Pet relocation|/pet-relocation-service/
+pethairset.com|Pet walking|/pet-walking-service/
+petsfolio.com|Pet sitting|/in/pet-sitting/
+petsfolio.com|Dog training|/in/dog-training/
+petsfolio.com|Dog walking|/in/dog-walking/
+petsfolio.com|Dog grooming|/in/dog-grooming/
+petsfolio.com|Dog boarding|/in/dog-boarding/
+petsfolio.com|Insurance|/in/pet-insurance/
+petsfolio.com|Vet services|/in/vet-services/
+petsfolio.com|Academy|/in/academy/
+petshine.in|Dog grooming at home|/dog-grooming-at-home/
+petshine.in|Cat grooming at home|/cat-grooming-at-home/
+petshine.in|Spa bath|/#packages
+petspot.in|International pet relocation|http://petspot.in/services/pet-relocation/
+petspot.in|Pet travel|/services/pet-relocation/
+petspot.in|Pet boarding|/services/pet-boarding/
+petspot.in|Pet grooming|/services/pet-grooming/
+petswag.in|Dog grooming|/services-for-dogs/
+petswag.in|Cat grooming|/services-for-cats/
+petswag.in|Pet grooming academy|/pet-grooming-academy/
+scoopyscrub.com|Grooming salon|-
+scoopyscrub.com|Pet grooming course|/pet-grooming-course-franchise/
+tailsncoffee.com|Pet boarding|/pet-boarding/
+tailsncoffee.com|Pet grooming|/pet-grooming/
+tailsncoffee.com|Dog walking|/dog-walking/
+tailsncoffee.com|Dog training|/dog-training/
+tailsncoffee.com|Pet insurance|/pet-insurance/
+tailsncoffee.com|Pet adoption|/puppies-and-dogs-for-adoption/
+tailsncoffee.com|Veterinary care|/veterinary-service-booking-form/
+tailsncoffee.com|Dog cafe|-
+thecatcompany.in|Cat grooming|-
+thecatcompany.in|Pet transport|-
+thecatcompany.in|Training session|-
+vetic.in|Vet consultation|/pet-consultation-near-me
+vetic.in|Vet at home|/vet-at-home
+vetic.in|Vaccination|/pet-vaccination-near-me
+vetic.in|In-house diagnostics|/pet-hospital-near-me
+vetic.in|Surgery|/dog-surgeries-near-me
+vetic.in|Physiotherapy|-
+vetic.in|Grooming|/dog-grooming/near-me
+vosd.in|Remote vet diagnosis & treatment (CloudVet)|/vosd-cloudvet/
+vosd.in|Referral hospital|-
+vosd.in|Vaccination|/campaigns/vaccination/
+wag-ville.com|Dog boarding & day care|/index.php/2022/12/13/dog-boarding-and-daycare/
+wag-ville.com|Training & behaviour modification|/index.php/2022/12/10/training-behavior-modification/
+wag-ville.com|Swimming & hydrotherapy|/index.php/2022/12/10/swimming-and-hydrotherapy/
+wag-ville.com|Training workshops|/index.php/dog-training-and-behavior-modification/
+wag-ville.com|Pet cafe|/index.php/mackennas-smoked-bbq-cafe/
+talesoftails.in|Grooming & spa|-
+petsemporium.in|Full grooming|/#services
+petsemporium.in|Basic bath & nail care|/#services
+petsemporium.in|Grooming at home|/#services
+petsemporium.in|Dog hostel|/#services
+petsemporium.in|Cat hostel|/#services
+petsemporium.in|Vet consultation|/#services
+thepetnest.com|Pet grooming at home|/groomer
+thepetnest.com|Online vet consultation|/online-veterinary-service
+thepetnest.com|Dog training|/trainer
+thepetnest.com|Dog walking|/dog-walker
+thepetnest.com|Pet relocation|/pet-relocation
+thepetnest.com|Pet insurance|/pet-insurance
+thepetnest.com|Pet boarding & sitting|/pet-boarding
+thepetnest.com|Pet adoption|/adopt-a-pet
+thepetnest.com|Pet mating|/pet-mating
+petsgroomers.com|Dog grooming at home|/services/dog-grooming-at-home
+petsgroomers.com|Cat grooming at home|/services/cat-grooming-at-home
+petsgroomers.com|Pet spa bath|/services/pet-spa-bath
+petsgroomers.com|Dog haircut & styling|/services/dog-haircut-and-styling
+petsgroomers.com|Tick & flea treatment|/services/tick-and-flea-treatment
+petsgroomers.com|Nail trimming & paw care|/services/pet-nail-trimming
+petsgroomers.com|De-shedding|/services/de-shedding-treatment
+petsgroomers.com|Puppy's first grooming|/services/puppy-first-grooming
+petsgroomers.com|Senior pet grooming|/services/senior-pet-grooming
+manjupetsstudio.in|Grooming at home|-
+manjupetsstudio.in|Spa bath|-
+kashikaspamperedpaws.com|Luxury grooming spa|/services.html
+kashikaspamperedpaws.com|Veterinary clinic|/services.html
+kashikaspamperedpaws.com|Vaccination & diagnostics|/services.html
+kashikaspamperedpaws.com|Pet day care|/services.html
+sploot.space|Dog walking|/dog-walking
+sploot.space|Dog grooming at home|/dog-grooming
+sploot.space|Vet clinic finder|/vets
+wagnbush.com|Dog walking|/pet-services/bengaluru/dog-walking
+wagnbush.com|Pet boarding|/pet-services/bengaluru/pet-boarding
+wagnbush.com|Pet grooming|/pet-services/bengaluru/pet-grooming
+wagnbush.com|Pet sitting|/pet-services/bengaluru/pet-sitting
+wagnbush.com|Dog training|/pet-services/bengaluru/dog-training
+wagnbush.com|Vet consultation|/vet-clinics/bengaluru/vet-consultation
+petfrnd.com|Grooming booking|/search?service=grooming
+petlifeindia.co|Dog walking|/#services
+petlifeindia.co|Pet boarding|/#services
+petlifeindia.co|Pet taxi|/#services
+petlifeindia.co|Pet grooming|/#services
+petlifeindia.co|Pet training|/#services
+petlifeindia.co|Pet adoption|/#services
+pawricle.com|Pet boarding|/daily-care/boarding
+pawricle.com|Dog walking|/daily-care/dog-walking
+pawricle.com|Pet grooming|/daily-care/grooming
+pawricle.com|Dog training|/dog-training
+petcarians.in|Pet sitting|-
+petcarians.in|Dog walking|-
+petcarians.in|Pet boarding|-
+fluffyn.co.in|Pet groomer booking|/services/grooming/
+fluffyn.co.in|Dog & cat adoption|/dogs/dog-adoption-india/
+petofy.com|Grooming|-
+petofy.com|Pet hostel|-
+petofy.com|Training|-
+petofy.com|Pet adoption|/services/adopt-a-pet
+petofy.com|Pet sitter & walker|-
+petofy.com|Pet insurance|/pet-insurance-for-dogs
+dododoggy.com|Find a vet|/find
+dododoggy.com|Find a groomer|/find/groomers
+dododoggy.com|Find boarding|/find/boarding
+dododoggy.com|Find a trainer|/find/training
+dododoggy.com|Pet insurance guide|/insurance
+mylopaws.com|Pet travel & taxi|/travel/
+mylopaws.com|Dermacare centre|/solutions/
+mylopaws.com|Cat boarding & home stays|/homes/
+mylopaws.com|Pet sitters directory|/bangalore-pet-sitters-directory/
+dearpet.in|Professional pet grooming|-
+pawrulz.com|Pet grooming|/pet-grooming
+pawrulz.com|Pet relocation|/pet-relocation
+petter.in|Vet home visit|/services
+petter.in|Online vet consultation|/services?category=Online%20Vet%20Consultation
+petter.in|Emergency services|/emergency
+petter.in|Vaccination|/services?category=Vaccinations
+petter.in|Lab tests & diagnostics|/services?category=Lab%20Tests%20%26%20Diagnostics
+petter.in|Travel certificate|/services?category=Travel%20Certificate
+petter.in|End-of-life care|/services
+petsfirst.care|Online vet consultation|/#services
+petsfirst.care|Home vaccination|/#services
+petsfirst.care|Hospital visits|/#services
+petsfirst.care|Blood tests at home|/#services
+skspethospital.com|Vet consultation|/request-appointment/
+skspethospital.com|Online consultation|https://booking.skspethospital.com/online-vet-consultation/
+skspethospital.com|Diagnostics|/our-services/
+skspethospital.com|Surgery|/our-services/
+skspethospital.com|Vaccination|/our-services/
+skspethospital.com|Microchipping|/microchipping-for-dogs-cats-in-chennai/
+skspethospital.com|Grooming|/pet-shop-pet-clinic-dog-grooming-near-me/
+skspethospital.com|Diet plans|/personalized-pet-diet-plans-by-expert-vet-nutritionists-from-sks-veterinary-hospital/
+dccpets.in|Vet consultation|/services.html
+dccpets.in|Vaccination|/services.html
+dccpets.in|Diagnostics|/services.html
+dccpets.in|Surgery|/services.html
+dccpets.in|Grooming|/services.html
+dccpets.in|Pet boarding|/boarding.html
+dccpets.in|Telehealth|/services.html
+dccpets.in|Emergency care|/emergency-care.html
+bookwithwecare.in|Clinic consultation|-
+bookwithwecare.in|Online consultation|/Consultations/consultaion.php
+bookwithwecare.in|Vet home visit|/Vet-Housecall/vet_housecall.php
+bookwithwecare.in|Vaccination|-
+bookwithwecare.in|Pet boarding|/Boardingbook/calender.php
+bookwithwecare.in|Pet grooming|/Groom-Book/booking.php
+bookwithwecare.in|Grooming at home|/Groom-Housecall/vet_housecall.php
+bookwithwecare.in|Dental care|/Dental-book/booking.php
+doghouse.in|Dog boarding|/dog-boarding
+doghouse.in|Long-term boarding|/long-term-dog-boarding
+doghouse.in|Senior dog boarding|/senior-dog-boarding
+doghouse.in|Post-surgery boarding|/post-surgery-dog-boarding
+doghouse.in|Bath & grooming|-
+doghouse.in|Dog adoption|/adopt-a-dog
+happypettings.com|Puppy boarding|/#packages
+happypettings.com|Adult dog boarding|/#packages
+happypettings.com|Senior dog boarding|/#packages
+happypettings.com|Special-needs boarding|/#packages
+happypettings.com|Solo boarding|/#packages
+happypettings.com|Dog day care|/#packages
+woofy.in|Dog training|/training.html
+woofy.in|Day care|/daycare.html
+woofy.in|Overnight boarding|-
+woofy.in|Boarding with training|/boarding-training.html
+petrelocation.in|Domestic pet relocation|/domestic-pet-relocation-services/
+petrelocation.in|International pet relocation|/international-pet-relocation/
+petrelocation.in|Pet taxi & road travel|/pet-taxi-services/
+petrelocation.in|Pet travel by train|/pet-travel-by-train/
+delightmovers.com|Pet relocation|/india/relo-services/
+petanddogfuneralservices.in|Pet cremation|http://www.petanddogfuneralservices.in/pet-cremation
+petanddogfuneralservices.in|Pet burial|http://www.petanddogfuneralservices.in/pet-burial
+petanddogfuneralservices.in|Ambulance|-
+sadanandapetsfuneral.in|Pet cremation|/pet-crematorium.php
+sadanandapetsfuneral.in|Pet burial|/pet-burial-service.php
+sadanandapetsfuneral.in|Memorial service|/pet-funeral-home.php
+respectfullypetcremation.com|Pet cremation|-
+respectfullypetcremation.com|Dog cremation|/dog-cremation
+respectfullypetcremation.com|Pet burial|/pet-burial
+respectfullypetcremation.com|Home pick-up ambulance|/home-pickup-ambulance
+respectfullypetcremation.com|Funeral planning|/pre-pet-funeral-planning
+mrnmrspet.com|Pet adoption|-
+mrnmrspet.com|Pet hostel|-
+mrnmrspet.com|Pet grooming|-
+mrnmrspet.com|Pet walking|-
+mrnmrspet.com|Pet transport|-
+mrnmrspet.com|Pet insurance|-
+mrnmrspet.com|Pet training|-
+mrnmrspet.com|Pet mating|-
+mrnmrspet.com|Vet consultation|-
+furryflyers.com|Pet export worldwide|/pet_export_worldwide.html
+furryflyers.com|Pet import to India|/pet_import_india.html
+furryflyers.com|Rabies titer test|-

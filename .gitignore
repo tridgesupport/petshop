@@ -1,0 +1,9 @@
+# scratch files from the first crawl; not needed to build or open the site
+data/keep/
+data/all.txt
+data/linked.txt
+data/linked2.txt
+data/new.txt
+data/retry.txt
+data/sv.txt
+data/audit.json

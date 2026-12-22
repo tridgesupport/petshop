@@ -1,0 +1,1 @@
+PET.load("bennysbowl.com",{"p":[["WOODEN BOWL",6,450,"/products/wooden-bowl","",1,"0/WOODEN-BOWL.png",-1],["Smart Tag For Pet",4,699,"/products/smart-tag-for-dog","",1,"0/dog-tag.png",-1]],"i":["https://cdn.shopify.com/s/files/1/0625/4483/8826/files/"],"m":[]})
