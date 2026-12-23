@@ -6,7 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "build-data": "node scripts/build.mjs",
+    "build-data": "node scripts/build.mjs && node scripts/summary.mjs",
     "load-db": "node --env-file=.env scripts/load_db.mjs",
     "dev": "node --env-file=.env scripts/dev.mjs"
   },

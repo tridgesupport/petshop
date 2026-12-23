@@ -15,6 +15,7 @@ Live: https://petshop-6uyq.vercel.app. Vercel serves the `site` folder and the `
 - `data/cities.txt`: cities for stores that do not publish one in their feed. Edit by hand.
 - `data/img/`, `data/pages/`: image links, and prices read from product pages.
 - `scripts/build.mjs`: removes food, keeps only genuine services, sorts products into categories, writes `site/data/`. Run `node scripts/build.mjs` after any edit.
+- `scripts/summary.mjs`: works out the figures on the Summary tab and writes `site/data/summary.js`. `npm run build-data` runs it after `build.mjs`; if you run `build.mjs` on its own, run `node scripts/summary.mjs` too.
 - To refresh products: delete `data/raw/<website>.json`, run `node scripts/extract.mjs shopify 0 1` and/or `node scripts/extract.mjs woo 0 1` (repeat until nothing is left), then build.
 - To refresh images: delete `data/img/<website>.json`, run `node scripts/images.mjs` (feed stores) or `node scripts/images_pages.mjs <website>` (stores without a feed; delete its `data/pages` file first), then build. `node scripts/check_images.mjs` tests sample images from every store.
 

@@ -58,6 +58,25 @@ a.vw:hover{background:var(--accent);color:var(--on)}
 ul.sv a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 thead th{position:sticky;top:0;background:var(--bg);z-index:1}
 progress{width:100%;height:14px;accent-color:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:12px;margin-bottom:8px}
+.tile{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.tile b{display:block;font-size:28px;line-height:1.15;font-weight:800}
+.tile span{color:var(--soft);font-size:14px}
+.sc{overflow-x:auto;margin-bottom:6px}
+.sc table{min-width:680px}
+th button.sort{all:unset;cursor:pointer;color:var(--soft);font-weight:700;font-size:14px}
+th button.sort:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+th[aria-sort] button.sort{color:var(--ink)}
+th[aria-sort=ascending] button.sort::after{content:" ↑"}th[aria-sort=descending] button.sort::after{content:" ↓"}
+.hb{display:block;height:8px;border-radius:99px;background:var(--no);margin-top:5px;overflow:hidden}
+.hb i{display:block;height:100%;background:var(--accent);border-radius:99px}
+tr.subr td{background:light-dark(#fafbfc,#1b1e24);font-size:15px}
+tr.subr td:first-child{padding-left:30px}
+button.tog{all:unset;cursor:pointer;font-weight:700}
+button.tog:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.tog::before{content:"▸ ";color:var(--accent)}button.tog[aria-expanded=true]::before{content:"▾ "}
+.bands{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:center;max-width:760px}
+.bands .hb{margin:0;height:12px}
 @media(max-width:760px){.t thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.t tr{display:grid;grid-template-columns:84px 1fr;column-gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.t td{display:block;width:auto;padding:1px 0;border:0;text-align:left}.t td:not(.im){grid-column:2}.t td.im{grid-column:1;grid-row:1/span 6}.t.ns tr{grid-template-columns:1fr}.t.ns td{grid-column:1}.t td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-size:14px}}
 @media(max-width:600px){nav a{padding:11px 10px;font-size:15px}.bar select{flex:1 1 140px}}
 </style>
@@ -66,7 +85,7 @@ progress{width:100%;height:14px;accent-color:var(--accent)}
 <header><div class="w">
 <h1><a href="#/">Indian pet products and services</a></h1>
 <p id="sum"></p>
-<nav><a href="#/" data-t="products">Products</a><a href="#/services" data-t="services">Services</a><a href="#/websites" data-t="sites">Websites</a></nav>
+<nav><a href="#/" data-t="products">Products</a><a href="#/services" data-t="services">Services</a><a href="#/websites" data-t="sites">Websites</a><a href="#/summary" data-t="summary">Summary</a></nav>
 </div></header>
 <main class="w" id="m"><p>Loading…</p></main>
 <script>
@@ -167,8 +186,9 @@ const G=[['Grooming & spa',/groom|\bspa\b|bath|haircut|trim|nail|shedding|tick &
 const type=(x,d)=>(G.find(g=>g[1].test(x))||(/colouring|de-?matting|massage|styling|deep clean|paw pads|eyes and ears|coat repair|destaining|furr|mouth|essentials|glow up/i.test(x)&&G[0])||(d==='supertails.com'?G[4]:0)||['Other'])[0];
 // rows: [domain, service, type, price, link]
 let SR;
+const svcRows=()=>SR??=[...S.flatMap(s=>s.s.map(x=>[s.d,x[0],type(x[0],s.d),0,x[1]])),...S.flatMap(s=>s.sp.map(x=>[s.d,x[0],type(x[0],s.d),x[1],x[2]]))];
 function services(){
-  SR??=[...S.flatMap(s=>s.s.map(x=>[s.d,x[0],type(x[0],s.d),0,x[1]])),...S.flatMap(s=>s.sp.map(x=>[s.d,x[0],type(x[0],s.d),x[1],x[2]]))];
+  svcRows();
   const f={q:'',k:'',c:'',b:''};let lim=80,L=[];const cc={},bs={},cs={};for(const r of SR){cc[r[2]]=(cc[r[2]]||0)+1;bs[r[0]]=1;if(by[r[0]].city)cs[by[r[0]].city]=1}
   M.innerHTML=`<div class="bar"><input type="search" data-f="q" aria-label="Search services" placeholder="Search a service or brand"><select data-f="b" aria-label="Brand">${opts('All brands',Object.keys(bs).map(d=>[d,by[d].name]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})))}</select><select data-f="c" aria-label="City">${opts('All cities',Object.keys(cs).sort().map(c=>[c,c]))}</select><select data-f="k" aria-label="Service type">${opts('All service types',Object.entries(cc).sort((a,b)=>(a[0]==='Other')-(b[0]==='Other')||b[1]-a[1]).map(([k,v])=>[k,`${k} (${n(v)})`]))}</select><button id="csv">Download list</button></div>
   <p class="note" id="pc" aria-live="polite"></p><table class="t ns"><thead><tr><th style="width:24%">Brand</th><th style="width:16%">City</th><th>Service</th><th style="width:18%">Type</th><th class="p">Price</th><th class="lk">Link</th></tr></thead><tbody id="pt"></tbody></table><button class="more" id="pm">Show more</button>`;
@@ -179,10 +199,66 @@ function services(){
   $('#csv').onclick=()=>csv('pet-services.csv',['Brand','City','Service','Type','Price (INR)','Shopify','Link'],L.map(r=>{const s=by[r[0]];return[s.name,s.city,r[1],r[2],r[3]||'',s.shop?'Yes':'No',href(s,r[4])]}));draw();
 }
 
-const tab=()=>{const h=location.hash.slice(2);return h.startsWith('site/')||h==='websites'?'sites':h==='services'?h:'products'};
+// Summary tab. Product figures come from data/summary.js (built by scripts/summary.mjs from the same files the database is loaded from); service figures are worked out here.
+const money=x=>x?'₹'+n(x):'No price',pct=(a,b)=>b?Math.round(a/b*100)+'%':'',bar=(a,b)=>`<span class="hb"><i style="width:${b?Math.max(a/b*100,a?1:0):0}%"></i></span>`;
+const med=L=>{const p=L.filter(x=>x>0).sort((a,b)=>a-b),k=p.length;if(!k)return{priced:0};const q=f=>{const i=(k-1)*f,lo=Math.floor(i);return Math.round(p[lo]+(p[Math.ceil(i)]-p[lo])*(i-lo))};return{priced:k,min:p[0],med:q(.5),mean:Math.round(p.reduce((a,b)=>a+b,0)/k),max:p[k-1]}};
+// cols: [heading, value for sorting, cell html (optional), number column]; box gets a search box when find is set
+function grid(box,{cols,rows,lim=Infinity,find,file,key=null}){
+  let dir=-1,q='',shown=lim;
+  box.innerHTML=`${find?`<div class="bar"><input type="search" aria-label="${e(find)}" placeholder="${e(find)}">${file?'<button class="dl">Download table</button>':''}</div>`:''}<div class="sc"><table><thead><tr>${cols.map((c,i)=>`<th class="${c[3]?'p':''}"><button class="sort" data-i="${i}">${e(c[0])}</button></th>`).join('')}</tr></thead><tbody></tbody></table></div><p class="note"></p>${lim<Infinity?'<button class="more">Show more</button>':''}`;
+  const pick=()=>{const w=words(q),L=rows.filter(r=>w.every(x=>String(cols[0][1](r)).toLowerCase().includes(x)));if(key!==null){const v=cols[key][1];L.sort((a,b)=>{const x=v(a),y=v(b);return(typeof x==='string'?x.localeCompare(y,'en',{sensitivity:'base'}):x-y)*dir})}return L};
+  const draw=()=>{const L=pick();box.querySelector('tbody').innerHTML=L.slice(0,shown).map(r=>`<tr>${cols.map(c=>`<td class="${c[3]?'p':''}">${c[2]?c[2](r):e(c[1](r))}</td>`).join('')}</tr>`).join('');
+    box.querySelectorAll('th').forEach((t,i)=>i===key?t.setAttribute('aria-sort',dir>0?'ascending':'descending'):t.removeAttribute('aria-sort'));
+    box.querySelector('.note').textContent=L.length?(L.length>shown?`Showing ${n(shown)} of ${n(L.length)}`:`${n(L.length)} rows`):'Nothing matches. Try a shorter word.';const m=box.querySelector('.more');if(m)m.hidden=L.length<=shown};
+  box.querySelector('thead').onclick=v=>{const b=v.target.closest('button');if(!b)return;const i=+b.dataset.i;dir=i===key?-dir:typeof cols[i][1](rows[0])==='string'?1:-1;key=i;draw()};
+  const inp=box.querySelector('input');if(inp)inp.oninput=()=>{q=inp.value;shown=lim;draw()};
+  const m=box.querySelector('.more');if(m)m.onclick=()=>{shown+=50;draw()};
+  const dl=box.querySelector('.dl');if(dl)dl.onclick=()=>csv(file,cols.map(c=>c[0]),pick().map(r=>cols.map(c=>c[1](r))));
+  draw();
+}
+const priceCols=()=>[['Median price',r=>r.med||0,r=>money(r.med),1],['Average price',r=>r.mean||0,r=>money(r.mean),1],['Lowest',r=>r.min||0,r=>money(r.min),1],['Highest',r=>r.max||0,r=>money(r.max),1]];
+async function summary(){
+  M.innerHTML='<p>Loading the summary…</p>';
+  try{if(!window.PET_SUMMARY)await script('data/summary.js')}catch{M.innerHTML='<p>The summary could not be loaded. Reload the page to try again.</p>';return}
+  if(tab()!=='summary')return;
+  const Y=PET_SUMMARY,R=svcRows(),P=Y.price,ys=Object.fromEntries(Y.sites.map(s=>[s.d,s]));
+  const cities=new Set(S.map(s=>s.city).filter(Boolean)),makers=Y.makers.length,svcSites=new Set(R.map(r=>r[0])).size;
+  const sv=k=>{const L=R.filter(k);return{n:L.length,b:new Set(L.map(r=>r[0])).size,...med(L.map(r=>r[3]))}};
+  const types=Object.entries(R.reduce((a,r)=>(a[r[2]]=1,a),{})).map(([k])=>({k,...sv(r=>r[2]===k)})).sort((a,b)=>(a.k==='Other')-(b.k==='Other')||b.n-a.n);
+  const allSv=sv(()=>1);
+  const tile=(v,l)=>`<div class="tile"><b>${v}</b><span>${l}</span></div>`;
+  M.innerHTML=`${Y.total!==total?`<p class="note">These figures were worked out from the data of ${e(Y.date)}, and the product list has changed since, so some numbers may differ from the other tabs.</p>`:''}
+  <div class="tiles">${tile(n(Y.total),'products')}${tile(n(R.length),'services')}${tile(n(S.length),`brands (websites): ${S.filter(s=>s.n).length} sell products, ${svcSites} offer services`)}${tile(money(P.med),'median product price')}${tile(n(makers),'makers named on products')}${tile(n(cities.size),'cities')}</div>
+  <p class="note">Pet food is left out. Prices are the listed price in rupees; products without a price are left out of price figures. Checked ${e(D.date)}.</p>
+  <h2 class="s">Product prices</h2><p>${n(P.priced)} of ${n(Y.total)} products show a price. The lowest is ${money(P.min)}, a quarter cost ${money(P.p25)} or less, the median is <b>${money(P.med)}</b>, three quarters cost ${money(P.p75)} or less, and the highest is ${money(P.max)}. The average is ${money(P.mean)}, pulled up by a few very expensive items such as live pets and large aquariums.</p>
+  <div class="bands">${Y.bands.map(([k,v])=>`<span>${e(k)}</span>${bar(v,Math.max(...Y.bands.map(b=>b[1])))}<span class="p">${n(v)} (${pct(v,P.priced)})</span>`).join('')}</div>
+  <h2 class="s">By category</h2><p class="note">Open a category to see its sub-categories by pet. The site has no finer product types, so sub-categories group each category's products by the pet they are for.</p><div class="sc"><table id="cat"><thead><tr><th>Category</th><th class="p">Products</th><th class="p">Share</th><th class="p">Brands</th><th class="p">In stock</th><th class="p">Median price</th><th class="p">Average price</th><th class="p">Lowest</th><th class="p">Highest</th></tr></thead><tbody>${Y.cats.map((c,i)=>{const cells=(r,first,share)=>`<td>${first}</td><td class="p">${n(r.n)}</td><td class="p" style="width:120px">${share}</td><td class="p">${n(r.sites)}</td><td class="p">${pct(r.inStock,r.n)}</td><td class="p">${money(r.med)}</td><td class="p">${money(r.mean)}</td><td class="p">${money(r.min)}</td><td class="p">${money(r.max)}</td>`;
+    return`<tr>${cells(c,`<button class="tog" aria-expanded="false" data-c="${i}">${e(c.k)}</button>`,pct(c.n,Y.total)+bar(c.n,Y.cats[0].n))}</tr>${c.sub.map(x=>`<tr class="subr" data-p="${i}" hidden>${cells(x,e(x.k),pct(x.n,c.n)+' of category')}</tr>`).join('')}`}).join('')}</tbody></table></div><button id="allsub">Show all sub-categories</button>
+  <h2 class="s">By pet</h2><p class="note">A product made for more than one pet, such as dogs and cats, counts under each.</p><div id="pet"></div>
+  <h2 class="s">By brand (website)</h2><div id="br"></div>
+  <h2 class="s">By maker</h2><p class="note">${n(Y.withMaker)} of ${n(Y.total)} products name the company that makes them.</p><div id="mk"></div>
+  <h2 class="s">Services by type</h2><p class="note">${n(allSv.priced)} of ${n(allSv.n)} services show a price; their median is ${money(allSv.med)}.</p><div id="st"></div>
+  <h2 class="s">By city</h2><div id="ci"></div>
+  <h2 class="s">Shopify and other platforms</h2><div id="pf"></div>`;
+  const cat=$('#cat'),open=(i,on)=>{cat.querySelector(`[data-c="${i}"]`).setAttribute('aria-expanded',on);cat.querySelectorAll(`[data-p="${i}"]`).forEach(t=>t.hidden=!on)};
+  cat.onclick=v=>{const b=v.target.closest('.tog');if(b)open(b.dataset.c,b.getAttribute('aria-expanded')!=='true')};
+  $('#allsub').onclick=v=>{const on=v.target.textContent.startsWith('Show');Y.cats.forEach((c,i)=>open(i,on));v.target.textContent=on?'Hide sub-categories':'Show all sub-categories'};
+  const N=(h,f)=>[h,f,r=>n(f(r)),1];
+  grid($('#pet'),{cols:[['Pet',r=>r.k],N('Products',r=>r.n),N('Brands',r=>r.sites),['In stock',r=>r.n?r.inStock/r.n:0,r=>pct(r.inStock,r.n),1],...priceCols()],rows:Y.pets});
+  const svcN=d=>R.filter(r=>r[0]===d).length,BR=S.map(s=>({s,y:ys[s.d]||{n:0,cats:0,makers:0,top:'',inStock:0},v:svcN(s.d)}));
+  grid($('#br'),{find:'Search a brand',file:'pet-brands-summary.csv',lim:25,key:2,rows:BR,cols:[['Brand',r=>r.s.name,r=>`<a href="#/site/${e(r.s.d)}"><b>${e(r.s.name)}</b></a><span class="sub">${e(r.s.d)}</span>`],['City',r=>r.s.city||'Not listed'],N('Products',r=>r.y.n),N('Services',r=>r.v),N('Categories',r=>r.y.cats),['Top category',r=>r.y.top||'None'],N('Makers',r=>r.y.makers),['In stock',r=>r.y.n?r.y.inStock/r.y.n:0,r=>pct(r.y.inStock,r.y.n),1],...priceCols().map(c=>[c[0],r=>c[1](r.y),r=>c[2](r.y),1]),['Shopify',r=>r.s.shop?'Yes':'No']]});
+  grid($('#mk'),{find:'Search a maker',file:'pet-makers-summary.csv',lim:25,key:1,rows:Y.makers,cols:[['Maker',r=>r.k],N('Products',r=>r.n),N('Brands selling it',r=>r.sites),['In stock',r=>r.n?r.inStock/r.n:0,r=>pct(r.inStock,r.n),1],...priceCols()]});
+  grid($('#st'),{rows:types,cols:[['Service type',r=>r.k,r=>`<a href="#/services">${e(r.k)}</a>`],N('Services',r=>r.n),N('Brands',r=>r.b),N('With a price',r=>r.priced),...priceCols()]});
+  const yc=Object.fromEntries(Y.cities.map(c=>[c.k,c])),cityRows=[...new Set(S.map(s=>s.city||'Not listed'))].map(k=>{const L=S.filter(s=>(s.city||'Not listed')===k);return{k,w:L.length,v:R.filter(r=>(by[r[0]].city||'Not listed')===k).length,...(yc[k]||{n:0})}});
+  grid($('#ci'),{find:'Search a city',lim:15,key:2,rows:cityRows,cols:[['City',r=>r.k],N('Websites',r=>r.w),N('Products',r=>r.n),N('Services',r=>r.v),...priceCols()]});
+  const yp=Object.fromEntries(Y.platforms.map(c=>[c.k,c]));
+  grid($('#pf'),{rows:['Shopify','Not Shopify'].map(k=>({k,w:S.filter(s=>s.shop===(k==='Shopify')).length,v:R.filter(r=>by[r[0]].shop===(k==='Shopify')).length,...(yp[k]||{n:0})})),cols:[['Platform',r=>r.k],N('Websites',r=>r.w),N('Products',r=>r.n),N('Services',r=>r.v),...priceCols()]});
+}
+
+const tab=()=>{const h=location.hash.slice(2);return h.startsWith('site/')||h==='websites'?'sites':h==='services'||h==='summary'?h:'products'};
 function route(){const h=location.hash.slice(2),p=tab();
   document.querySelectorAll('nav a').forEach(a=>{const on=a.dataset.t===p;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
-  scrollTo(0,0);h.startsWith('site/')?site(h.slice(5)):p==='sites'?sites():p==='services'?services():products()}
+  scrollTo(0,0);h.startsWith('site/')?site(h.slice(5)):p==='sites'?sites():p==='services'?services():p==='summary'?summary():products()}
 addEventListener('hashchange',route);route();
 })();
 </script>
