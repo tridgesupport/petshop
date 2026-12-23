@@ -200,7 +200,7 @@ function services(){
 }
 
 // Summary tab. Product figures come from data/summary.js (built by scripts/summary.mjs from the same files the database is loaded from); service figures are worked out here.
-const money=x=>x?'₹'+n(x):'No price',pct=(a,b)=>b?Math.round(a/b*100)+'%':'',bar=(a,b)=>`<span class="hb"><i style="width:${b?Math.max(a/b*100,a?1:0):0}%"></i></span>`;
+const money=x=>x?'₹'+n(x):'No price',pct=(a,b)=>!b?'':a&&a/b<.005?'under 1%':Math.round(a/b*100)+'%',bar=(a,b)=>`<span class="hb"><i style="width:${b?Math.max(a/b*100,a?1:0):0}%"></i></span>`;
 const med=L=>{const p=L.filter(x=>x>0).sort((a,b)=>a-b),k=p.length;if(!k)return{priced:0};const q=f=>{const i=(k-1)*f,lo=Math.floor(i);return Math.round(p[lo]+(p[Math.ceil(i)]-p[lo])*(i-lo))};return{priced:k,min:p[0],med:q(.5),mean:Math.round(p.reduce((a,b)=>a+b,0)/k),max:p[k-1]}};
 // cols: [heading, value for sorting, cell html (optional), number column]; box gets a search box when find is set
 function grid(box,{cols,rows,lim=Infinity,find,file,key=null}){
